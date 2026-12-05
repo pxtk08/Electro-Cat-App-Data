@@ -1,2423 +1,2639 @@
 {
-  "version": "2026-11-28T14:36:12.569Z",
+  "version": "2026-12-05T12:26:27.147Z",
   "files": [
     {
-      "path": "Data/All Mora Box For All Regions.zip",
-      "size": 57223,
-      "sha256": "805404c090454b8cffc0692fa01e2d8bbcb7b75ab5022ca5fb7e88c43887c661",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/All Mora Chests For All Regions.zip",
+      "size": 56975,
+      "sha256": "5c3a9853675aef97d89a45a72695f777af60b96a902afa62245215be20d17a14",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/All Mora Box For All Regions.zip"
+      ]
     },
     {
       "path": "Data/All Oculus For All Regions.zip",
-      "size": 40090,
-      "sha256": "759139c2477efd305b1c4bf1831321618f07ce9b3c4105a84d5d4ba4c4344e47",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 39828,
+      "sha256": "426105a04741ea3f8ad439fb547d77e63645ff0728d9a010e42ec0fdc21b95ba",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/All Teleport Waypoints For All Regions.zip",
-      "size": 19619,
-      "sha256": "31d6ca41b1848a72b5a1b573625c95e71d39827c196938d8a18d5ec7ad8a6963",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 19353,
+      "sha256": "2198e2d7c18c4cca097b572be1720fa41a6896d128ff5206dbfd5d9d8c8b32d5",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Anemoculus de Mondstadt (Completo).zip",
-      "size": 3136,
-      "sha256": "05a5e9c104d28bd997c850594bd8d90cee9797b6f8316179388315f805fde172",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3146,
+      "sha256": "572e4abe16d923527b18019369ed9d48e96bd2b5f18519ced1004f717c819364",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
-      "path": "Data/Baús de Mora de Fontaine (Completo).zip",
-      "size": 12123,
-      "sha256": "62f62a34b933ad418ec1d864babc6e25e51fa3d077c986f850eb3bed896e5dcf",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Baús de Mora de Fontaine (Completos).zip",
+      "size": 12346,
+      "sha256": "8ce24384a6d760c26a03e2824dcb63d1ffdba4d061b8e8959617123dc08f757b",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Baús de Mora de Fontaine (Completo).zip"
+      ]
     },
     {
-      "path": "Data/Baús de Mora de Inazuma (Completo).zip",
-      "size": 5062,
-      "sha256": "2ab5c10f3c5a1cc9a450a8540934abc96f7e8955748584eeda2e1ae15a01d681",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Baús de Mora de Inazuma (Completos).zip",
+      "size": 5172,
+      "sha256": "0bd7fb544a3fad40d97ce65a15c07df560920f1bc6fbc45a0ade5a35715986b7",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Baús de Mora de Inazuma (Completo).zip"
+      ]
     },
     {
-      "path": "Data/Baús de Mora de Liyue (Completo).zip",
-      "size": 7392,
-      "sha256": "cfc54fcc2eaeee1aae9d8417709990a2a0150aa00bee5515fcb201267034dd3d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Baús de Mora de Liyue (Completos).zip",
+      "size": 7607,
+      "sha256": "3d85a21340cd96bd97c945668c1617d90d197e69314b45b216062f6292fcbbc8",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Baús de Mora de Liyue (Completo).zip"
+      ]
     },
     {
-      "path": "Data/Baús de Mora de Natlan (Completo).zip",
-      "size": 12402,
-      "sha256": "b76256218eab1c4acc4bcd3bec11aa861b1113d891490fae6f19e23d5b0d2712",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Baús de Mora de Natlan (Completos).zip",
+      "size": 12608,
+      "sha256": "c835e5d34ade22c505d2a8717d2eed57d2ad9754f72545d56d33fc07246b0435",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Baús de Mora de Natlan (Completo).zip"
+      ]
     },
     {
-      "path": "Data/Baús de Mora de Nod-Krai (Completo).zip",
-      "size": 6744,
-      "sha256": "2ed2648a62829bf00e8fb3d460f4a5d5ec668261de3812206efc92df1c0c1911",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Baús de Mora de Nod-Krai (Completos).zip",
+      "size": 6932,
+      "sha256": "c99772faf54bb6a9461b95f344a68692e902135cd10ad9797ed6bfbabb301111",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Baús de Mora de Nod-Krai (Completo).zip"
+      ]
     },
     {
-      "path": "Data/Baús de Mora de Pico do Repouso do Vento (Completo).zip",
-      "size": 2641,
-      "sha256": "e49663a08df84793c6783869f528bbcccc59c9ecfe6b97b5f52c083820ea43d4",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Baús de Mora de Snezhnaya (Completos).zip",
+      "size": 6958,
+      "sha256": "d9f88bf599eaaea6979dc9f2c36449e93ef6486dc9253efa8d132af21fcc0308",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Baús de Mora de Snezhnaya (Completo).zip"
+      ]
     },
     {
-      "path": "Data/Baús de Mora de Snezhnaya (Completo).zip",
-      "size": 6825,
-      "sha256": "65dedce2d609e937036959d744a0542ac9aad360df2389671ebfffb70dd5e54c",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Baús de Mora de Sumeru (Completos).zip",
+      "size": 17885,
+      "sha256": "8d2f63e2434260f96508eb04ef4f3adbdf741416c777e52d24c09cbe0ef6ab54",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Baús de Mora de Sumeru (Completo).zip"
+      ]
     },
     {
-      "path": "Data/Baús de Mora de Sumeru (Completo).zip",
-      "size": 17501,
-      "sha256": "414da5998d6d27977cb29faf0cf36340ad5b649519e54108122d752c30c879a2",
-      "updated": "2026-11-28T14:15:18.258Z"
-    },
-    {
-      "path": "Data/Baús de Mora do Despenhadeiro (Completo).zip",
+      "path": "Data/Baús de Mora do Despenhadeiro (Completos).zip",
       "size": 2791,
-      "sha256": "012b37905cbaf7e76e2c37b65fb8baa2d1e5abb07e1e7f8d7410cdda3e6d72df",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "sha256": "d9123625a3316b17fd2303fd852643bcde30b4f34663a66753071d4813c73516",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Baús de Mora do Despenhadeiro (Completo).zip"
+      ]
     },
     {
-      "path": "Data/Calcedônia Carmesim da Espinha do Dragão (Completo).zip",
-      "size": 3049,
-      "sha256": "40fcda65d664763a30069071e8e1c3964ad865b79639a98709645d9485eb0b3e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Baús de Mora do Pico do Repouso do Vento (Completos).zip",
+      "size": 2633,
+      "sha256": "72dcd41a94e76cf74d65a3eea4137cb811527ba2be91072382db243c15fca936",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Baús de Mora de Pico do Repouso do Vento (Completo).zip"
+      ]
     },
     {
       "path": "Data/Cryoculus de Snezhnaya (Completo).zip",
-      "size": 7376,
-      "sha256": "e91368c38ae80f07ea7f91cade4c35de0666bcb4d1f3a90fef4cace506ac11d2",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7509,
+      "sha256": "9287e33f2ee19fc30737847f18ad87b27ee83280290625b5629c289e27526952",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Dendroculus de Sumeru (Completo).zip",
-      "size": 8886,
-      "sha256": "7c9a0c80e9d84308268742124d348ab9fce1d8c1a89659bb56a8401d2645ccef",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 9080,
+      "sha256": "b835686ca34ba3e194270e17f0d203f1c7c99518d8f02a07d11fc294b79c795e",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Electroculus de Inazuma (Completo).zip",
-      "size": 6289,
-      "sha256": "e635ee209a8154168777ab3e2e700b85e39582b81bd7f96f900e8f29f52faabb",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6445,
+      "sha256": "fbd0ea1f0c0c765ce35d406cc559dac099d8912c58c18121d2c1a0a6ffbb7043",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
-      "path": "Data/Espinha do Dragão Completo - Versão Combinada.zip",
-      "size": 16955,
-      "sha256": "63cec553b22ec9253e085480921f465ad8c31e583cf3978ac900016e84259d3c",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Espinha do Dragão Completa - Versão Combinada.zip",
+      "size": 17147,
+      "sha256": "fa9006df8d63924caff48a434cc95ae2fd12ff81941ab354f5b6988d40f86b50",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Espinha do Dragão Completo - Versão Combinada.zip"
+      ]
     },
     {
-      "path": "Data/Espinha do Dragão Completo - Versão Separada.zip",
-      "size": 20040,
-      "sha256": "ebbbc06a304d0b0f2e336ecedc9d92e9749dabc4a962736aa479c20927766362",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Espinha do Dragão Completa - Versão Separada.zip",
+      "size": 20642,
+      "sha256": "616fee390a4105050ded1828181cdcfa719bf4528aebe4c41f7c1330810286cf",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Espinha do Dragão Completo - Versão Separada.zip"
+      ]
     },
     {
       "path": "Data/Fontaine Completo - Versão Combinada.zip",
-      "size": 77817,
-      "sha256": "f0993f4003bdc299d4738158b64d284c86da189f8f5edf59c86b59f73ce3585c",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 78391,
+      "sha256": "a8fd6df209fef5798670dcd1fd6923e03a84ad8189c98b1e9a27b67d449492bb",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Fontaine Completo - Versão Separada.zip",
-      "size": 81884,
-      "sha256": "4c17bf31e82a748096d40aa9e250aed0f6d392c2091c820cf66296e249056389",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 83167,
+      "sha256": "bb976f88ae01ee2d5153d832346a765b64b3e1216fb35c0176a8268a78958424",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Full Ancient Sacred Mountain Unsplit Ver.zip",
-      "size": 5982,
-      "sha256": "4c17db6935833b65ecf546dd9882afeebf441f0420b4345a0fa999236891f5e6",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6126,
+      "sha256": "1143e4799860161c9f86642546fe0c3583309cce99901056b2d9812118d3314d",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
-      "path": "Data/Full Anemoculus of Mondstadt.zip",
-      "size": 3065,
-      "sha256": "7aa8b573b2ecc8a0ffd82bb5331bdd276cdcda62117a15d47cc6ac024171304a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Anemoculus Of Mondstadt.zip",
+      "size": 3074,
+      "sha256": "7f17a6ea3d88a6b46c80bb7aba8d7bc796996bae77d5e6301ee689fa7505a398",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Anemoculus of Mondstadt.zip"
+      ]
     },
     {
-      "path": "Data/Full Crimson Agate of Dragonspine.zip",
-      "size": 2892,
-      "sha256": "1eb248dc925dc10ca38d681907ab9069c184b8b8b6e9912f2fa52459c79579b7",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Crimson Agate Of Dragonspine.zip",
+      "size": 2887,
+      "sha256": "ef3795b61c9abd197ce718a7689165faef4ddd3f0e5c3b94834def0bc44ba964",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Crimson Agate of Dragonspine.zip"
+      ]
     },
     {
-      "path": "Data/Full Cryoculus of Snezhnaya.zip",
-      "size": 7288,
-      "sha256": "18ddc84d76f5ae7f31f7c5cc2bb28f816d382a8a99149fe677d7eb9077d03173",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Cryoculus Of Snezhnaya.zip",
+      "size": 7418,
+      "sha256": "512ed258e7c554dd095341e195d1552bb3add1c02c62c701f6e34d2f33b65cc3",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Cryoculus of Snezhnaya.zip"
+      ]
     },
     {
-      "path": "Data/Full Dendroculus of Sumeru.zip",
-      "size": 8789,
-      "sha256": "a2662e1eec64d83f98d1f145fbe8ca0aab0ce2636623adb537ca25a8b4321b1e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Dendroculus Of Sumeru.zip",
+      "size": 8981,
+      "sha256": "2eae8d050a4c5ee7feb8a43ab160a4989d8da69054ec5232cd81790cab0e597a",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Dendroculus of Sumeru.zip"
+      ]
     },
     {
       "path": "Data/Full Dragonspine Split Ver.zip",
-      "size": 19189,
-      "sha256": "7ca2d14cffc3fe38452e6f05b1ce61ec76a8d1c20a3a391c5890ac19f258ba74",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 19802,
+      "sha256": "7c1f5f2f462e54847cc5b219a134561c4ece3803dfac763beb8c302d71c9fabc",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Full Dragonspine Unsplit Ver.zip",
-      "size": 16531,
-      "sha256": "d35410d3428985c8e9bd9392c1419a7f1e98799bafc654fedc9777272ece73f6",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 16728,
+      "sha256": "0814144b24816c07601051b48ee863c53f1efd21feaba4f6ba3b675ecf9d7c81",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
-      "path": "Data/Full Electroculus of Inazuma.zip",
-      "size": 6204,
-      "sha256": "eb5ee99189c18095337c76979c45ea876b7d0f1bdd651e6c535b672b2b97c8ba",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Electroculus Of Inazuma.zip",
+      "size": 6360,
+      "sha256": "32751b03f313b9d8ba409867474bbbd70c4005b6ab5477d536c3b34e34cf4121",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Electroculus of Inazuma.zip"
+      ]
     },
     {
       "path": "Data/Full Fontaine Split Ver.zip",
-      "size": 80561,
-      "sha256": "68d3d835a976745917335bc89b88f455a89e68814dc6452db7b4019bde389e1a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 81863,
+      "sha256": "6d0b35506f2881467173d94fae41d0554cf206c71f62fe578c7ae02505c7042a",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Full Fontaine Unsplit Ver.zip",
-      "size": 76796,
-      "sha256": "568393d99e6187f71c6926cd08e635ece7200d784d1b2683df74813edfb92fe2",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 77462,
+      "sha256": "1fb8dd33f02811279132e354958c4b242fea0c01d79786266a26c15f5fa516b2",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
-      "path": "Data/Full Geoculus of Liyue.zip",
-      "size": 5085,
-      "sha256": "c47d6a4015c24d27a271d6325fe8b72946fb691f41c6ed744191319e1d8279a4",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Geoculus Of Liyue.zip",
+      "size": 5197,
+      "sha256": "d83433dc3a021a992a49299794f6cd4e797c5e0d8cc2a3cd09ed934e9d488f28",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Geoculus of Liyue.zip"
+      ]
     },
     {
-      "path": "Data/Full Hydroculus of Fontaine.zip",
-      "size": 7215,
-      "sha256": "2e42f4e3ba44cab0f4d0bc4fda53a9d21390258ff29f991fb512e219dd7e1742",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Hydroculus Of Fontaine.zip",
+      "size": 7366,
+      "sha256": "79f657ed9a9e342108bea2d7b47b8b0b51b181a273b1398eb30774c273b6662f",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Hydroculus of Fontaine.zip"
+      ]
     },
     {
-      "path": "Data/Full Hydroculus of the Sea Of Bygone Eras.zip",
-      "size": 2928,
-      "sha256": "6dc6fc953f14382bfd1849a5e91eef7ab024d72bffc7baa3b4e1280beb262316",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Hydroculus Of The Sea Of Bygone Eras.zip",
+      "size": 2954,
+      "sha256": "ed6b9aed041e2429a507c44fc2685bf1b08523ee8c7cbbd9e31704b78bc9f405",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Hydroculus of the Sea Of Bygone Eras.zip"
+      ]
     },
     {
       "path": "Data/Full Inazuma Split Ver.zip",
-      "size": 75583,
-      "sha256": "c34d85a18e4007a54e8cf203ca9412067ebc84537c8bf72ed790e77a44658c85",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 76985,
+      "sha256": "48039cc829da0b9114d0c1538c2f2e4a799e9787ae6512bf2bd4da2a19d58def",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Full Inazuma Unsplit Ver.zip",
-      "size": 72308,
-      "sha256": "e97848074d91d2f7c0e2cc13193b93523b3607bdfdbeefc8bd966dee054320a8",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 72983,
+      "sha256": "06e5ee1887a336dcd95e7e29d938740e9fbc9744811a7d115cc01c4065b95dec",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Full Liyue Split Ver.zip",
-      "size": 57400,
-      "sha256": "4556afd444f4c22204da4ea0a199fd633120b4283aa29308f8a5b2f0a43b9a52",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 58852,
+      "sha256": "84cfe5ebe06fe35d1062912b863222eba11614de9638768e94e61ac43ae0c3a4",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Full Liyue Unsplit Ver.zip",
-      "size": 54503,
-      "sha256": "082cc74504bf148bc460f0a098b35a17311a8e93c4b53f3742d8d52ce637848f",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 55034,
+      "sha256": "859ff962bdf61f03a916cfd545dbe0f6e93e8753018617296fa271e277921872",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Full Mondstadt Split Ver.zip",
-      "size": 23712,
-      "sha256": "feb6ae0a1c5c3a0a3900bc92b29173e35e07d3cca3b5f18422798e88242d0679",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 24600,
+      "sha256": "fdffd3728a9839fe5833fb804e3b90baa175e54ce58b530fdb7cf470552bfb53",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Full Mondstadt Unsplit Ver.zip",
-      "size": 21266,
-      "sha256": "696dbdbbb65a4d01b10d6c534ae72a7750df6fb4e4fcf3354029249ef20de20b",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 21447,
+      "sha256": "e93887a5c0e48a59ff14439f2ff43a2fec04b88908e18521e0b045af67c06b65",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
-      "path": "Data/Full Mora Chests of Fontaine.zip",
-      "size": 12361,
-      "sha256": "e4655ee1431898e907202f90895c1fd4c3fa6504cfa0fa61e2df1bc86d960ceb",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Mora Chests Of Fontaine.zip",
+      "size": 12096,
+      "sha256": "9677a22d3c23abdbc20852dffc9a90a20d13c30505272bd04f3518a856e73b1a",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Mora Chests of Fontaine.zip"
+      ]
     },
     {
-      "path": "Data/Full Mora Chests of Inazuma.zip",
-      "size": 4933,
-      "sha256": "063bbb48ddfd4459bd0cce0c18c8d9e23016d901e87d21c2e244f3d099ebaf09",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Mora Chests Of Inazuma.zip",
+      "size": 5039,
+      "sha256": "625a8addb4bfb61b63610b9884f2a9f20e0bf6eaaa9f5ccbece8b39677b8b656",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Mora Chests of Inazuma.zip"
+      ]
     },
     {
-      "path": "Data/Full Mora Chests of Liyue.zip",
-      "size": 7212,
-      "sha256": "fd59ff8e20285019e721482854458392cbb970d64f7fb69c8f9933c77e57ebfe",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Mora Chests Of Liyue.zip",
+      "size": 7379,
+      "sha256": "cdfeaebb0543311b70751688e1c44ce441c468c91b598c173b5c891ecb57337e",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Mora Chests of Liyue.zip"
+      ]
     },
     {
-      "path": "Data/Full Mora Chests of Natlan.zip",
-      "size": 12157,
-      "sha256": "c6688457cf9cab54785a6238ad5feb1ca7f8f7ab8b3de8be251b7a86663545b5",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Mora Chests Of Natlan.zip",
+      "size": 12323,
+      "sha256": "77c5240a1c0ddf909daf5d419acdac017cfc53e39b0610f2a1ddef56583ebc41",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Mora Chests of Natlan.zip"
+      ]
     },
     {
-      "path": "Data/Full Mora Chests of Nod-Krai.zip",
-      "size": 6557,
-      "sha256": "0ec91ee7cdeabf030cdd798fad9c41f8777818bab8976feabadb317f7cce35d4",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Mora Chests Of Nod-Krai.zip",
+      "size": 6703,
+      "sha256": "738afe5a1939d13215b0d9d64a16b9fda5528ce53b1694a1cd1f9e1767125255",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Mora Chests of Nod-Krai.zip"
+      ]
     },
     {
-      "path": "Data/Full Mora Chests of Snezhnaya.zip",
-      "size": 6652,
-      "sha256": "c4b3d6f8cbd2d712dd9d5618600fd95d6be144c046f4c57010fb572a746025e1",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Mora Chests Of Snezhnaya.zip",
+      "size": 6781,
+      "sha256": "ece9ae61bd44fa6b48a343a2dff1f8bcf0acb38cb04e7bd49e5f2bda81886018",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Mora Chests of Snezhnaya.zip"
+      ]
     },
     {
-      "path": "Data/Full Mora Chests of Sumeru.zip",
-      "size": 17226,
-      "sha256": "c4ee0e54bb1663d8411a4d782766064d2e636a446bba8141f6fea935558c663d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Mora Chests Of Sumeru.zip",
+      "size": 17530,
+      "sha256": "12b04bc92df6dc954c2b9f37cdaf086a2ba05c99e5c2e22b76659206309636d0",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Mora Chests of Sumeru.zip"
+      ]
     },
     {
-      "path": "Data/Full Mora Chests of The Chasm.zip",
-      "size": 2626,
-      "sha256": "bac4e7b30df4e1f97dad1e7d01741abb87033a0a134de49e5ebdaa7702013db7",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Mora Chests Of The Chasm.zip",
+      "size": 2614,
+      "sha256": "708d9ef05652ff559f42dd565aba5ed75d936610d1d5724c615abf104173e151",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Mora Chests of The Chasm.zip"
+      ]
     },
     {
-      "path": "Data/Full Mora Chests of Windrest Peak.zip",
-      "size": 2440,
-      "sha256": "1a67dfb54eb1cb04fa23d207134dc7a99956d75cbd11c646482558a019e8baa5",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Mora Chests Of Windrest Peak.zip",
+      "size": 2421,
+      "sha256": "3875ca9d58505c1503d8133cdb7009cbd602c3c10c9f3146ed6ec84e4554ca39",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Mora Chests of Windrest Peak.zip"
+      ]
     },
     {
       "path": "Data/Full Natlan Split Ver.zip",
-      "size": 67926,
-      "sha256": "97ce82bf5c08a6f27a139337b4748c360311a0380206990f4e4eb097539a2277",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 68973,
+      "sha256": "39e11bc046971c8b0841794c1422b4771dcb445150047ce51f41615a4be7121f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Full Natlan Unsplit Ver.zip",
-      "size": 65464,
-      "sha256": "8d23ff23dace963e64748cc94da745d7c71c411293e4469188369a2e5492c699",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 65817,
+      "sha256": "98b63af2d1714f8509b9cd93289184ae4b0b905c182e6dd73327dc7f91da2f8f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Full Nod-Krai Unsplit Ver.zip",
-      "size": 14864,
-      "sha256": "4ed77999f42284330091738669f1848db6dbe96c9290a505be64a3d75b9b714d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 15049,
+      "sha256": "763b5445aa2646b1a8aef7334a543fd2debf8295c06590ebdaa582f200b76fb7",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
-      "path": "Data/Full Plume of Purifying Light of Sumeru.zip",
-      "size": 2492,
-      "sha256": "c461e9ae5f9763c626e1ac3c71fefbe542bd73980eb2338648937839a6c8a67a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Plume Of Purifying Light Of Sumeru.zip",
+      "size": 2467,
+      "sha256": "dd95f7b2551d6eff57ec32ea9962eb2fd5149960232861ffc9921bebe3ef1975",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Plume of Purifying Light of Sumeru.zip"
+      ]
     },
     {
-      "path": "Data/Full Pyroculus of Natlan.zip",
-      "size": 8122,
-      "sha256": "c19a9c22dcaff6d774fdab65e8e027dcef214fbfff31db38b3a31d1ffd986a99",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Pyroculus Of Natlan.zip",
+      "size": 8290,
+      "sha256": "4122f82d03e33c86b4ff26777984bdbe815711b46e9e892c4baff6f38b716c93",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Pyroculus of Natlan.zip"
+      ]
     },
     {
-      "path": "Data/Full Pyroculus of the Ancient Sacred Mountain.zip",
-      "size": 2441,
-      "sha256": "0990edd3b1db7baab1e282de21ef30d0dbc4ab8b86ab13d31b33fa95d36f648b",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Pyroculus Of The Ancient Sacred Mountain.zip",
+      "size": 2417,
+      "sha256": "6d8905467e36a14458d6f5746bbe554ce5a4b6a3b3bb222444a2e0f823ff30a5",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Pyroculus of the Ancient Sacred Mountain.zip"
+      ]
     },
     {
       "path": "Data/Full Sea Of Bygone Eras Unsplit Ver.zip",
-      "size": 6710,
-      "sha256": "e850c5b399cc11862a91f405e03c7aaa91c683c3f995b4dcf1813aeeeae05415",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6859,
+      "sha256": "3c00a24f04f64500e3c7692b2c15c9837c7e0e5e4f8e6bccdd9f1b652e8232f4",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
-      "path": "Data/Full Shadow Wingdrops of Snezhnaya.zip",
-      "size": 5635,
-      "sha256": "e8c534eb309ac4398d45add05364cd8ab9a7fde57f33372ca2a7a4adb8613f26",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Shadow Wingdrops Of Snezhnaya.zip",
+      "size": 5728,
+      "sha256": "873ce4c5664278607ed39abde4232ef0fe91d7579fd2eb1f9a93a00378c748a2",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Shadow Wingdrops of Snezhnaya.zip"
+      ]
     },
     {
       "path": "Data/Full Snezhnaya Split Ver.zip",
-      "size": 53650,
-      "sha256": "2c89a30a60de7d824e67bd1d1979f0a6fb0af7dc7f4c4dd1921678c6e3f3ad0f",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 54415,
+      "sha256": "174915f6b7062f693d83dda4a0a736e293dea0bef81ac3cd97d77e560e7b82b6",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Full Snezhnaya Unsplit Ver.zip",
-      "size": 51040,
-      "sha256": "290ed9b28dde55f130be9dea6161f1a288b2979e01b7ea8a3869face7720c0e8",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 51298,
+      "sha256": "443d2de931f92d10fc136302c4fc3e0b178994f40534e8ade6885c99ff86713c",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Full Sumeru Split Ver.zip",
-      "size": 168837,
-      "sha256": "3f2385be3727f0b0cfbf353925c0c73a35d8983b964a52d0fee380805d3c0529",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 172001,
+      "sha256": "e20d05651480755eba9f028ad8c2de9d946278451d8729229a1d8078b487e71a",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Full Sumeru Unsplit Ver.zip",
-      "size": 161380,
-      "sha256": "bd491435070ee2674443d38d68f0ae2f2411d972db064ee3a04e78e61de5bfe1",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 163089,
+      "sha256": "37e0eabf768325d105655494c04691f5e2f89b9e250ec5cfd51b6311d3058270",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
-      "path": "Data/Full Teleport Waypoints of Dragonspine.zip",
-      "size": 2141,
-      "sha256": "837b9e072bbdaa4052e6c5df5b01225ffe02b5a47ca8396b7ac1401a01834e56",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Teleport Waypoints Of Dragonspine.zip",
+      "size": 2090,
+      "sha256": "2fb31775e124b3719a269834843ca3f24e27c9d0141d70e39db12e9562a79fcb",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Teleport Waypoints of Dragonspine.zip"
+      ]
     },
     {
-      "path": "Data/Full Teleport Waypoints of Fontaine.zip",
-      "size": 4211,
-      "sha256": "2cd75be2e10b04e204a86bcf7b8cc97a3aeabd721afd4a0894ed21e0dac9dba6",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Teleport Waypoints Of Fontaine.zip",
+      "size": 4258,
+      "sha256": "f71d59881b467953607b76edea672e813c27269d08d8f3334d14e4c71d47bcf5",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Teleport Waypoints of Fontaine.zip"
+      ]
     },
     {
-      "path": "Data/Full Teleport Waypoints of Inazuma.zip",
-      "size": 3338,
-      "sha256": "46336438f52ec4283e605ee49693e3dbd7df3b09ade488a21eb178686fdabd4d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Teleport Waypoints Of Inazuma.zip",
+      "size": 3357,
+      "sha256": "9d21d732785d2e3f22f6b2cd256fbf9301ff6658bdc545ed95bba93cfd455a7a",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Teleport Waypoints of Inazuma.zip"
+      ]
     },
     {
-      "path": "Data/Full Teleport Waypoints of Liyue.zip",
-      "size": 3317,
-      "sha256": "513cda34e0b564b98d05382149c35607af62cec2c167cd797463fff2c1349102",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Teleport Waypoints Of Liyue.zip",
+      "size": 3364,
+      "sha256": "b859ef34c04f45d1a290370e3a45d45c048654c4a6b696d3983c1c01f870c0e1",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Teleport Waypoints of Liyue.zip"
+      ]
     },
     {
-      "path": "Data/Full Teleport Waypoints of Mondstadt.zip",
-      "size": 2633,
-      "sha256": "cd22b441817293148081abba6043adfdfbcfbb7989540502276de35ee7d3dcba",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Teleport Waypoints Of Mondstadt.zip",
+      "size": 2615,
+      "sha256": "87370414e686db29e35f099c9db9cd7874f97976a23725fb8865aeb7047d366f",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Teleport Waypoints of Mondstadt.zip"
+      ]
     },
     {
-      "path": "Data/Full Teleport Waypoints of Natlan.zip",
-      "size": 5168,
-      "sha256": "e7d8c03505f127c3fdff969100c35b9d8c5ff6c190c67e9f44365885f717906b",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Teleport Waypoints Of Natlan.zip",
+      "size": 5244,
+      "sha256": "aa696d570d3fd5d42a5ec96af39003076662a34f04dc0c53f247aec97d4f5b8e",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Teleport Waypoints of Natlan.zip"
+      ]
     },
     {
-      "path": "Data/Full Teleport Waypoints of Nod-Krai.zip",
-      "size": 3859,
-      "sha256": "e7eccc156b3cb00d39748323ae339f314822fab48b9b596424bcbd4fbd143c41",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Teleport Waypoints Of Nod-Krai.zip",
+      "size": 3916,
+      "sha256": "a2fa04f8b576e37b8b3470ee0142996b04e93ff7974d29f4cafaae19fc36ebcf",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Teleport Waypoints of Nod-Krai.zip"
+      ]
     },
     {
-      "path": "Data/Full Teleport Waypoints of Snezhnaya.zip",
-      "size": 4292,
-      "sha256": "5e047855cc0c4746cad63cb31c3239a7f92002a2486d7a049d39b06c2cf5afee",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Teleport Waypoints Of Snezhnaya.zip",
+      "size": 4370,
+      "sha256": "80f135ef43e60cd59058ca93e2068f41f2c27000ccecda304058daeeab324266",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Teleport Waypoints of Snezhnaya.zip"
+      ]
     },
     {
-      "path": "Data/Full Teleport Waypoints of Sumeru.zip",
-      "size": 4740,
-      "sha256": "f0464ea7e480f71bba655a78fdc08a959297b2e333a915341399078dee4e79db",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Teleport Waypoints Of Sumeru.zip",
+      "size": 4842,
+      "sha256": "9bd2be834987c3b0679d2a00d72268717b67754d5fb68da24dcbdbac7a020c64",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Teleport Waypoints of Sumeru.zip"
+      ]
     },
     {
-      "path": "Data/Full Teleport Waypoints of The Chasm.zip",
-      "size": 1976,
-      "sha256": "f59c8e3b76ea0e50a4a523ad75db12674381c5af7ba856594338f0795596871b",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Full Teleport Waypoints Of The Chasm.zip",
+      "size": 1920,
+      "sha256": "043bbcf1cc0585d81fcf9a195cab7e2d2ba8f98f45d8eb01cd2869267872d18d",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Full Teleport Waypoints of The Chasm.zip"
+      ]
     },
     {
       "path": "Data/Geoculus de Liyue (Completo).zip",
-      "size": 5160,
-      "sha256": "b279b9a12db1a9a20f93c9853de91c655141c4676c12038b40b630491aeb589d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5272,
+      "sha256": "1ba89f89348551bf6284a0ea515bebeacc0f1a49e36d89e5cabe18757aae39aa",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
-      "path": "Data/Gota de Asas Sombrias de Snezhnaya (Completo).zip",
-      "size": 5729,
-      "sha256": "fbf17534c2ea3804cb0812ef324e6bc61b362fcb86a7d66a70c0463b50b1641b",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Gotas de Asas Sombrias de Snezhnaya (Completas).zip",
+      "size": 5837,
+      "sha256": "12fd15d127c44f0615861318eae9223a594fdb8bbdeb924ae2e6838751906569",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Gota de Asas Sombrias de Snezhnaya (Completo).zip"
+      ]
     },
     {
       "path": "Data/Hydroculus de Fontaine (Completo).zip",
-      "size": 7287,
-      "sha256": "30ca13e704da1134fdd7e0907c0b7c4fa7435cfdc0145b5b25352f4f930639f4",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7437,
+      "sha256": "10a86e97fb91b174bbcbc4eeee2ea2c6bc78fd62ea4e4b832e67d1b2ec4f0df2",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Hydroculus do Mar Antigo (Completo).zip",
-      "size": 2927,
-      "sha256": "4afa66ca25c81f77571786b26cc16525125c8f857ccb9b3034dbecb606c87b03",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2955,
+      "sha256": "cce42be61bf79b73648b0030d84ebe1ae195821c2e27784fdf3d25ed4a1bfa15",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Inazuma Completo - Versão Combinada.zip",
-      "size": 73667,
-      "sha256": "d670208274e984a59d872db2ae7fa3bd9560d70b4f4b12b45932bf61ffca4a6e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 74277,
+      "sha256": "1377923182ed34c7f2363105c1a9fdcc567d88f75fbd66dd0cf03df6e3a02fc4",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Inazuma Completo - Versão Separada.zip",
-      "size": 77128,
-      "sha256": "36da30b2b7729f7347a7d0cc0410e64cc09e7a4cbd64b123fd171c535158d01d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 78482,
+      "sha256": "12eda2363ff186c3aff1eadf99e460ea434a1f6e4d01665027629f9306be36fe",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Liyue Completo - Versão Combinada.zip",
-      "size": 55055,
-      "sha256": "48da61bb2de051576bddde83dff55232b263e45a390fb016c8d2ad2e9c9804a7",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 55582,
+      "sha256": "49fca1fb430f96165793785f5bd5a5dd4ad2378909d3b2276a65a1c682c61dc9",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Liyue Completo - Versão Separada.zip",
-      "size": 58208,
-      "sha256": "128f28a0ca2c02fa490ecdbbd6c7f89e2626e6c5a80752eae6d6b9441b6a95a9",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 59670,
+      "sha256": "fa24d06c14747546a34327d966667f94a1716f2b7e9d9ae2b8746d0731b46455",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Mar Antigo Completo - Versão Combinada.zip",
-      "size": 6967,
-      "sha256": "3ae46512509c0bb9c723d09ca83f483a77d65518168d8e431d8e34b3cf71b77c",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7157,
+      "sha256": "6e47cf7700092809a9e50d2c4d6f3b91c02812c6f71b990bc348114ed46140a3",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Mondstadt Completo - Versão Combinada.zip",
-      "size": 21587,
-      "sha256": "5b1cfcce00a781c4acd47a9571b32da9666110ffe6c70ec8da55e110a0c4c471",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 21732,
+      "sha256": "386dae70ce28868bf441da3f40b87ed03af6fbc33f6ce0a7483a00cbfaa9008d",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Mondstadt Completo - Versão Separada.zip",
-      "size": 24347,
-      "sha256": "7dffbe6b4feb583e6a065af73a6da4eec0f046f2b75da0b00cb7764b216e180e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 25197,
+      "sha256": "be76ade88a79082086cac3acdaa18ec1142b8baeb18f758d346ae9f9fea734d9",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
-      "path": "Data/Montanha Sagrada Antiga Completo - Versão Combinada.zip",
-      "size": 6280,
-      "sha256": "030aa56374840c003fe15a28d7f9ccbb974e912c54434a1d2178380ba9e12c74",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Montanha Sagrada Antiga Completa - Versão Combinada.zip",
+      "size": 6408,
+      "sha256": "5a7dc67bf143549bcbf899639e8496a12099e37a9be3d73d5e58a921185c92b7",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Montanha Sagrada Antiga Completo - Versão Combinada.zip"
+      ]
     },
     {
       "path": "Data/Natlan Completo - Versão Combinada.zip",
-      "size": 66569,
-      "sha256": "e658e9837e029d078eaf6bc444b3f22aea57384547dcbf94f0cc182718db179e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 66838,
+      "sha256": "4a2f96bff4bf7225a3f79b385b3336d7bf7cb7524778a25e570dd566dea76dff",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Natlan Completo - Versão Separada.zip",
-      "size": 69137,
-      "sha256": "2c477d54245cb49226ffe15e2a06775a60ea1b20a48cf7296c98369e3a87aa7e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 70148,
+      "sha256": "652563dcc45b71e69a48ef9c5fca72ac40ee94e8a0201fe8785c6c183e380cd9",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Nod-Krai Completo - Versão Combinada.zip",
-      "size": 15223,
-      "sha256": "f84945ad6e256554efb9c23d7e25534a1a4b659ad86e1c6a77d8f350cb8a63b4",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 15396,
+      "sha256": "1a63d770f1b5f0c8a90f0289984142412dc7d6fe791a086db027b7050772966a",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
-      "path": "Data/Plumas da Luz Purificadora de Sumeru (Completo).zip",
-      "size": 2555,
-      "sha256": "f0de9d1b0164681c122a8616b10447f7377188d4e424e699fcdf127a006e6f88",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Plumas da Luz Purificadora de Sumeru (Completas).zip",
+      "size": 2537,
+      "sha256": "0904eec3dcc5ecb1c842169b999fc7aa418389265c904c1de15dfbe82415d9f8",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Plumas da Luz Purificadora de Sumeru (Completo).zip"
+      ]
     },
     {
-      "path": "Data/Pontos de Teleporte da Espinha do Dragão (Completo).zip",
-      "size": 2265,
-      "sha256": "e5661741279ad4f017dae8d7e3f81d66538ac86ae9cd1aba8453b12b5d4e0bb2",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Pontos de Teleporte da Espinha do Dragão (Completos).zip",
+      "size": 2221,
+      "sha256": "e36a58218dc893727a5dbae6c55224e6812221d6571e02ea851c624b7983b55c",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Pontos de Teleporte da Espinha do Dragão (Completo).zip"
+      ]
     },
     {
-      "path": "Data/Pontos de Teleporte de Fontaine (Completo).zip",
-      "size": 4294,
-      "sha256": "4379087a4b853fbbadc0d0425670e81aea10a921ff921ba2f0868e3a3fb97684",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Pontos de Teleporte de Fontaine (Completos).zip",
+      "size": 4352,
+      "sha256": "5511f75049d3a73b1941aeb02ed5e41b91b14fd9b40d3d783e71483ee1b0a893",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Pontos de Teleporte de Fontaine (Completo).zip"
+      ]
     },
     {
-      "path": "Data/Pontos de Teleporte de Inazuma (Completo).zip",
-      "size": 3413,
-      "sha256": "c1e7196205fa05ca8704a2cc8a5cba40c86b4fa16146641319a1e0c0a4f15bec",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Pontos de Teleporte de Inazuma (Completos).zip",
+      "size": 3438,
+      "sha256": "e57266f04444c1e19f8af2eee58569cf5693942e42b175f7fdf178bfb615146b",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Pontos de Teleporte de Inazuma (Completo).zip"
+      ]
     },
     {
-      "path": "Data/Pontos de Teleporte de Liyue (Completo).zip",
-      "size": 3401,
-      "sha256": "524d1e204f6119da6bd103e45f252af9f8db00b5ecfebb6be09b68a2dcc77087",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Pontos de Teleporte de Liyue (Completos).zip",
+      "size": 3463,
+      "sha256": "dffcd65ee1e7259319289d699a2230fb15e198072225fe735c76c1de20c466bf",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Pontos de Teleporte de Liyue (Completo).zip"
+      ]
     },
     {
-      "path": "Data/Pontos de Teleporte de Mondstadt (Completo).zip",
-      "size": 2713,
-      "sha256": "389163f0d4e3f12fea681ce35717093b7a368c4173d7fac60232ef89ada45529",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Pontos de Teleporte de Mondstadt (Completos).zip",
+      "size": 2706,
+      "sha256": "7b4ec9cd1acd9abc5ebe6b7defffd17cc86aa7e2d12280f29e603834b0b6de73",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Pontos de Teleporte de Mondstadt (Completo).zip"
+      ]
     },
     {
-      "path": "Data/Pontos de Teleporte de Natlan (Completo).zip",
-      "size": 5255,
-      "sha256": "2348d087272cb11f4ee7ef98e08322fc66dae98e72946fce0dd6fef5ceec280e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Pontos de Teleporte de Natlan (Completos).zip",
+      "size": 5338,
+      "sha256": "c001c9d7656c3d0cc572d1c392622626d75d25bc5b106c1649968988c7145569",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Pontos de Teleporte de Natlan (Completo).zip"
+      ]
     },
     {
-      "path": "Data/Pontos de Teleporte de Nod-Krai (Completo).zip",
-      "size": 3940,
-      "sha256": "51c8909008fd7ddb561be4dce07a8351efb481702f2d1802e6d3fd563e60e413",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Pontos de Teleporte de Nod-Krai (Completos).zip",
+      "size": 4007,
+      "sha256": "7533a5ba69f763a206b305c409d3cc6121781f85b1aa095726c5434769fd1224",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Pontos de Teleporte de Nod-Krai (Completo).zip"
+      ]
     },
     {
-      "path": "Data/Pontos de Teleporte de Snezhnaya (Completo).zip",
-      "size": 4381,
-      "sha256": "caeb37c2a6a66e3132824df4b6c337e45753a212b3cb5974e6e8c32b59951210",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Pontos de Teleporte de Snezhnaya (Completos).zip",
+      "size": 4463,
+      "sha256": "3b47b937145449bc9f9e9f85f67f9eb49fbb65948830cf3914245527977e7ed1",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Pontos de Teleporte de Snezhnaya (Completo).zip"
+      ]
     },
     {
-      "path": "Data/Pontos de Teleporte de Sumeru (Completo).zip",
-      "size": 4812,
-      "sha256": "1e4224d353705ec113215983e9ddec6630cc9fd169bc6f8887e32119621937f5",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Pontos de Teleporte de Sumeru (Completos).zip",
+      "size": 4927,
+      "sha256": "fc48cb5fdd3c68a3181998045855e106cbab7580a90b3a4f3a4a825d979ae696",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Pontos de Teleporte de Sumeru (Completo).zip"
+      ]
     },
     {
-      "path": "Data/Pontos de Teleporte do Despenhadeiro (Completo).zip",
-      "size": 2082,
-      "sha256": "dca05de6b11fdbd0a09bafe7dd792eabba1e77f323e9a3bfad9e8fe156f2d362",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Pontos de Teleporte do Despenhadeiro (Completos).zip",
+      "size": 2034,
+      "sha256": "e1a8680adab894af5bbb8a5468b277b77557937967ca1acc437cd72d55cf8984",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Pontos de Teleporte do Despenhadeiro (Completo).zip"
+      ]
     },
     {
       "path": "Data/Pyroculus da Montanha Sagrada Antiga (Completo).zip",
-      "size": 2486,
-      "sha256": "81366a6368003edf5bde044b37b21e86836afc57da98374756fe8345f31a400d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2466,
+      "sha256": "48b5301eac25f17901f82a1ecab5d5ad044ce961aa9b25ca8f34d37ea3631592",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Pyroculus de Natlan (Completo).zip",
-      "size": 8185,
-      "sha256": "397191a26752642692b6015f50dcf30d5cfe4206e8329edb37657f740984e966",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 8360,
+      "sha256": "98a619748a376c7547e11d66b96b75fee7b0de4c57511d009d9e4ed5863f0b6d",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Snezhnaya Completo - Versão Combinada.zip",
-      "size": 52037,
-      "sha256": "e4f360250d258838e6131906c7cca4c50bae1ec7b11ac1e70f1aba38e6935e49",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 52287,
+      "sha256": "dd07e2a3a2da15a9a6606d03578a06319ab033f2d2567814594583f5d0073461",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Snezhnaya Completo - Versão Separada.zip",
-      "size": 54950,
-      "sha256": "c2e4a0cf1ac824a4ab7ef42c05d7749600be0b86bf78d9b5cfac3995993ffc59",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 55746,
+      "sha256": "36f457cbb11d6aa8a30f2cac70aa0e32496092e12296ad3c9a682931bbf8137a",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Sumeru Completo - Versão Combinada.zip",
-      "size": 162887,
-      "sha256": "7ea2cde6374fd3b3724cbe33975f4e9f930cbf49fcf0cf678322d9c136aae54b",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 164580,
+      "sha256": "6b0b0c6420126136be0ef7680551589e7e2cc052e2061f147915453d9784130b",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Sumeru Completo - Versão Separada.zip",
-      "size": 171073,
-      "sha256": "255cb8f03b009d4695c2a81bf7096a9ccbad2219836c38e11cea13cbfb565c2a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 174192,
+      "sha256": "1e754d9a4dfecfac3f3c0851d56e2138b50362828f189e68087e3f215ced7e21",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Biển Kỷ Nguyên Cũ Bản Gộp.zip",
-      "size": 8183,
-      "sha256": "842cb04782be93c74b62e7bf72ff4aeab61fe2aa46e346fdd60945abc4809e21",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7798,
+      "sha256": "f3e09bc77c63492a9fb3fdcf7b997842301bcafb9050be8652be2f3181d881e2",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Băng Thần Đồng Snezhnaya.zip",
-      "size": 7482,
-      "sha256": "59ffbf56c67065332a7f727f15e274255f528ef5752599954f06c6055d9acba7",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7608,
+      "sha256": "c57bcd5a98975f7931a70b909b829f490299ad1f0ad2149d3478bf717e6e5b74",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Fontaine Bản Chia.zip",
-      "size": 80865,
-      "sha256": "4c70ee774c16c2a87adb28802c092f697b72263298537a6f24208d7d6d190a23",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 82130,
+      "sha256": "e27ac05e5a15c684354327ce7561897b6188769c17ae509ad1b33fa262bb55eb",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Fontaine Bản Gộp.zip",
-      "size": 78341,
-      "sha256": "a03a056f873786c51e78ab805b7aea47ff660625b9e9acec8ae79471cea3584c",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 77972,
+      "sha256": "841275038885e1196a353bc79a2a6e3b1e07f4dfee3a75e12a02df0d9802b11c",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Giọt Cảnh Ánh Sinh Snezhnaya.zip",
-      "size": 5738,
-      "sha256": "13519886709bf294acb6896b6e3a13122b9eef0b88c7371eb464c315cd440c77",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5832,
+      "sha256": "025fd6ef8e59c3c919c5ab325794ada31e23a871b13f959ffb7040457fe02653",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Hỏa Thần Đồng Natlan.zip",
-      "size": 8296,
-      "sha256": "f9ad98904b7e380002f147027fa15c09570b52c1003e830cec9351460b3dfba0",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 8462,
+      "sha256": "dbfe23974925036d8963b8465208360e009a15175245613e6ec8191e4cb329d9",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Hỏa Thần Đồng Núi Thánh Viễn Cổ.zip",
-      "size": 2597,
-      "sha256": "8e5cdefb71c897a83256bacb70e7e6977ef5cb908a11c935b356e7dbe618fc93",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2574,
+      "sha256": "5b5c692e7a8e2270330957657a39e27dbb43c35509c8bd5070c626f34d64ae4d",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Inazuma Bản Chia.zip",
-      "size": 75619,
-      "sha256": "33ced7d27003beed92f4df27f128c3a81dbcc9b8def029d8fe5d4f9b804b535b",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 76943,
+      "sha256": "7d2dcfda7a954697743c54d350b73d22bd5abb114911c17a9870885457560a52",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Inazuma Bản Gộp.zip",
-      "size": 74028,
-      "sha256": "13a517d5b4d4729e9f3cd62bb451f1be952f7c95f770b31d05e6938c7ae3f884",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 73455,
+      "sha256": "92977093dbdc313eaadbbec3a355710797d086f7825bfc3383d642e20662a66a",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Liyue Bản Chia.zip",
-      "size": 57377,
-      "sha256": "99165583aaef46e1ed8f5d83e83bc815c9ac2543cec8379aa9edb1c3539dbe54",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 58832,
+      "sha256": "43a011e0f6644acf51dcf4b2ff9174e8f4b6589bfe20e753426d6ac3ca63c679",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Liyue Bản Gộp.zip",
-      "size": 54979,
-      "sha256": "ce3d671e2cb73a815fded0860fafaf5c5fc1e986054f2248f4a1b18ed327b4cf",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 54717,
+      "sha256": "b3141f14e71141782bbae03518d3e9410e434ea4c66d13db635c84f562e95b9b",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Long Tích Tuyết Sơn Bản Chia.zip",
-      "size": 19842,
-      "sha256": "da4c47d25a34fc326d3263223a966dc7f591e00f76b60d305a70d07e03dc9b25",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 20428,
+      "sha256": "d968bae16f30294a49d30343f92c75070b2d0f60504333e366e1fcebad31c24b",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Long Tích Tuyết Sơn Bản Gộp.zip",
-      "size": 17120,
-      "sha256": "3d1e22ed6724c91736aab8668f2e85005e17c42d66122bfd5431ed2cc118ca61",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 16857,
+      "sha256": "f97a6bd820e179dd7b80295348d053b0a1aaa66788fc8c0603c3ddad61b46243",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Lôi Thần Đồng Inazuma.zip",
-      "size": 6363,
-      "sha256": "8d386bcc271e3f1f3658839f9f594ad70057600ea68e84c624e7bb5a257c144b",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6516,
+      "sha256": "928af7c6d110b5c5f34e5ae45301ba95e9ef1a4cb05181f45f5faecb2c55aac9",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Mondstadt Bản Chia.zip",
-      "size": 24008,
-      "sha256": "67d315b0f9795199d0e3324f042d9b65e7cd0069c3ae2b1806a61c355b0ab549",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 24899,
+      "sha256": "71997a1ea976010425a579d2d73451097b5631451a57cdce04c9d7ba2a97e779",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Mondstadt Bản Gộp.zip",
-      "size": 21721,
-      "sha256": "32a3ef74dee7ae85c31a482373f9e581b95c71963a31aae9978e3e3ebcbbe2c8",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 21457,
+      "sha256": "ceefc6244e3b4ffdee067680a5ec52a24d30c464a151ee986a9d91009313da4b",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Mã Não Đỏ Thẫm Long Tích Tuyết Sơn.zip",
-      "size": 3153,
-      "sha256": "90544618f82c969b68f6da89f410cf1f23c44b2334a5aeed3844ff7d54957541",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3138,
+      "sha256": "4999675f8916b508b09c9bdfbcb95bc522b8aa9dc34f2b27058070140c845d65",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Natlan Bản Chia.zip",
-      "size": 68015,
-      "sha256": "c4bca6d1990a093428550de5494822980633d9223b5fb21a7ae1e4f7b8b102ed",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 69077,
+      "sha256": "f250abf70ab83106044b88431c5350e0d07f1de70ad274c4c4d20dbded8f792e",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Natlan Bản Gộp.zip",
-      "size": 66673,
-      "sha256": "3c11fafd9d533897829428c65c4e6f62fe1bf7fd3097fb050e923aa59057bf7c",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 66292,
+      "sha256": "fb5c9ec42d548a2b885d2d91eb422289e3c3aea073594112d42168512220bb6f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Nham Thần Đồng Liyue.zip",
-      "size": 5266,
-      "sha256": "427255aa9b9e4e2f9f3b2c9a65eab7300430e0082025a7c723593245a11ca8d6",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5375,
+      "sha256": "70897c9deac322c66dbedd6fcfc630f457c5a44ba7e6c418f459b653174dc8b1",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Nod-Krai Bản Gộp.zip",
-      "size": 15786,
-      "sha256": "03fdabba2ceb8092ef8c759d8ff97aa23524c5b3f813cf1334f6cde41de9d1bf",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 15467,
+      "sha256": "777570e51c626f9f56c0a42a23e0013d106ada6f018b5fe1d1277f86e007da25",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Núi Thánh Viễn Cổ Bản Gộp.zip",
-      "size": 6983,
-      "sha256": "1232ae3bb54f7814e265ef20a2ddd4eeddcd43125bd804f7a02f5ee3a8e83b81",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6662,
+      "sha256": "117bd727a5bb8424598ac29247312195392db954b0644df6bad03562088774fc",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Phong Thần Đồng Mondstadt.zip",
-      "size": 3243,
-      "sha256": "f21aa6b561513008f976e1790829d8368a98937f0b1bfeacae2ada40dfdcc88e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3249,
+      "sha256": "800a954041ac08a0a6fed0148d03964a2f4f23ed8887aef81a266201c2fb1639",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Rương Mora Fontaine.zip",
-      "size": 12100,
-      "sha256": "39be6786ebf694babb9a7030822a3dca3d250a62c4c0de9b3185edca71d417bc",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 12253,
+      "sha256": "dd4f8865c5e18e818d3413b91419c459827223096cd25e3fc4363a872fa758f6",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Rương Mora Inazuma.zip",
-      "size": 5093,
-      "sha256": "d9b3f0e72684c991613667bebca4bf86b76c7206bda1c643ae9ab6b9704362c1",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5189,
+      "sha256": "feb1b3bdce8e7889cbfaf62632cdd83d67b6ccd80ee27fc5e102f5a09c72e538",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Rương Mora Liyue.zip",
-      "size": 7386,
-      "sha256": "54796d493023bc99a087a93307e50d462229f4448d1fd025a9a541504cf09b0c",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7545,
+      "sha256": "24e9b86e0480f9d55f2e8ac1f2f36a570dd86b309cb4e20a1ee8a869fb73d32d",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Rương Mora Natlan.zip",
-      "size": 12256,
-      "sha256": "dc023e4c0899b17752dd816bbf49b5456595521909b6c3c3fbb0ad677b94039e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 12407,
+      "sha256": "a592508370ea30c5e1b146a04bf7ffd3122ebf373408efa67d545d3e761c47f5",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Rương Mora Nod-Krai.zip",
-      "size": 6725,
-      "sha256": "46e0089f09c49f7444b2e17402450b4829dec0cd4ec8a7ff98f87a481921ab02",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6859,
+      "sha256": "6276ab3d6a0d95f5193d995c0ed58b1db727c6b5994b691ae2b655a25edc87ea",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Rương Mora Núi Gió Lặng.zip",
-      "size": 2616,
-      "sha256": "610b0f26e0010a32f9554a506eabcce979fe8ec42ad65bf43d8af41c88343b01",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2590,
+      "sha256": "350332286d3dd79cce20553d32db8cd93ec83365f4dcc5057378c9f37fa44589",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Rương Mora Snezhnaya.zip",
-      "size": 6795,
-      "sha256": "d5f25859751af1c58a27422269405e65cca5a9659b130dc6bf38ec3bd1cc0ac9",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6919,
+      "sha256": "91b5520bae1599f6e563aed7e5cc1e1e72b660bd36cd042a1f4c1c3070b8856f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Rương Mora Sumeru.zip",
-      "size": 17436,
-      "sha256": "cd551e30890ed9e03fd4cd74d399103e56fbe2fdcdd5923e66acbad25ed8c81d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 17717,
+      "sha256": "82188c01a6e0c62621a246c44a111efe13d4e0bceeb8b01b0583ca19907963de",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Rương Mora Vực Đá Sâu.zip",
-      "size": 2823,
-      "sha256": "983475428a61039ff021b4beee78da98661cc6fc11cb8ff89f2ed2e4f862f70c",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2805,
+      "sha256": "59c1ef0bcd702232107db9643bd8e229054d524f26bf0b178919c14f11915906",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Snezhnaya Bản Chia.zip",
-      "size": 53734,
-      "sha256": "c6ca0ac61d91c1264a1e71308471b508920e3126cfb1285fcd4f5085087f97e7",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 54441,
+      "sha256": "17508cc13f8f8793d13fba8eec8b74803b4b4b2a4bdd502e29b2e5a2c6ececfe",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Snezhnaya Bản Gộp.zip",
-      "size": 51926,
-      "sha256": "c3488b07936eea60153f728f1cf0dae7d066d98b31405207866aa0ef202309b4",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 51539,
+      "sha256": "e4807cb914a37f3c60c8393ea1325ba20bae6d8d3444039421b75f5359a46a18",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Sumeru Bản Chia.zip",
-      "size": 168691,
-      "sha256": "8d8841636c074bda3fb344ff1a75e1191ca76bada7bf62a987443c4ae9b8ffcc",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 171839,
+      "sha256": "19ec2f6a5e1e711fc9b1025bc3bb89f3fca494e57f1e9c7d08dbb7824d0e94e8",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Sumeru Bản Gộp.zip",
-      "size": 163295,
-      "sha256": "f713df53b862bc0adf3beb45296e03fe4da6b9a2e7f914b3edfd1316a15224f2",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 162923,
+      "sha256": "edfd2aa90d1b61b3fe59934da1a94410b9c0831ce35a46c04a2006bdae134201",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Thảo Thần Đồng Sumeru.zip",
-      "size": 8976,
-      "sha256": "fccfd1bf0abc3be65078185af93026733277dc4aba471c47aab68e9c4c895766",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 9159,
+      "sha256": "25f1243e1a2bc7d1b7abbe390c33fe2190199c39ef8afa8adf3595be371f319d",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Thủy Thần Đồng Biển Kỷ Nguyên Cũ.zip",
-      "size": 3122,
-      "sha256": "4af0645f12c9373ad624b0376162a41fc866f21178574ed2fef57e90b98d37a9",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3144,
+      "sha256": "8d447f5e5874fc3566dc547459e79798f90a8c3da9d41cdf2bb6392831b4f23f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Thủy Thần Đồng Fontaine.zip",
-      "size": 7417,
-      "sha256": "1982dff3549a1ee571e98ae48c05099cf0de67dcd1e3d19016753cd899650025",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7558,
+      "sha256": "0b2b40829dd4bf4923ff08a71d0359846e538380d65db3a0c841c1fa77f5e0d0",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Tịnh Quang Vũ Sumeru.zip",
-      "size": 2532,
-      "sha256": "3ed3e45abd50091dd99a6e8e7fbe54a9192715932b6c1d64d1300315456cd956",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2506,
+      "sha256": "4c98dbeab386313952c9fd2d298f28ba32d2d0b4429f4bcf140a09f4ba49d3d9",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Điểm Dịch Chuyển Fontaine.zip",
-      "size": 4377,
-      "sha256": "ec5ca6d841ce89191a8fb5cb6f5c8ebc2b7fcd984275f38cca1665f05358bf2b",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 4421,
+      "sha256": "577496b34c0f88fb5caacc60477ad77dafca4a9d05cf697e4432e5f549b07504",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Điểm Dịch Chuyển Inazuma.zip",
-      "size": 3505,
-      "sha256": "88fc1f097590ae48e984bfcb88611a79d660fe717d5623b12ef0d46bdd4fd540",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3519,
+      "sha256": "5a919c25344c230ec211766ad5abdceb3c5f237db532d62c322eec7b9d0617b7",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Điểm Dịch Chuyển Liyue.zip",
-      "size": 3474,
-      "sha256": "0fc7fd6856c5e789e1e9cfcf5a89bae1d12fc0043eff778ee15bf12953bea0d1",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3523,
+      "sha256": "a597756b9c93f3f7e4c8cc18b65d44a0b0de0182f48422cbabd9dec913accd5a",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Điểm Dịch Chuyển Long Tích Tuyết Sơn.zip",
-      "size": 2378,
-      "sha256": "32d7bdc88aaabef2f8f87e0eeebbefb384e10eb279a5ccbfc72d3eeff92dee2a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2322,
+      "sha256": "7d24385b48217e46d754800444c51b19e98d2a9546a9b6b9e14eeb01d02d0fc0",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Điểm Dịch Chuyển Mondstadt.zip",
-      "size": 2803,
-      "sha256": "271e38397300c1fc3d318935b0021f0492efd57aa797edc080dbbe7e1fe3f9a3",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2776,
+      "sha256": "d5ff7c86a8a07136de54d50767ebdd85cc3c046eb43faaa1cfd89eab27048dce",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Điểm Dịch Chuyển Natlan.zip",
-      "size": 5336,
-      "sha256": "eb2a4b930a99ffce2be4758d36608b6a71305c4b72dac3c213ccadc5842a6d85",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5407,
+      "sha256": "c4415374d141dec4e5e712a98e4d0f13ec968caa2dbe06a04b66ed7d833aee59",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Điểm Dịch Chuyển Nod-Krai.zip",
-      "size": 4027,
-      "sha256": "8598c2f29bc4dde91a1df1a94a24f5fe607b36540f0f1f3edeffc9e613508499",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 4078,
+      "sha256": "7c64d49aa13e7a60969f637fcb2786902f13847854b01a1295b246f22f468cd3",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Điểm Dịch Chuyển Snezhnaya.zip",
-      "size": 4457,
-      "sha256": "e50170dbff49232b210908ecee5888bbe57e00496c62f07b76151aae046267bf",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 4534,
+      "sha256": "70e638949526f934fa593addffc0dbe6fee259cb728e9ec26c5d4a53caf72a47",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Điểm Dịch Chuyển Sumeru.zip",
-      "size": 4909,
-      "sha256": "fa7078b1f9ae04459b732ec73068ceea03d8744f066c9f098227efee88a17efc",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5009,
+      "sha256": "ffe2f1227c067b8ddafb613536380895255de3784550481ba3d7af2a8c307408",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Toàn Bộ Điểm Dịch Chuyển Vực Đá Sâu.zip",
-      "size": 2186,
-      "sha256": "a8417c8f29f68decabcf5178e1700cd15cf9bed565e608c5b9cdb289742ef28b",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2121,
+      "sha256": "a7dc29cc4f04800df465454064174a30a815e2e43a66c692ac9f5bca2c8d62bd",
+      "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/Ágata Carmesim da Espinha do Dragão (Completa).zip",
+      "size": 3018,
+      "sha256": "c0b1a53a249e487b43a5c2d8c6e89ff6949e8e4373a19f4af44d60c3e5b78930",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Calcedônia Carmesim da Espinha do Dragão (Completo).zip"
+      ]
     },
     {
       "path": "Data/Анемокул Мондштадта (полный).zip",
-      "size": 3431,
-      "sha256": "b61d94f1f4b1d95116f1ac8b88761007f1e6e580e580af437de20c24648af16f",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3437,
+      "sha256": "480e0c8ce3bafae99c3fc8665c9fe9d4ffbc4631f565f0981108ff0057554b07",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Багровый агат Драконьего хребта (полный).zip",
-      "size": 3422,
-      "sha256": "618c0a0c0235cc8160a8dd1e92aa3ab9ef42ce3f4766fef233d8b88b1f626afd",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3409,
+      "sha256": "21fcc2a36b59f5d7b82069b71e8c779c0d83bda5443960e68dcdc52a59ec35d7",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Геокул Ли Юэ (полный).zip",
-      "size": 5408,
-      "sha256": "c1e7b3f7cfd4140be8343fdf418f73f985b31e79cc7e906acbf8040219c58862",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5515,
+      "sha256": "042eb2aa6967052dfb0868e7d10b0d67e7d6a1b5bf39400a67fce8c2b902445b",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Гидрокул Моря древности (полный).zip",
-      "size": 3269,
-      "sha256": "2256d9ab5ca300a5fd997ac8c6df117b0235cc2703c5039991ce3fb04995c4dc",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3287,
+      "sha256": "a5a4889d513c895ad58b742d598a90baa401d1137d1c6025a6df28f9a8026fd3",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Гидрокул Фонтейна (полный).zip",
-      "size": 7597,
-      "sha256": "b612efaa714655134cdb932bcb8c32b8daa8b419cd7db019bc386893f0aebcb9",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7731,
+      "sha256": "fd5e1a097f88723301d77f2c265b20b308970a05e6f93000393b01ee69273cf5",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Дендрокул Сумеру (полный).zip",
-      "size": 9154,
-      "sha256": "2f6981e3171f1b7bb5a4229467a7e0241e438466d90377c5cf0f50234f9f0662",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 9346,
+      "sha256": "0889e759f0730c087c822026870527671e4dca717d8108a3f760d5590fff011c",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Драконий хребет - полная объединённая версия.zip",
-      "size": 18016,
-      "sha256": "f1acd4a710a5317bfd948c23ecb6a370fdb357677cf716a11f59d65ae366c2bf",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 18235,
+      "sha256": "7ff5b60a1acd4bdaa8d2b58492559144f506ae99a8d49095d68fa6d5d3505e75",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Драконий хребет - полная раздельная версия.zip",
-      "size": 21985,
-      "sha256": "58040ab961187d8e31ec77b747cdc9e598d90181b85c1717496454c2c5de448b",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 22533,
+      "sha256": "80b101045a31a8b0037a01833dd9824624832e134d987295462a330301654480",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Древняя Священная гора - полная объединённая версия.zip",
-      "size": 7106,
-      "sha256": "5f39e1f6037369b2f9b1e7f5be806e58cf71f60b505f168d9a7df56d6b5d3741",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7201,
+      "sha256": "e9a8ac913668562e3881e364246e6acf1133ce2f8a27c7148ae8f6f027047b76",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Инадзума - полная объединённая версия.zip",
-      "size": 72116,
-      "sha256": "4ee06ca81dfed79ae8a1a7f093a83114dbd4441e640dedb4644d9f36273027e0",
-      "updated": "2026-11-28T14:36:12.569Z"
+      "size": 78990,
+      "sha256": "4008c6a28c5af138f5f540cd4de8a77406d0e20f13fded21c3a878839b356368",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Инадзума - полная раздельная версия.zip",
-      "size": 76160,
-      "sha256": "39efbd995f4901b99f8c9de00b63d2230c37efff3d27cb8f6a7ebb29f6cf3981",
-      "updated": "2026-11-28T14:36:12.569Z"
+      "size": 83191,
+      "sha256": "06c52c744ceed0e1e94cae68fb6320fcf0c0918c6b4349bd06fe3205941fe271",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Криокул Снежной (полный).zip",
-      "size": 7625,
-      "sha256": "cad95f51af96240efc97a857e705f85be76a81d3842029b1f58dfef4cddf0cd2",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7749,
+      "sha256": "c2161f262e15258986dd40fbe762550c6142a56bd5119deb5fcda6d8a56df5a1",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Ли Юэ - полная объединённая версия.zip",
-      "size": 57323,
-      "sha256": "7e1f1c6c8855fd85e407dedbe2eafb6d085f834381d8fed4760c9a4c8b64cfb2",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 58168,
+      "sha256": "147e2a7d726b6c69eb473b7f1ce2195788b2eeec1a68dd59a0a0dfb1c6d91701",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Ли Юэ - полная раздельная версия.zip",
-      "size": 61108,
-      "sha256": "e9095f73cd69ce7ace00e97d253aed7af16739a35516bcc428c2b4d6f96e0fcc",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 62569,
+      "sha256": "35772e246e1bfed5bb0b65b72725f72edfa10f495673932f8e99614549df6668",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Мондштадт - полная объединённая версия.zip",
-      "size": 22628,
-      "sha256": "fca6e24e6d628d58177a14658c00a3f1b09cce43fd77d063c53ebf07a918d0f2",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 22865,
+      "sha256": "34db4a7d7bfb2804669d1397bff6e38b383f48c35e3ac618b9951fac4c540243",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Мондштадт - полная раздельная версия.zip",
-      "size": 26189,
-      "sha256": "8af2651ed04e2f503d9c347d4250846d7ae04373fd009d719dbb3cfc395c849d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 27033,
+      "sha256": "eebae5b51b06a51d3155e34504d3daedf0222f75fdf9603d83d00230cf688a6d",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Море древности - полная объединённая версия.zip",
-      "size": 7968,
-      "sha256": "4a4185fc2674c3cd969fc7879035fae2ccd79a339449dc4867a77bbc335fcb1c",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 8124,
+      "sha256": "79a71260f01b05e2d75c53593fd1c5bb10b79c48334c5ffc9af97eedfae38ff2",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Натлан - полная объединённая версия.zip",
-      "size": 69360,
-      "sha256": "f3609f94a476eabcae28b79080d9cd14cdedbab0f35cafa8317606e57232416d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 70063,
+      "sha256": "b484bb380deeda68932ba04145f1de34003893d8d6411ca29c6e0f3037893cdc",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Натлан - полная раздельная версия.zip",
-      "size": 66822,
-      "sha256": "ce3d0504a6184a76d576fcaff87da43e65df273429d53449688c26ff04714f5b",
-      "updated": "2026-11-28T14:36:12.569Z"
+      "size": 73497,
+      "sha256": "1ad867f4c61b0f7db5e8cf312aed72ee1f7cea3c2f6568305abce00f02428ba5",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Нод-Край - полная объединённая версия.zip",
-      "size": 16227,
-      "sha256": "144dc5f8b4b442b290e6522f6501bb81e58e7e4c26db69d73207ce44c46f3329",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 16416,
+      "sha256": "3c7ba96fd54b6ad7a73e3ae1cca92b2f3a520840ad8d58d1040cde925cd91ee7",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
-      "path": "Data/Оперенье очищающего света Сумеру (полный).zip",
-      "size": 2979,
-      "sha256": "f263a58755f50055d7f3473b6b2b4ae31a95fb41b4db343a41f81564264929f8",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Оперенье очищающего света Сумеру (полное).zip",
+      "size": 2944,
+      "sha256": "53ec5803f3e21fb6e8d883ea082c563deb791c335e77522c99b90db4ffbfacd4",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Оперенье очищающего света Сумеру (полный).zip"
+      ]
     },
     {
       "path": "Data/Пирокул Древней Священной горы (полный).zip",
-      "size": 2830,
-      "sha256": "c247f53a0fea2fb73fe4b6de2a4a03d93bfabc0f38524b8b7db84f397929e53a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2799,
+      "sha256": "8c0ff3612d4b5795bb4278382a17c7fb496e620e08de946a1f58c62d9cfa9ddc",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Пирокул Натлана (полный).zip",
-      "size": 8513,
-      "sha256": "3f953a2b31ceb999db7cde5b79be41213eb63ba8304340cc84f2108ecae7f675",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 8661,
+      "sha256": "da53ab1c12e1be1007e7720132f0a72d53b4b560b0253c47797ee351451d4fcf",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Снежная - полная объединённая версия.zip",
-      "size": 54863,
-      "sha256": "393e58f27c20582a8cb3df72cacba0915cdc1986ef115b6acef045f968909a88",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 55448,
+      "sha256": "af041456137204e5882f4804869f883299166c55e9b1db01b88aee3cd4fd83a5",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Снежная - полная раздельная версия.zip",
-      "size": 54790,
-      "sha256": "9c22267be9a03184c2da394ca6d62f33b09887a6d4a247521e407861bf927f2e",
-      "updated": "2026-11-28T14:36:12.569Z"
+      "size": 59359,
+      "sha256": "ae31042b9bc8cdcbaaf5a9324f75ec51e1fe8ed1d0c7fbfc852004efccb5361f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Сумеру - полная объединённая версия.zip",
-      "size": 167748,
-      "sha256": "d1802d60f8d97567db4d251ea4fce221964fcb92e3d9de7ee8d4079ffc7dcffa",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 169876,
+      "sha256": "addd3993e18685f9a35bb249dd6fac7f295bea5df8970d0e0ef5f4e945ad60a6",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Сумеру - полная раздельная версия.zip",
-      "size": 162970,
-      "sha256": "37bf59581446dc112e51f902fb7a3aea3288caec861c9e5d4343056019945318",
-      "updated": "2026-11-28T14:36:12.569Z"
+      "size": 181315,
+      "sha256": "e3706515e05dcb341c00b0d40c17122329b6d8c2085fff1db13a2cdb6d792339",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Сундуки моры Инадзумы (полные).zip",
-      "size": 5508,
-      "sha256": "c81203be10bf61d45101e7cdb3276b0fe6b296c56fde619d6bc434c89fb6a554",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5581,
+      "sha256": "066567ac36543eea55d8f225f9889d814ebf0ee3019401ca811a1d06f137466e",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Сундуки моры Ли Юэ (полные).zip",
-      "size": 7798,
-      "sha256": "7dfb1c1f83604e10b437d243b8d336652f7079e6dace391db433bc2ee357fc38",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7926,
+      "sha256": "86df8fb54ed8a9fbd6b13540e4720ea0e7a35e2b1b74ac127b525e86f074d872",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Сундуки моры Натлана (полные).zip",
-      "size": 13071,
-      "sha256": "f1acd3ccb6651085a944b35f45ddb30843d54797fe9341663e11065b0dbd5e89",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 13193,
+      "sha256": "7ddd52fa7429329871fab3cc2286c234cedbc43114b5141e634dcf499c697d16",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Сундуки моры Нод-Края (полные).zip",
-      "size": 7218,
-      "sha256": "7533ed3535418a3b4692873083d31978c06551c60a53b24294c066d890148636",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7359,
+      "sha256": "925265cd4a5599c2f1f8a08f5d32b38a7c20d5a45c2517de250be1d93d03ea07",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Сундуки моры Пика ветров (полные).zip",
-      "size": 2933,
-      "sha256": "9ae4a52b1ac8f5cb7086274335d23c9e441fa930d56adac47439517895e387c4",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2903,
+      "sha256": "8056682763724f8b886fa5acff95fd2c5d6e9be606cf7a35ee542967937e57df",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Сундуки моры Разлома (полные).zip",
-      "size": 3108,
-      "sha256": "9aa5b2a2cd03ef8f4b093cb8f601adfa36194e1bab759fa11512ed4c9c7d66f6",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3088,
+      "sha256": "9b21d57f80b479689d6b56c3f265eca990ea7420cbebee20033da8311eea2a39",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Сундуки моры Снежной (полные).zip",
-      "size": 7284,
-      "sha256": "0ed3a4530a1d1d93dc9bb34066f007115a85d031ae9d6d5855729769e23690ed",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7372,
+      "sha256": "a5341f2d2244f329b3884ada3f98f8786703780006088897c2a9a5fe1347cf93",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Сундуки моры Сумеру (полные).zip",
-      "size": 18074,
-      "sha256": "2c7ea1b047c46fc0533a7c1bb417cda1c8dc55b4dfd9dc05ec1058bbbfffa945",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 18382,
+      "sha256": "302f0f7a605f8c1d39f2f9d0218e01bd354ff9de0622d5c05a3577d3ae2d46a0",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Сундуки моры Фонтейна (полные).zip",
-      "size": 12691,
-      "sha256": "b6a4b0ef252c14a265e5d62c659d8fc96017bda9a846e31fd2bde967b315d19a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 12806,
+      "sha256": "2dfbc0b18c3b32731f64f70c005a3bfd972d11a091029000a4727ebe1e31bc6c",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
-      "path": "Data/Тенекрылая капля Снежной (полный).zip",
-      "size": 6309,
-      "sha256": "72b87965748c237bb80340986d4bcdc75e39bf0a428446574ad8703c9541f953",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Тенекрылая капля Снежной (полная).zip",
+      "size": 6366,
+      "sha256": "9f3b57b640bd333c90df37c8efe88125e8d61bac1dc2a559b34bd631cbf5e2da",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Тенекрылая капля Снежной (полный).zip"
+      ]
     },
     {
-      "path": "Data/Точки телепортации Драконьего хребта (полный).zip",
-      "size": 2695,
-      "sha256": "1ff5d4366cab915fae8c468efe508f96de99eab578d10662bd3111760daa5580",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Точки телепортации Драконьего хребта (полные).zip",
+      "size": 2634,
+      "sha256": "f78e3fe6606066795ff182e26cd76e7101df647c9a48fc6d847b1cd8672bf4a2",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Точки телепортации Драконьего хребта (полный).zip"
+      ]
     },
     {
-      "path": "Data/Точки телепортации Инадзумы (полный).zip",
-      "size": 3839,
-      "sha256": "26860514506c8eb80085790f19771c7479b0391860ae3c67175f0e3c4093ce8c",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Точки телепортации Инадзумы (полные).zip",
+      "size": 3863,
+      "sha256": "ec20a8dd569305154e6bc6ad2e0cf2d7628a1de9fff0573549127dc53aa97da5",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Точки телепортации Инадзумы (полный).zip"
+      ]
     },
     {
-      "path": "Data/Точки телепортации Ли Юэ (полный).zip",
-      "size": 3789,
-      "sha256": "19fd5d61e6e0f2bdadc9e31a163f78904a9c10785959b6d61dbe9a6fc17ed751",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Точки телепортации Ли Юэ (полные).zip",
+      "size": 3849,
+      "sha256": "bb246f319fb60223c3595f1f0e954b65cf7509cfb1702eb56620295291d6a73e",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Точки телепортации Ли Юэ (полный).zip"
+      ]
     },
     {
-      "path": "Data/Точки телепортации Мондштадта (полный).zip",
-      "size": 3134,
-      "sha256": "a107a11752b18c2115092b032a1c1b40fe50054a90f0a7244d5c9d4b92045f3e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Точки телепортации Мондштадта (полные).zip",
+      "size": 3119,
+      "sha256": "5ca405de51152ea64f34b53417811be808d5ba41bc05d09cc87811b26006a750",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Точки телепортации Мондштадта (полный).zip"
+      ]
     },
     {
-      "path": "Data/Точки телепортации Натлана (полный).zip",
-      "size": 5714,
-      "sha256": "03ed5b96f52fdfbbf56dad8183d1cf7a21d2837c0da98fa5381b935be7d00a1a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Точки телепортации Натлана (полные).zip",
+      "size": 5800,
+      "sha256": "7ab732b95c4263e3806660fb61ca0d4776813357023c79fa7c54f8c71626851d",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Точки телепортации Натлана (полный).zip"
+      ]
     },
     {
-      "path": "Data/Точки телепортации Нод-Края (полный).zip",
-      "size": 4362,
-      "sha256": "b32d28efbdfc8c9ffad4eecc77dfe1360eb6be4460d0068bc16ed7a814b5c998",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Точки телепортации Нод-Края (полные).zip",
+      "size": 4425,
+      "sha256": "b304d72b4ab5810acf20ac550fc84bafa36d1197bdc0733cc9920d45f7b023e0",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Точки телепортации Нод-Края (полный).zip"
+      ]
     },
     {
-      "path": "Data/Точки телепортации Разлома (полный).zip",
-      "size": 2416,
-      "sha256": "22b6279e49587418e18584254391e1a06b5677fa0865bb55d227a66237044fed",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Точки телепортации Разлома (полные).zip",
+      "size": 2352,
+      "sha256": "f86c8e271205e71bdfdf85c691d5bc03da596541234daa7630f56d2316b439e8",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Точки телепортации Разлома (полный).zip"
+      ]
     },
     {
-      "path": "Data/Точки телепортации Снежной (полный).zip",
-      "size": 4767,
-      "sha256": "7a87758680da1e5700402950e22a3b70315ff85093bb0ab90eade989a73b1f4d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Точки телепортации Снежной (полные).zip",
+      "size": 4829,
+      "sha256": "da9ed622d5b65527140362f5b031861d5ac9994402437758ee3e34804d5a07ad",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Точки телепортации Снежной (полный).zip"
+      ]
     },
     {
-      "path": "Data/Точки телепортации Сумеру (полный).zip",
-      "size": 5242,
-      "sha256": "3b6d8d8e6f90cf8ef00e8b0e711a45a8975f5e7d1e370bf8fe8b97a1095da3b6",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Точки телепортации Сумеру (полные).zip",
+      "size": 5376,
+      "sha256": "9be27fc7387142d22238683eb3f5a8f1524e78c73ce9fe496f444920f29876ab",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Точки телепортации Сумеру (полный).zip"
+      ]
     },
     {
-      "path": "Data/Точки телепортации Фонтейна (полный).zip",
-      "size": 4718,
-      "sha256": "4bf9a44f924b7ac46ca005e75e799676b700878a68b4961a2479b1f46be26c5f",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "path": "Data/Точки телепортации Фонтейна (полные).zip",
+      "size": 4781,
+      "sha256": "98e5480880e3ab5291aa340bb7dbf11bb8e87fcd7c170d87aa67d04acc85061b",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/Точки телепортации Фонтейна (полный).zip"
+      ]
     },
     {
       "path": "Data/Фонтейн - полная объединённая версия.zip",
-      "size": 80869,
-      "sha256": "b49a516c6ba19269d4c626ceb07db39f6919ff84f908f7105e9fcb29fe60156d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 81716,
+      "sha256": "dc64a356f210e2acce4fe9940b0e8500b39db728086e6a31cd7312860f0f7532",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Фонтейн - полная раздельная версия.zip",
-      "size": 79282,
-      "sha256": "0aef3b66b3c426ec0da723e8aa29ed1e4d031717484bb4c879fbb36b7d1238e7",
-      "updated": "2026-11-28T14:36:12.569Z"
+      "size": 87166,
+      "sha256": "fa9ada82896dad4f048680d8dbcd88ddf6a121d106e19c43558b86d98f94b32f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/Электрокул Инадзумы (полный).zip",
-      "size": 6591,
-      "sha256": "8eb0e5b42bd81ff2d20a57a0331e3e16a7b8a10edbb69b846efc8008235e5d36",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6740,
+      "sha256": "730e4da993bae514db28ad040e8c56c8b3b060c20561d24019f103b495b61f20",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/इनाज़ुमा के इलेक्ट्रोकुलस (सभी).zip",
-      "size": 6819,
-      "sha256": "054e0ca293c6d5320be6133b48968dd5645c902fe867d87525587cc1f56f35ba",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6956,
+      "sha256": "d6308ae74e151659ebb384e22ea8fd9c5a82cacc7ae91e7e5ad0b1316572679b",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/इनाज़ुमा के टेलीपोर्ट वेपॉइंट (सभी).zip",
-      "size": 3991,
-      "sha256": "cdd42502bde7e449b448876367bd8138c37ad5ac5eff3ef78bec48ef7bad989d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 4011,
+      "sha256": "538f614beab8d4abb8b5e5a123d7505ed25cffc165a26635efc1ac007a88f82d",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/इनाज़ुमा के मोरा चेस्ट (सभी).zip",
-      "size": 5580,
-      "sha256": "ec1edd298f6f1a9115c496414ed0585392937c022c06d3eb1839039b6f65a1b8",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5656,
+      "sha256": "f260053c7cf1de4f08c87e115fe5299bb516cf3a0d91199f16ed5b1053efe3c3",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/इनाज़ुमा पूर्ण विभाजित संस्करण.zip",
-      "size": 81830,
-      "sha256": "635a9d871828334ad46aaa54322fcb03f0894df6fa22d3cf9e396ee0bb3e6b7c",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 83542,
+      "sha256": "2b51495ed36f2e1e6b93ec3a99604cfa746147b50998bcd2cdd73e3b1037a092",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/इनाज़ुमा पूर्ण संयुक्त संस्करण.zip",
-      "size": 76458,
-      "sha256": "f14e8522951f8c5b30426ddec35bbd62b88563a59dddb49e0064a14c8997b59e",
-      "updated": "2026-11-28T14:15:18.258Z"
-    },
-    {
-      "path": "Data/गुज़रे ज़माने का समुद्र के हाइड्रोकुलस (सभी).zip",
-      "size": 3619,
-      "sha256": "658c8077cfbc6ba350e745e6c45fd92f895247ecceb89ea2c45cbc3c87cba01d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 77696,
+      "sha256": "1a7529369d42dc47d6e70182d4a9dea4fdd869d31e411d05b26298c39e573453",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/गुज़रे ज़माने का समुद्र पूर्ण संयुक्त संस्करण.zip",
-      "size": 8465,
-      "sha256": "7e9978aeff5b2ce87b0ec4bc18772b00edeb8d0d4a6880758e655243d015f6f8",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 8584,
+      "sha256": "e821225e81e33f0fcebc305c568f6393084bd267e48823f92fcd3fc78770ec7c",
+      "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/गुज़रे ज़माने के समुद्र के हाइड्रोकुलस (सभी).zip",
+      "size": 3632,
+      "sha256": "13c6628d145a3bf732fbdc36de0727b8af3c261eacab753b78be4125d77d56dc",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/गुज़रे ज़माने का समुद्र के हाइड्रोकुलस (सभी).zip"
+      ]
     },
     {
       "path": "Data/ड्रैगनस्पाइन के क्रिमसन एगेट (सभी).zip",
-      "size": 3510,
-      "sha256": "fbc58d6a8ce0a5912175460123460419b9bea383da024606e4687813d16a53f4",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3503,
+      "sha256": "ac082fdf04074b0614a962b89396b1c92c3b1a113734e74b76afde90ed9fa6b2",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/ड्रैगनस्पाइन के टेलीपोर्ट वेपॉइंट (सभी).zip",
-      "size": 2805,
-      "sha256": "65187892f8a0e26482b14cf59a114952789d671e951e55672ef69e6d7a6e3806",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2746,
+      "sha256": "cdf8da9a01dc6611d01ea5b40666c3aa826d3da044ae42e50901478d57f3d5c3",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/ड्रैगनस्पाइन पूर्ण विभाजित संस्करण.zip",
-      "size": 22294,
-      "sha256": "ab660cb2bca0879c7d0d33bd1aeae01480304f192d7e8cd9eae5326a2fdc3507",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 22917,
+      "sha256": "2e06be4fb0278c5985d52c70e4972d4af0e3002476e7e1cafa5cf6f7d7723422",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/ड्रैगनस्पाइन पूर्ण संयुक्त संस्करण.zip",
-      "size": 17909,
-      "sha256": "d329ea3b7a04eed42835751b8280a664d9955c4596021945d1abf487aae2ea8a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 18233,
+      "sha256": "43dd5974c849bb25d395d13b3bffece6ed1d3412b9159ed0329e982cb30f34e0",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/द चैज़्म के टेलीपोर्ट वेपॉइंट (सभी).zip",
-      "size": 2562,
-      "sha256": "883f8763a4d1d069c28f0cfd3e94d86ff94991bad2a6530a10b3f2a5bae85743",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2502,
+      "sha256": "95fb3a10f2739ba07339d3301fa5ee7b62d58bf5e29ab74dbaa31e90b4d4205f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/द चैज़्म के मोरा चेस्ट (सभी).zip",
-      "size": 3155,
-      "sha256": "c61063912c4538e291f36e6bc3059ecda65fc5fb267c3c4254d47b62a5efe2b9",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3136,
+      "sha256": "de7f55fcce96a6c61c2f851c06c28069f0c4a6be5ac580bb6dde1715eedb6833",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/नाटलान के टेलीपोर्ट वेपॉइंट (सभी).zip",
-      "size": 5852,
-      "sha256": "5150933957fee48ae301cd3d94548031deb040e72b9fbb4a164dde2a2e3e1867",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5942,
+      "sha256": "4245f822f2e33cb0ac60d68a576059ea07d6b63d13b8feef2a5263235073136e",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/नाटलान के पायरोकुलस (सभी).zip",
-      "size": 8693,
-      "sha256": "1a91a15a06776dcac00765f1490b81ed23827d34e4f94cb3b8778cb161e11c07",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 8845,
+      "sha256": "3904413c550b22842aafb03e55cf24866f4b928b87f1ba55222d8bc9f5618bad",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/नाटलान के मोरा चेस्ट (सभी).zip",
-      "size": 13022,
-      "sha256": "48b024ed18602c2010710fd74c8f865fa813c3900023f19b83c615df3c93f787",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 13179,
+      "sha256": "b254f358b0b5b786121ed0f6ef39800106ea882d00c546c304f32c0a1f1880d9",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/नाटलान पूर्ण विभाजित संस्करण.zip",
-      "size": 72680,
-      "sha256": "498d8cf681ef4ca08c0006476d1a13aca969e5265576c3282f5f5d33672a37bf",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 74045,
+      "sha256": "eae047ed3a65d68e101f25e344ece9c461aa57e2b218166bd01fead8e8c77ea3",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/नाटलान पूर्ण संयुक्त संस्करण.zip",
-      "size": 69020,
-      "sha256": "3754393ed41c4e7a1aac5e7ffdaf9732bcacdce8470a8b35368936b8c63f0c24",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 69883,
+      "sha256": "140498b7d4790278a2b630a0c7f2ed66a35606308d609900f6dbae3039b52892",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/नॉड-क्राई के टेलीपोर्ट वेपॉइंट (सभी).zip",
-      "size": 4534,
-      "sha256": "2e9289b573074a50e6faf5ea971e1ae93f6160e06ee5fec3f846785db79f830d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 4594,
+      "sha256": "387ad629cad3d84a819bf1eca628221008f18aa0c9df00f262190243c8076a7f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/नॉड-क्राई के मोरा चेस्ट (सभी).zip",
-      "size": 7246,
-      "sha256": "fec3dd213421f9e9133d70738bc007ce8252cf17ee1074ec5b4d7ded022a1a6e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7356,
+      "sha256": "c381b3a00211e4e6403138f62822570bf798b3439c0457ee6e01f2f4cc31e430",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/नॉड-क्राई पूर्ण संयुक्त संस्करण.zip",
-      "size": 16384,
-      "sha256": "dcd657edc7386bdf705ce4252c2397564f0fa383f0c7c43b889c9afcf9768651",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 16632,
+      "sha256": "d08283a114fbe8c3db92613bf8fb9624c6689dc1023c75f6067a2272833ab031",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/प्राचीन पवित्र पर्वत के पायरोकुलस (सभी).zip",
-      "size": 3007,
-      "sha256": "1cded7ef6d0aedf61f033d789be61c162e3644c314b983bb3603b87001cec271",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2980,
+      "sha256": "91ac362de9327e9547afeb96b532c8f748b67f0f1b50814135bd159de144c451",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/प्राचीन पवित्र पर्वत पूर्ण संयुक्त संस्करण.zip",
-      "size": 7135,
-      "sha256": "036fa4942ef92b68757b9888f6cd80f1f29f5a40c508f09cd67569cf55ddde48",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7289,
+      "sha256": "0578d6fbb59aa0f9cb1951ce1dcad40afc849a6dc918338065398d07ca666cb0",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/फ़ॉन्टेन के टेलीपोर्ट वेपॉइंट (सभी).zip",
-      "size": 4880,
-      "sha256": "aaa4f1b11479ddea5e00af20a5bdc139d7d625f3f2f35fb79fd5e4c804b61b28",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 4940,
+      "sha256": "2b0852e57fc89e0640e971581eb947ed25ff92ac80748d852889dd522784e7b6",
+      "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/फ़ॉन्टेन के मोरा चेस्ट (सभी).zip",
+      "size": 12866,
+      "sha256": "3aacbea486ab81a716860632e0cf1b4f9b999ca62c0a20635d5b4c26234480f4",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/फोंटेन के मोरा चेस्ट (सभी).zip"
+      ]
     },
     {
       "path": "Data/फ़ॉन्टेन के हाइड्रोकुलस (सभी).zip",
-      "size": 7852,
-      "sha256": "7b941aebcad977338b1e68783be9e104ddb8d7735a640d687b124a8ef6be3eef",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7971,
+      "sha256": "9c2d917bf76203598403c7b7264b0326334c34b762ed15cd6bc6fa1ef4157073",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/फ़ॉन्टेन पूर्ण विभाजित संस्करण.zip",
-      "size": 86474,
-      "sha256": "0979d07c3b77696b3894678f648bb2399d5e1e7afbe1cdb2d6d3107484ba5a4e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 88123,
+      "sha256": "a84fb323e592a0a56b8cc703efcf9957a4c27290f335ad371f074d97b1930d23",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/फ़ॉन्टेन पूर्ण संयुक्त संस्करण.zip",
-      "size": 80997,
-      "sha256": "73ba94567debd531e5f3f9467420329f6978c0cb9a033f01371cc8233733b36c",
-      "updated": "2026-11-28T14:15:18.258Z"
-    },
-    {
-      "path": "Data/फोंटेन के मोरा चेस्ट (सभी).zip",
-      "size": 12693,
-      "sha256": "820d3c08ff55faa41046eaa96cf56e7341ddf482a45bb63dbb215d1cb2e2d96e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 82096,
+      "sha256": "920f25e48724ee227ef67d4aa9a3e5cabe462b275dd5f9af9c4d67d19f5662bb",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/मोंडस्टेड के एनीमोकुलस (सभी).zip",
-      "size": 3578,
-      "sha256": "62e3e31d6047a4488371867bbd08581fb7b7719cab8bdc59b9d973bcce105e0e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3579,
+      "sha256": "cc29d787e94e5dadb1e5a6b4a81c243b48a20d7d408167b0b9267a06eed4c805",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/मोंडस्टेड के टेलीपोर्ट वेपॉइंट (सभी).zip",
-      "size": 3259,
-      "sha256": "46533863b3cdde5fb2c5c058978cd507d8c54102e42f2b4f92b3806ff44b8886",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3253,
+      "sha256": "aea1be642f5316731a838e843724f1a54e8b4aca874db4b73d3baa4828dbf233",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/मोंडस्टेड पूर्ण विभाजित संस्करण.zip",
-      "size": 26585,
-      "sha256": "8a5b2898fd19541ffe8161ce5dc37c623e5670974adf4ba723fa5ca0a365ae50",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 27492,
+      "sha256": "f6d8837ba8be5cf31dc6ce7b71cfc4d13af66d64abe0bb0344bfdc8752d8bf7f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/मोंडस्टेड पूर्ण संयुक्त संस्करण.zip",
-      "size": 22569,
-      "sha256": "2c0b53abc029fd236adcb6d2407d2a14c0e855aa9be3cf85a420b7543756cc85",
-      "updated": "2026-11-28T14:15:18.258Z"
-    },
-    {
-      "path": "Data/लियुए के मोरा चेस्ट (सभी).zip",
-      "size": 7862,
-      "sha256": "767a302acb8023052da3392d5825491dff541b6cdfdacaf80cded2e166661ef8",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 22825,
+      "sha256": "71fa5bbef2b341eacf663515437b645da419427cf37611665651104c955d932a",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/लियूए के जियोकुलस (सभी).zip",
-      "size": 5560,
-      "sha256": "da85fc6e2b391936407caeed449fe5626aef9329dfcfc85132ad7fec9d5dcbdb",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5660,
+      "sha256": "f45bb4caf5f58902de28331bccfca2775d55f67fd65f3065fc8746d8e5ba03c8",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/लियूए के टेलीपोर्ट वेपॉइंट (सभी).zip",
-      "size": 3924,
-      "sha256": "555448859a63147ff85d7566d91d69339c4c6de05348b7182f5366eb9fafa467",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3984,
+      "sha256": "71a8e0b6dad027c232ecdff6c2a76e172b499fac75b86382145fc4f2258de85e",
+      "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/लियूए के मोरा चेस्ट (सभी).zip",
+      "size": 7987,
+      "sha256": "5bbbdf157b2a9db6dc8667f69634105a525540bc0dcd5555e40c70d668611374",
+      "updated": "2026-12-05T12:26:27.147Z",
+      "replaces": [
+        "Data/लियुए के मोरा चेस्ट (सभी).zip"
+      ]
     },
     {
       "path": "Data/लियूए पूर्ण विभाजित संस्करण.zip",
-      "size": 61204,
-      "sha256": "161cd55d0daa85bec33cdac62b8cef69ee82d15b7e380a018e384410ffa0941d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 62835,
+      "sha256": "165392dbffd2314e329e867aa5e0cf0ad0898f40b9a83cfa5487cc5af5939ffc",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/लियूए पूर्ण संयुक्त संस्करण.zip",
-      "size": 57015,
-      "sha256": "feee9cbd88a9dc480a293d02ffd60b98097a7232f639b7108d8d208875ffa564",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 57861,
+      "sha256": "aa6fa92ac3fdd945704697accfdf20e6159a6cbe286dd7f7fd429c4b2eaa2479",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/विंडरेस्ट पीक के मोरा चेस्ट (सभी).zip",
-      "size": 3022,
-      "sha256": "65b25aa250ee2228eaebba301711efbd6902bae4a97903074be050faeaf06242",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2993,
+      "sha256": "8bcae9983565ce9ea472113813154eb7f9758d0ece8bb3056ea2e3757196771b",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/सुमेरु के टेलीपोर्ट वेपॉइंट (सभी).zip",
-      "size": 5395,
-      "sha256": "9afc84a99b23f11ba4522098b928abb5909a4986650a5e359c997294772aa770",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5514,
+      "sha256": "380160286f8105d24e9b5789364a7867d18734adfcc80089add95aaa26867c3b",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/सुमेरु के डेंड्रोकुलस (सभी).zip",
-      "size": 9381,
-      "sha256": "7d872813dbff0b303f888dbca3e724e79094b345d973f4ed306f2c0f7ad39474",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 9560,
+      "sha256": "e3defd5601fe060466d9dec04b27ea7f878af152f469eff7dfbe57f7a20fbf8d",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/सुमेरु के मोरा चेस्ट (सभी).zip",
-      "size": 18178,
-      "sha256": "2326736dad63bb240fbcfc2f9a922376a7d2a00da9316477ff6e64504bb2d710",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 18530,
+      "sha256": "95f7b7613e483851535fb553121740b16b81b25810d79a1b21fe9caa86905773",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/सुमेरु के शुद्धिकारक प्रकाश का पंख (सभी).zip",
-      "size": 3117,
-      "sha256": "8729b6b8f472ba42e168aeaa3fde76c0d8343f03f74c097321c0247a0fdf97e3",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3087,
+      "sha256": "27df13363c8f764bf5eda384b37b2aee6c5c1268354a49a6533a43bf9162a0f3",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/सुमेरु पूर्ण विभाजित संस्करण.zip",
-      "size": 179802,
-      "sha256": "9ca089ae77ca53b12a8e907d39365bab833e5fcdd00cf402ad21b41fe5be1913",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 183751,
+      "sha256": "78114f43bddc3d4440fc2c23090126298c86e9c87fce18bdff3f7cb37ee5e1c3",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/सुमेरु पूर्ण संयुक्त संस्करण.zip",
-      "size": 168674,
-      "sha256": "74588592b82afb6a4a892aadbf645b52139b1a28241a58096005f1693393da5e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 171506,
+      "sha256": "7e636762d532a3ec85dcbc4d444f87025ba7ab9e5ea438e178576760dc2c6759",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/स्नेज़्नाया के क्रायोकुलस (सभी).zip",
-      "size": 7937,
-      "sha256": "12df6ed8e41161ce8bef85453e41a00488db1aea0eaf6fc10a77ac155c3a3c47",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 8046,
+      "sha256": "9aef67387a704ddada6fcce9dabb2723ef15989eebf43bdc465f2095b03a9237",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/स्नेज़्नाया के टेलीपोर्ट वेपॉइंट (सभी).zip",
-      "size": 5030,
-      "sha256": "efb4901863220a779a9f05d81cf65b501c4e1473af39df7eae7034615a6c8837",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5088,
+      "sha256": "2ba38218bc394e99c037e7539fb834cb6fbdc61aca2a07700f37907ad353ff8d",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/स्नेज़्नाया के मोरा चेस्ट (सभी).zip",
-      "size": 7409,
-      "sha256": "cd3cfe4634a52d8eec8f6216b341cdfb65349cf2297c98412abfb7d72b34d761",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7515,
+      "sha256": "c6d3aaadafaf2aa2b47744f519c6f038d36c32f689edd7f4755a7f0e00882c7c",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/स्नेज़्नाया के शैडो विंगड्रॉप (सभी).zip",
-      "size": 6398,
-      "sha256": "b53e69701f9e61938c143e18d37bc3337bec9c026a1e98bb649acc67d587d756",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6464,
+      "sha256": "207b8419f14e1e9e4ea08fdc2c27e0b5a46e916c6bdbb93cd0e34d8ea9ad0bb2",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/स्नेज़्नाया पूर्ण विभाजित संस्करण.zip",
-      "size": 58404,
-      "sha256": "db947fd321a6b82f0401cc70d20d1c3dcec08b0522cad0ee1e17d9e951779b9f",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 59618,
+      "sha256": "7d77ddfc5de6e627237355da6965b9e5a05a65872130715ae7efa92d82488786",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/स्नेज़्नाया पूर्ण संयुक्त संस्करण.zip",
-      "size": 53979,
-      "sha256": "e6df559e78ba7a585d92769f8fb4fa4be41018308cfe4fea69cedb225792249e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 54717,
+      "sha256": "6e33e98fa1281552d91df88fddda322a356e1c66156cd7a936b9bf69a6724527",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/スネージナヤモラの宝箱（全部）.zip",
-      "size": 7065,
-      "sha256": "57d480fa662c7dc0afb046d5175b327f77dd254c640b0637ff3060f728b9ace2",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7172,
+      "sha256": "4bd07cad697e900f2264f52fcf3334021f1d41e3174b7d4c86d219b7ea05303c",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/スネージナヤワープポイント（全部）.zip",
-      "size": 4566,
-      "sha256": "eb52c3b9c5830c0552b567c3e475834d9b5d4ab0eb6793a5366792e10769f526",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 4643,
+      "sha256": "0c718a3aebb0c662de51e42b49ab32674358a3d00f83553b3b7dd64116e639df",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/スネージナヤ氷神の瞳（全部）.zip",
-      "size": 7557,
-      "sha256": "819f45288d3c4c786c7b38a05adb199af60981f78e42005a46d2b368d644602f",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7681,
+      "sha256": "acfdf942cc5ad646d055b07b5698972eaf996f65f5788e11c633ed2eb3a09e60",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/スネージナヤ翼影の雫（全部）.zip",
-      "size": 5834,
-      "sha256": "61cb9dd9e2c63fe56ea89445edcc14a5bac865975002a3fb64d1dba9261b6567",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5905,
+      "sha256": "1f145397790f9eac4155d2e8cf286de19fded34d8b75c9e792d41198d14c9d64",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/スメールモラの宝箱（全部）.zip",
-      "size": 17588,
-      "sha256": "04a1aa3ac9ff0270ee3709a8470d24e7e877875c13905e825f1e03e6d4346734",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 17902,
+      "sha256": "5f5b9eed09bc854b2b7fc97523dd220ce8361804659b6bd432dd76429da2cfb0",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/スメールワープポイント（全部）.zip",
-      "size": 4982,
-      "sha256": "e89c822c30ce66b0d0a2306b02b3b8b831f7d62483acaf86d2fc144d74ea6251",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5116,
+      "sha256": "288c081aa4d3cba88a5307d24261fbaa5c98aea9d4ccf01d193b24cab8bbcbbd",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/スメール浄光の羽根（全部）.zip",
-      "size": 2592,
-      "sha256": "b82cbd31faa7a328b951f591e538507ec79a3dab9df323aab8ef9846778de9d2",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2557,
+      "sha256": "775069e7b6f7484503b3f7f63dcbec3ec6fa9b1b1d821e15159d05bf00501edb",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/スメール草神の瞳（全部）.zip",
-      "size": 9050,
-      "sha256": "bb2133c3d9a128a9ff78fe66a406be9d58344f0ec7e4abf249efb06dbef688d0",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 9237,
+      "sha256": "32c765bf319f27d0e1284b9b3091967a7d6fe09edca22e8740a24bf9b66a1026",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/ドラゴンスパインワープポイント（全部）.zip",
-      "size": 2397,
-      "sha256": "8d079f10544b94c2070101989a076047b125187058e6347c8a0d86d28730960a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2344,
+      "sha256": "aa3e01bb65e9db25379b317f4c0c4807fd5c226e7658bf1f4ec79d20f5cff082",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/ドラゴンスパイン緋紅玉髄（全部）.zip",
-      "size": 3115,
-      "sha256": "8a00357d5d40fc3a7bfbd918ce7d45eb1c82e47ad9ffcab30acd65c4b76027f0",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3101,
+      "sha256": "67fd6513e3c8b2b648401c3237ddf41e67241e0da6e2252e066295f21c5e1f6e",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/ナタモラの宝箱（全部）.zip",
-      "size": 12503,
-      "sha256": "beb2fb3dd33e606d6a80cd5d572b3b839ea5f61c5e4e03e041b7ac3b0045e49d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 12657,
+      "sha256": "1dc60a941afbe8e55dbec407a879f96ec6284e4fa40062e7f84da5308589909c",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/ナタワープポイント（全部）.zip",
-      "size": 5371,
-      "sha256": "71b7e7b4fc5b2d9e167aff9f512b97b36f7182908e5ddef01a4fca413ea9c85e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5444,
+      "sha256": "f7a3b33fe1fa430f908b07fb6e749921b6f206f708dea822c889f836e05c038f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/ナタ炎神の瞳（全部）.zip",
-      "size": 8345,
-      "sha256": "800f7aebe43e45536edabc7f81c3cd576c187a87bf56a9f931da0de33983f7d1",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 8502,
+      "sha256": "25ce8facaeb7d873ad184379bc4a6216f7350ec94a15448e46330abdf78a1cc7",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/ナド・クライモラの宝箱（全部）.zip",
-      "size": 6924,
-      "sha256": "2f748411e1b10fd4ebdf2f11c5d242e224f8fef81248b41f0c8b6047367a5fdb",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7052,
+      "sha256": "d168f9ea3f567fc4fc95ff79cc26d1ef654029bd48d189f2c8994aa58090c8f8",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/ナド・クライワープポイント（全部）.zip",
-      "size": 4131,
-      "sha256": "00d0933ee7c329fa7bc1d3d92e003817b16148814ed29f548a7e3fa183d4512e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 4200,
+      "sha256": "9c93d07aa0ede7757b917edc920affeee09edfbfc89789787da35814893023c7",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/フォンテーヌモラの宝箱（全部）.zip",
-      "size": 12374,
-      "sha256": "6c74bba170b88af05ac7fc629921989bad7bc02457b7c9cca480b95173c824dd",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 12523,
+      "sha256": "feb4bd0c8360a219ee38a7705639e77c924c05f737ddcd5c8d783384bf53a27b",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/フォンテーヌワープポイント（全部）.zip",
-      "size": 4478,
-      "sha256": "2b4d19e3be861f42836818867d9fb21a7804772143a04e55196f053f1fd4e005",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 4557,
+      "sha256": "475d0e294e00cb00114a2f1f2dcbc5992d4e47401e1fad1e14120aeeb0848de9",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/フォンテーヌ水神の瞳（全部）.zip",
-      "size": 7490,
-      "sha256": "090990d66fd1cde0a0f68fd1c676f1ff03aba5b5b5de25240ef6b50958ef04c3",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7620,
+      "sha256": "7248e6086a25eb2d7768ce8df51b8875bc275b743ccfab2a173b7e709be25b30",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/モンドワープポイント（全部）.zip",
-      "size": 2810,
-      "sha256": "d3b654fbbf18bbeb9a59582b6d60a0260904d8170a36cf8fe9be6e6581ed9928",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2786,
+      "sha256": "b5cece88686ef1f943cf5e46db0d8dd933ba44f94c47d189241d9e9c79682a53",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/モンド風神の瞳（全部）.zip",
-      "size": 3257,
-      "sha256": "b520d6421e6c6e4200d78bd420844146536c14adba8cecc520846cdac582c9de",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3259,
+      "sha256": "2daa9f44548d499e08a1966f7f4336fa76ce87f234a63e23cd645dc38b651129",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全スネージナヤ分割版.zip",
-      "size": 55008,
-      "sha256": "2e23f807d3c6a8ff8bbd4087a72cd89ca67f5865452a663122f71d25d31eb447",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 55794,
+      "sha256": "add335556663bfaa51330ff2f119438b07459a589ad0d9387d80dcce71d9e5d2",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全スネージナヤ統合版.zip",
-      "size": 52092,
-      "sha256": "d430e8bff0ecd7a8dff4a9da2dcf7a80e77b875cfc4907da94f331b07a6e6b78",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 52354,
+      "sha256": "ba5fc0b30400abed2fdf0ea2527ef8778f650792ed64138ab232fb938eb7fc16",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全スメール分割版.zip",
-      "size": 171351,
-      "sha256": "05f43ec18a154f3b115f9b54e81a77fc95da9235061fb0ba5673f50ea8243b00",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 174463,
+      "sha256": "efee9a19b06e682d6e6f2e8508feb25e95356e11844ef3e041e97bb1260a3db2",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全スメール統合版.zip",
-      "size": 163446,
-      "sha256": "fc9e6027be437b856555e44da6e53bb5395fe666cf8df9c36431ec656ff5aa34",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 165197,
+      "sha256": "a4a7517e70947bb2589f64d86af4f1ed196b2209d24ec75489d2a9f781cff79f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全ドラゴンスパイン分割版.zip",
-      "size": 19979,
-      "sha256": "812c97844fc3e26b52d5d53538698afab5462eaca9c710f5e03ad31c5961c7b0",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 20552,
+      "sha256": "aeadba26f278156db066e737ccba902455ec326e300487156f5e0dbadf2ea45d",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全ドラゴンスパイン統合版.zip",
-      "size": 17007,
-      "sha256": "70ce3b18820531d67f6e6340aa2e2fef4c29bab83969830953a80e667ef30308",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 17185,
+      "sha256": "d04a6cd4b5442d8ccadab403690900ef3e08191fda14de084f9851aa91014e2a",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全ナタ分割版.zip",
-      "size": 68867,
-      "sha256": "8daa43a735b8242146f1377e208b5e382e25b06c05f60189ab057098ad7c1666",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 69894,
+      "sha256": "2f4e182dfc5ced04343abe6aef9850ed30354dd68c8d1b4e368ecd341f8a70d7",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全ナタ統合版.zip",
-      "size": 66429,
-      "sha256": "a844efecdfb9458ec4647a220fe2e9e925e49994053a5a2dce5d67a6a68a73cb",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 66778,
+      "sha256": "e266f35c9fabf18abd0277deb75f38a68d186ae044ecd6ab5a913d00dd3cdd91",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全ナド・クライ統合版.zip",
-      "size": 15451,
-      "sha256": "e917db1739e8fc6d7b1edb8eeb3756e2b0a53386b15b31cbe3d3c4bd658be90d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 15628,
+      "sha256": "46c0099091e278901160599fc60795a401d89d46c93bc90c9d058957dc4eea33",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全フォンテーヌ分割版.zip",
-      "size": 82146,
-      "sha256": "f98ffb9fb36d1a80ba8ce1458cdf25eb3bfcdf1459e900b86a9612108cd4a991",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 83478,
+      "sha256": "e6458234b5fd6f16fffe147088855557e39b537ff58c8f90c8f061e6ff5bc70f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全フォンテーヌ統合版.zip",
-      "size": 78087,
-      "sha256": "988da4fe7306064d8391068f9f62998f3cc43058589af3db8e65c05546b79ab4",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 78790,
+      "sha256": "1f924df99a29c9cf2138bd528b91c40b1304c9a9e72cc67651b65589e1a0795d",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全モンド分割版.zip",
-      "size": 24035,
-      "sha256": "9ef1a110ca5b9f7c0416c71e92806593cc14a1423ae948a11d11f5295f97e36d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 24936,
+      "sha256": "6dd4a238d4865a3dbeb06ef9475b73fef11467cff062393b3f66b782ad02a9e0",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全モンド統合版.zip",
-      "size": 21532,
-      "sha256": "352a7b5ece10dc759809bf1b4064e3e147af6dc9263037c025b49d7c41bdb50d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 21722,
+      "sha256": "d984ffeb0d98ca8b00ccb03274a924fe4fac7e1e1ad4bcbe768d5b700dff0c05",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全古の聖山統合版.zip",
-      "size": 6194,
-      "sha256": "8f4586904c3b3bd48ff9d546b40bb0c3846e0376c0da25532655dcb3fa4f3e25",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6298,
+      "sha256": "0ae4f075beecb5bae6fd8a5f2eb43d6f5a362f5605c03ee6bcc498cf332d25f0",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全往日の海統合版.zip",
-      "size": 7016,
-      "sha256": "1635f72c5df0e52973e664931882088f41eaa9d132a6182b1357f5dbe1867ec1",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7116,
+      "sha256": "b1a5a8833060318aaa69ff86211d1b993ae9fae17b98d869bf2e4b8d03b8b212",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全璃月分割版.zip",
-      "size": 58192,
-      "sha256": "e61ef396241a307ddbe9181917e83f1977fde030874388947879c7bcde545b21",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 59662,
+      "sha256": "d4fcc4ba2118ec4e5c8bf919af910512ee9e647ed48d06a17bcc15c0c52dc8fa",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全璃月統合版.zip",
-      "size": 55257,
-      "sha256": "477a89a965553b0ebd25fee91ff6aa86384ab3ff65aebc4e57ed331a4ec7834a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 55787,
+      "sha256": "4b4cc9f94cf68516534e3c07480860fd4197f71f7a2cd106331b7197f55992a6",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全稲妻分割版.zip",
-      "size": 76719,
-      "sha256": "706353a9857db1256b086122764eb9465f5a9a575b066589fd108d8ccff079c0",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 77998,
+      "sha256": "7f639a96844d6964924b0612892df95926d483744c55c08b97cdea5cad7ce51a",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全稲妻統合版.zip",
-      "size": 73506,
-      "sha256": "9eb08b5d02bd5ed647fba723bd0b5832dc024c4b686dda2b78e01c0a64fe42c1",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 74105,
+      "sha256": "382f54928f45f10d8444ba66535c594fa067782886786b6b8dc2756d09e96891",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部挪德卡莱合并版.zip",
-      "size": 15103,
-      "sha256": "28cb8afc8970665fcada7be6f55cc2a6864949c667cf50090c41e501d04761e6",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 15284,
+      "sha256": "c10508430a1b2b8ba93a31cc322848ec023d9071bb4bb1a78ee26e21b0dcf60f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部旧日之海合并版.zip",
-      "size": 6783,
-      "sha256": "54470f86258a04e6cbaa49f055a28b1a05b9cc182e56070e59c34c973257855c",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6895,
+      "sha256": "ab237067b930241852558b9caf409db200232bd04448398636a27f7d0cc94783",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部枫丹分割版.zip",
-      "size": 81011,
-      "sha256": "6996beef6a4fc507d9004586473f3c1353f1dd75aaaef4b866fbd28e3473e1d6",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 82366,
+      "sha256": "86c5d91e1d6c888780295073299564ce68361c9ca23d04f4d25e51525d35acce",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部枫丹合并版.zip",
-      "size": 77242,
-      "sha256": "9c82f2146e2b9187dad345da2f45c8bb26316282db0eca7aa1f451c97576bb89",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 77913,
+      "sha256": "f5f5160c021f586e2e9f49938e8017786aed3d57bea00c6b526b50b1695f077f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部璃月分割版.zip",
-      "size": 57705,
-      "sha256": "accad1b739e7803cae569ead138ae1f8a72e15cc924530a1fc1c2fb11f203ac3",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 59123,
+      "sha256": "a8f56a05e574e26f370df58682e2d3109459904ef8d00d988a5fa34b55d1ca31",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部璃月合并版.zip",
-      "size": 54692,
-      "sha256": "556c7316911985e8f746aed07d51dc1774cafaec240ebf15710970b150e9b80e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 55218,
+      "sha256": "55f68fd5c9b1f4798b21cbb1507c4d3fb399361b46f32dcc13d8785d4cf39dcc",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部稻妻分割版.zip",
-      "size": 75778,
-      "sha256": "099b142e3a26f7dd9ede136827bcd399b25a8a28408f5884764cfe85fc1e888d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 77044,
+      "sha256": "e571008db1f739dd1603d276f46d575c5d4ba908250593f75682993fd69245ed",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部稻妻合并版.zip",
-      "size": 72523,
-      "sha256": "57edd1d808bb16f0c3b84e9e362c25a477326e3f58d56823d281d2e06ba38b1a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 73091,
+      "sha256": "0e138939786bbdda5dd479233df7c12911cba7a733359af985c0dc340e7b35b5",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部纳塔分割版.zip",
-      "size": 68187,
-      "sha256": "aec736693c06bbebf5f33b4cbc9526c6d75c4a594d7c9c6a5749c96a3433b5fb",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 69208,
+      "sha256": "e7984035bc52c5b4cb054ded7d0aec02332d60694d61b2dec11ebc16b11b31ff",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部纳塔合并版.zip",
-      "size": 65758,
-      "sha256": "68722f33fb616a9704618ac6dc5331d11ed60b362c0de41d2ee46f89435551cf",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 66077,
+      "sha256": "18aa16f46964d9dafc83aa3d994c44f2bd4c7a8f12f5ccd8cd6ae88efa858d4a",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部至冬分割版.zip",
-      "size": 54109,
-      "sha256": "88b76da6a0b5ebb75a94032ef9b3c460da57e49326991204639c040986e0831e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 54815,
+      "sha256": "9ce432eb6f2cb82340bb96b2c372a9ee1b4593db119614a29df5fffd29be8e69",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部至冬合并版.zip",
-      "size": 51520,
-      "sha256": "fa8ac510d3d8f482dac25c11ac7b8695bc6090770511ecc8de66262e4c61ea2f",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 51705,
+      "sha256": "192a72665f014c5b50658f54db29e9776997a702685125b52a92c17f6282e2a3",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部蒙德分割版.zip",
-      "size": 23850,
-      "sha256": "9dc4f76235295654c48c811c12a86903021ec6bd73e1c93dede160e895021b58",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 24720,
+      "sha256": "522b9a4726a0b0ad914d8c760dab0a98a5ab3c98355ef32a3f5b4985cefd27bf",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部蒙德合并版.zip",
-      "size": 21347,
-      "sha256": "593d3c009cb687b4ca331b25d0b0d8d0fd5cc7a4d0a68795568932d0e11ca6d8",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 21516,
+      "sha256": "5fbc93e199e8261da731c6d1fda1b86fdb9cf255451cdcb241749ea9693d1b01",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部远古圣山合并版.zip",
-      "size": 6025,
-      "sha256": "a141960f0a0045e8bc54e9b3e5eaee0c7e35cf95f726a26700908b56b5cec8fc",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6126,
+      "sha256": "b201ea9b61817a211b7747e8ca669703c36ad7c5217a6a44cc31a5ab8edc8dbd",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部须弥分割版.zip",
-      "size": 169383,
-      "sha256": "067b1538cd7c7152a84b5dadaee839a9702a681e689b3a1e2c4d70336bb775e5",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 172485,
+      "sha256": "4dc09d37f81556382af17ed5e644005562f52b2cbcafebe586995dc95958385f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部须弥合并版.zip",
-      "size": 161617,
-      "sha256": "b0aeaf051329c4fa410dd18c3701fdf31dcedb7b8161204ded30673b744a345f",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 163372,
+      "sha256": "ee4d3ab99de28611e35f84e1b49420851981f08bd45f509019460e8ba0cde69d",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部龙脊雪山分割版.zip",
-      "size": 19494,
-      "sha256": "b805856371092dc7ab1c1af588de8a4b7c607326558d10d3beb75e544cd71339",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 20088,
+      "sha256": "ff6888c5e0b855996ecf3dce227099a25f3b116130883fb8b07379ef065ea6d7",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/全部龙脊雪山合并版.zip",
-      "size": 16734,
-      "sha256": "a802b771c5913cc3b2b7177301c2e2c59202e9558c1c4a142e5dea3faf16d9f3",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 16909,
+      "sha256": "853c12f59cb1e5f1336aaee9a9c0904ef2f5579e9591ef9ac8b1e8b2c65ba030",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/古の聖山炎神の瞳（全部）.zip",
-      "size": 2542,
-      "sha256": "f714bc43ff6891341d7b5527e36d488cfaa91981a9f81e5b58fb405b671503d4",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2517,
+      "sha256": "76d0c70342f40cae6126bafc637efca574ca67d77192a5cfb2dbc0351ca24b2c",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/层岩巨渊传送锚点（全）.zip",
-      "size": 2048,
-      "sha256": "b25ff2ea4f56c8a15f2dc00ace051e1871c13c33d1416fd1f351042dd7db3940",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 1981,
+      "sha256": "e528cbca394bb36839f6358628cbd2746267108f9fd250f179b5537ff78e90cf",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/层岩巨渊摩拉宝箱（全）.zip",
-      "size": 2753,
-      "sha256": "b15a528efe13f10830f23bad3a56ddcdf60aaf18ef1542a73a065f0dc73ae3d9",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2731,
+      "sha256": "b61848b98dc60f87a9c4a76059ef9fdd83a87ca6871219f2b7a0a1ecc944ad1f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/層岩巨淵モラの宝箱（全部）.zip",
-      "size": 2876,
-      "sha256": "c605bc8ae7c7890cf5112d2d2c2ede5d823ee251926f80724dec54d950abdf1f",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2858,
+      "sha256": "b421f476b3927c371f8aa0e11c9deca0ab153611b6f5cf0e1acd2f9f4587db0e",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/層岩巨淵ワープポイント（全部）.zip",
-      "size": 2175,
-      "sha256": "6c0a1c9a5931e7b76eccea7b74ec0c24105e5bace76970f3e0c97470a6c5c9de",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2113,
+      "sha256": "8103a997ae8e3128b7dfa0211b35718bc93b10137635b2bebe3d5afddd5a6a6d",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/往日の海水神の瞳（全部）.zip",
-      "size": 3055,
-      "sha256": "e8fd2efe8e8712d6f7c5f5cf46942e06902e014b253e4c27d0217de6fb293b37",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3071,
+      "sha256": "cdaf13a91e50a8c6c427ddc93df5186062e6e222d0decf7ff610e4cfba852129",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/挪德卡莱传送锚点（全）.zip",
-      "size": 3926,
-      "sha256": "b495a1c6930b4300ccefcd2cfb9c06a76562d2b6e9ac6f220f7cbdfdf9eaaa63",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3995,
+      "sha256": "3666489d7f8afaf4c3b44182e73b0b3582fc1349e28cd03d3771c66477de90e9",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/挪德卡莱摩拉宝箱（全）.zip",
-      "size": 6703,
-      "sha256": "1991283d7b7bb81e11d7a1b94f93bd4730ceb0b8d7055ce3a229adfef76178e4",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6842,
+      "sha256": "a95338456a5db3323c57226671aa414edd0132e69bf55e555564ec725f53e664",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/旧日之海水神瞳（全）.zip",
-      "size": 2958,
-      "sha256": "19b81ee019f31b04700a59b1d0ed11c1df6dd319b8d3913aa85cb2cbe695e21b",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2966,
+      "sha256": "d74e021182a2d3498ccc6585218b6fb1dbbd4885b21c42b744f0c4f4ad024716",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/枫丹传送锚点（全）.zip",
-      "size": 4225,
-      "sha256": "8c180e5019b4a773da401e74964860c282c4d2d44fd05954e7f80946e204c393",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 4277,
+      "sha256": "8e415c47698ee598dcf043c2b9b2519e0fe3f377718fd0de1dee175ba4f66211",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/枫丹摩拉宝箱（全）.zip",
-      "size": 12035,
-      "sha256": "9624f2de512793fb2105c817a63cd81fa5db903a745ca833e0047b48d96dd7a1",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 12171,
+      "sha256": "10c7506b2c591888f5d9acd6b94461658c56395ad53620e43b1c8f9fd768648c",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/枫丹水神瞳（全）.zip",
-      "size": 7289,
-      "sha256": "533b67cbe01b70f679007cdfb5f60af0574a02c384817b79932a813f3c9d1f21",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7426,
+      "sha256": "15c8469fea24b34f61f8a7eff44c57962c4e99dd656484d4a0536bc47d6a02bc",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/璃月モラの宝箱（全部）.zip",
-      "size": 7443,
-      "sha256": "1e4b86110a1852bfb2cc824eed54a18ac2a74b050d51ce2bac87f95297759b0b",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7600,
+      "sha256": "17313fd194ed129442c1ec6ff42cb4534ce91838530e59779be4b18bf05b2d8f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/璃月ワープポイント（全部）.zip",
-      "size": 3505,
-      "sha256": "9612bac98f09dff0aba007fb873838ea100db183ef4d2c0903ba24339dd519c3",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3557,
+      "sha256": "742a76cac934fb3e7001b13b07631db6972dce8546c8f26acc3353e7083baff6",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/璃月传送锚点（全）.zip",
-      "size": 3360,
-      "sha256": "f8e4292eaea12b30bceb7d1df4b3cb7956b850c61b622f9175f571caecad4287",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3408,
+      "sha256": "57cddd099ea242799576a081deb143e195413ed78ecb612eca094bc56bde3c39",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/璃月岩神の瞳（全部）.zip",
-      "size": 5308,
-      "sha256": "ff21b22bac19a80c6697135def0ba9d9d35f69e250df7f9da9231c7f66d633da",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5409,
+      "sha256": "caf0f1816ba9d60afd32c1c7cfc4a0305a6c21934baf2436e9820ffea3162bb6",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/璃月岩神瞳（全）.zip",
-      "size": 5196,
-      "sha256": "2e8542a5d674cf3f0f17666383d93d5e7d869862980010c056789ef2baa46264",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5295,
+      "sha256": "38faf225c4ef962756d5083f75e053a108ccbff709d6727ba9474ab67ea99da4",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/璃月摩拉宝箱（全）.zip",
-      "size": 7318,
-      "sha256": "2d8319ad76c8f760e73f136b184a1cf8777e82ee72137cca74b5d869bee8abee",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7474,
+      "sha256": "15ad35fb2da473a041dcdb3c2e693da418bcf6b2cff5a80e7c954a8b8934ca58",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/稲妻モラの宝箱（全部）.zip",
-      "size": 5147,
-      "sha256": "4beba1880f35fa0943ae1da2bd95fa3d401af24fbd6831c48be872a73c7ec43a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5241,
+      "sha256": "ab237b86fcb623d4fc7fc1822dd933ac5983929dd9b22168af1be169137d41ae",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/稲妻ワープポイント（全部）.zip",
-      "size": 3505,
-      "sha256": "5cd67c7d7964f827024dacfb2157509d32150c96cda2d45c98b1145dd95e20d8",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3521,
+      "sha256": "c0f6896e3f734e14ec43b5324679972f15747d4d9e0e39d806cbef30eae5f4c7",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/稲妻雷神の瞳（全部）.zip",
-      "size": 6401,
-      "sha256": "fa94cde87655d53baf88be5ae6eedd151b4bd09ea118d54fc5f4ab9b6b02161a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6543,
+      "sha256": "be865bcda0543e119c1cde38032e2df9c994f7bf38f714a36d3a99b4caaa2ad9",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/稻妻传送锚点（全）.zip",
-      "size": 3347,
-      "sha256": "ddbae5fe26c1c2831b1c8d17077a18f969ba02fc2b2f98f39853a23e78e68346",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3361,
+      "sha256": "9dc2ca1a494f4be96909608c0e94267a23b89cc134b14634edfe79aee7f7ca48",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/稻妻摩拉宝箱（全）.zip",
-      "size": 5035,
-      "sha256": "c3b7a128419bcb9d7a113817aa1d8f36662c90f4a48093662789d0b364ed3045",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5133,
+      "sha256": "6931a00e199d249b5558a9974c3289b0ac36cccc765b56f15a7b1c7709a7c22a",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/稻妻雷神瞳（全）.zip",
-      "size": 6277,
-      "sha256": "95fc18d173e4f414a916050f3869fa489cdb9e093f122a3980839be30e3cc54d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6422,
+      "sha256": "b0f4702721f1215e3e6111ef4ff06d0e8fbb33d9a7422ea5f896effa5a98d32c",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/纳塔传送锚点（全）.zip",
-      "size": 5197,
-      "sha256": "287cbc748d2507d490a35410fdf960ede7e07da14912689a0157cea827c2e816",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5273,
+      "sha256": "2849eb4cff80a198c3b760fc5618864953415436096140a48b97f88d25ee18d9",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/纳塔摩拉宝箱（全）.zip",
-      "size": 12385,
-      "sha256": "7ab8d312c9a85ec0d41f863676a84aab2629c73c4f9a8f79810d1cf238791c67",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 12525,
+      "sha256": "affd040838f810f2257215e1c101076af0f7deff09710af080c149241d5a3229",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/纳塔火神瞳（全）.zip",
-      "size": 8218,
-      "sha256": "d374942f452fcec2cd1c6d96e0d1a13e2e6a7433047f3b704ea9c7e71967a93a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 8378,
+      "sha256": "c7b5d08597a271e65cb9b592b1fbcdfba28c89885a223623d119df9121055ecd",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/至冬传送锚点（全）.zip",
-      "size": 4309,
-      "sha256": "878de35a7c4fe1e7e27dd0ed91501b88c0483a3ac647481050b81553be069fa1",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 4389,
+      "sha256": "7a41c72df9146d6a6605be9933371e1f428f813741fc6cc7cc36b86739b5d092",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/至冬冰神瞳（全）.zip",
-      "size": 7372,
-      "sha256": "4324b0d544bdb23a1e3d216ce5dc5740de5670a117353d7a18e105222438c1a2",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7496,
+      "sha256": "74469edbf30ca751f3559d50139b14a364d03b33dc61df51303ad2ad55f530ae",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/至冬影生翼滴（全）.zip",
-      "size": 5641,
-      "sha256": "0677c250f672bc4bd630514c213c1483e81749e43b0bbf1e8dfd33dffda0b197",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5736,
+      "sha256": "cc8fdbeade2d3205be548501b751d6cb6ab2074092e6541bcb40fa96fa5310bd",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/至冬摩拉宝箱（全）.zip",
-      "size": 6761,
-      "sha256": "2fc6864e7f75e011d26fd6eddda983feef2d3d3368d7f31205815f95ca260e1a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6883,
+      "sha256": "67deb4fd0ca5e17deb00e0fe849e328a41e56ae85a13ec7b3f12d73db01ed568",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/蒙德传送锚点（全）.zip",
-      "size": 2645,
-      "sha256": "4f8baf4357af879e49319f5d86d25a2be33960754ab8e22a99e15bc9ae2304da",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2621,
+      "sha256": "2579587157e3f67237ede2b7945c24b1a11876b9caa8bf3ed375358cddea154e",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/蒙德风神瞳（全）.zip",
-      "size": 3137,
-      "sha256": "5fdba77e6c7474c46f2085cb15e36440e6ed53f61c0128e78b1c901cada414ff",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3131,
+      "sha256": "3ae7ddf11dd3f6d90be487a4a3fed8499fcbe30e2ad9bbeafa49aad8b91536a6",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/远古圣山火神瞳（全）.zip",
-      "size": 2440,
-      "sha256": "8c21e09c96b9645c992b571f654f647043bfc5ed6225b0f298d7bf7275bb5ba3",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2410,
+      "sha256": "eea7a0230b90a7dd4c8adf0b57b77855eb3bb7be6092ffb898501d5d2ac34ab5",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/须弥传送锚点（全）.zip",
-      "size": 4766,
-      "sha256": "a6d51a283532b1e5f69e9408d2d321e6a1058a268716f3131a6dc7a0dd7c09ce",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 4875,
+      "sha256": "2331673cd2da39e5983e310fcff9d0dc59234d35ddbf8c36d698dcb311b31871",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/须弥净光翎（全）.zip",
-      "size": 2436,
-      "sha256": "a8805c8f75168077e6b41eda6ae08bf15ea09af2e801506e414a611a45b6e112",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2402,
+      "sha256": "569ee275049cd4808e5dac41b6c49420a4a94b64c86889dabda1538f73369cf5",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/须弥摩拉宝箱（全）.zip",
-      "size": 17382,
-      "sha256": "4be26f519789f1840358e1aa42c798e5b46177f3191dca9e0650edb5dbe33eee",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 17667,
+      "sha256": "7c59cbe2cc5a71d654c9893f1269b24e7f99e763e428649802c48ef755753333",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/须弥草神瞳（全）.zip",
-      "size": 8882,
-      "sha256": "c79c3db0a88ff0ba2a0a18d037d2c27f2210ff1f03a1e512329554202af6e8c1",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 9067,
+      "sha256": "b94894b648943c4373f2b5f1ba661a26fdcbf66cfb3745fbd7469515e2fbe641",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/風止みの山モラの宝箱（全部）.zip",
-      "size": 2675,
-      "sha256": "78db10f43431feddbc7f4f3875b7434847946921216783dfb254e882e288888b",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2647,
+      "sha256": "8368a6b650486bf9f3432bffcae4044bda7e6bea5588025db6095852057724da",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/风息山摩拉宝箱（全）.zip",
-      "size": 2520,
-      "sha256": "df070672297e3f82c0e13f31b9ed2d2d9a1bca153592f991e1abae43a56b42f8",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2489,
+      "sha256": "7c9be847e32f21511b71e7be58371d77816a27722bdc3371ced0a689fa481596",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/龙脊雪山传送锚点（全）.zip",
-      "size": 2194,
-      "sha256": "e4feb986ee401c957f4f2d925a5e30334ab0718045a6f6bd9dcaeba9f48f3e1b",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2136,
+      "sha256": "76a6e5cc45d761437f7a84576844d6298b4dc7592f0a52e8be78a58e27cac3cc",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/龙脊雪山绯红玉髓（全）.zip",
-      "size": 2975,
-      "sha256": "108a913c6e2e66f993989cbb2c3e98eaa9f6e6bef47b57e3858704fbc61cd5f7",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2955,
+      "sha256": "74b6301b14240d6b2d45ebeaa50af03dd3a9cfffe81b955da3b9a8f4e705b318",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/나타 모라 상자 (전체).zip",
-      "size": 12426,
-      "sha256": "063207eb1c643e11574e2a9aecc20773e2abea5b03f511f474e5ac4cbd01f03e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 12567,
+      "sha256": "eae46820a6897a0c0c2bf833e015604a11ea0dcd94f8446beda5e04dcffcd942",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/나타 불의 신의 눈동자 (전체).zip",
-      "size": 8468,
-      "sha256": "365270a2bf9dce35d9d2c8e87c86228e4e35a1cc39e8f6f0d2f53bec10a054ba",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 8620,
+      "sha256": "aa39d48574b6638c2ab8f320ec4ae3addb7726cbeab13defd2e41789d937e627",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/나타 워프 포인트 (전체).zip",
-      "size": 5264,
-      "sha256": "bbd30faffdd851aa0863d5151c20726ef212592255d7ddd48ee6ded70e73e55b",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5338,
+      "sha256": "bb899c373ac0428ec1363b1b802f3e80a22d74ed8c52191a7c9109078a0832f0",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/노드크라이 모라 상자 (전체).zip",
-      "size": 6793,
-      "sha256": "69bf4306e998e46a4797fc33a3ac8f33a237aa2d8a85bb73562d63ab0f777fbb",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6908,
+      "sha256": "c646e39b1b0871bc95bc63c87d83d4f3620541226014b91022d3acff501cd1a3",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/노드크라이 워프 포인트 (전체).zip",
-      "size": 4030,
-      "sha256": "51af4398e90f7f74cbeff8ac156976eba0fbc0a407c3b9e9b9fadd56e7235b4a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 4101,
+      "sha256": "8a473df9a86224beac8e527455cb1a767bb331bc25f5c06ad4a696c5fb5652dd",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/드래곤 스파인 워프 포인트 (전체).zip",
-      "size": 2295,
-      "sha256": "87c725e640a2bb4a878f1254331ee54e7a2f8d86cd7a0855c70649eeedebcb6d",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2238,
+      "sha256": "9732e6da1023f6a3cebba07d8eca406a56ef9975c6c645705bbc68614c40fd6f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/드래곤 스파인 진홍의 옥수 (전체).zip",
-      "size": 3095,
-      "sha256": "912b699168e0fc84ee765195b9bc9273bd3271ac91751a2b7b40cbbac3eaa9d9",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3081,
+      "sha256": "af8b4ed3c3ee22a91f304ae319035b2be32de9956b5badde21f064822be80d7c",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/리월 모라 상자 (전체).zip",
-      "size": 7401,
-      "sha256": "c0ff1cc3f215d1dba8c196574564461f1dab134e07e5ee2cb0199c63c8281c1a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7537,
+      "sha256": "128f86f14599e902f06be490c97a146c53e21a336c0a4c853d8fc40aaadb40eb",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/리월 바위 신의 눈동자 (전체).zip",
-      "size": 5395,
-      "sha256": "4b9bdf38739de3669152fdf5eab3586333c7da2a01931555e18d190bc23d3db9",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5488,
+      "sha256": "39f7908e10a8e8e24be90c6f518035777f296f3474c487fd116cb54e5008c5b5",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/리월 워프 포인트 (전체).zip",
-      "size": 3420,
-      "sha256": "ee1f84069975d6028d37501d1efc6878ea448fc0f7e7981a14b41bd2d489354a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3465,
+      "sha256": "4c57b83cb1fd1a303779614500684485e5cf7a97d096df7913f50b7b866abc97",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/몬드 바람 신의 눈동자 (전체).zip",
-      "size": 3308,
-      "sha256": "877ece73cee2eae580c0d527fc4c2c324f974c1e05e2f7750c683e8951a1fd08",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3311,
+      "sha256": "7fe165246ff3729843f41b66798fc4ef5ccb635b0c7e38028f7c87fc951f2930",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/몬드 워프 포인트 (전체).zip",
-      "size": 2702,
-      "sha256": "f0cb27b1846cb9008998ed134305dea80260c3e7307bd2f833b17ac1dcc15bfa",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2677,
+      "sha256": "f8bcc40d8ba7f3859a9c12b51c95b0fcf7da5d66c28b14c1e13507af88b5bdb2",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/바람 멎은 산 모라 상자 (전체).zip",
-      "size": 2626,
-      "sha256": "90ba2c8e0453db21f367bedd651d639ed33fe45ac6c8e9f534a35e70f1e31f83",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2589,
+      "sha256": "e307514ee27b5347062c4ac671ed598fabfdbe0eb54d9f39ad838554e84b9484",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/수메르 맑은 빛의 깃털 (전체).zip",
-      "size": 2593,
-      "sha256": "d2e29095c629eb19366197901b56fc3e4a75e25115bc3f85f595d37f4ecd2196",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2560,
+      "sha256": "02b28d6f69c3661c5a2ff1383a5905871eac03d96213a50558ffec8b42cc46e5",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/수메르 모라 상자 (전체).zip",
-      "size": 17528,
-      "sha256": "e1dd565a25697ddc9a4e7e88981711bb9dd628b513dd02720235ac4948584a27",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 17807,
+      "sha256": "61a38a120871e175e5535abaa165be3f2e707b1b36a7ef5fc1dcb2630fb91386",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/수메르 워프 포인트 (전체).zip",
-      "size": 4865,
-      "sha256": "c4308c68d1a404ed0d4049f4d4855331fd6a768667785ca7a93b77daee009927",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 4982,
+      "sha256": "2339e25049e3712c3f0e8f17bb30898e651484f2bff9ea6bb8935d03c6153699",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/수메르 풀의 신의 눈동자 (전체).zip",
-      "size": 9136,
-      "sha256": "92afb53aa645dc40bf1df47d006fade3e0e6baf4b2d3ce0a2d594430d74cff79",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 9310,
+      "sha256": "0a2aa51c0eb76cee5fc95ac78cc5b8bae5deae6522d417222948e8f5c239a42c",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/스네즈나야 그림자 눈물 (전체).zip",
-      "size": 5815,
-      "sha256": "bd56540c9d2f40000bc165d82d393d7f592ae8bffa1ce2edb83a250b239b55ec",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5896,
+      "sha256": "96c098a00433245af8a626a3f4cebd137a9baed2801df5b82f85f86c284c0c4c",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/스네즈나야 모라 상자 (전체).zip",
-      "size": 6921,
-      "sha256": "e3e994488abf5041688f24a42d11bd58be83bdf0b4ae2b2747db15a1bd356505",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7014,
+      "sha256": "078c504cffc2cc250e9c59a65623a55be474375028ba4d2e66e933bf3b8d3288",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/스네즈나야 얼음 신의 눈동자 (전체).zip",
-      "size": 7664,
-      "sha256": "72cf8be68d67d834c5ec24f7cb8ba633b09a0bdd56a97f8a83a578cb14245cce",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7772,
+      "sha256": "6052c606cd24438f908bf7c57ef861b36890d06f1944973e67162f47ed49ac5a",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/스네즈나야 워프 포인트 (전체).zip",
-      "size": 4468,
-      "sha256": "ef4e8caa0546c2eaf3d522934c09005294c73664c89ede00a2e1a2314bcedb21",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 4541,
+      "sha256": "8ac65cd413321d82e0bef447b39358ebff939fab7d7c090aad5b5f12cf9ff3d5",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/이나즈마 모라 상자 (전체).zip",
-      "size": 5107,
-      "sha256": "daca352463d7835f900b7a3dbc99ef4a54106160018d9f28f9a7bc93df7cada2",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 5199,
+      "sha256": "c7a732a6dfc93ad4194e3c8fa3877784ede093b95272f7b5458258d3f383df58",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/이나즈마 번개 신의 눈동자 (전체).zip",
-      "size": 6524,
-      "sha256": "3bbee991467247ab865f7c321fc7413f3f0d0fc4c745914412eab7b0c837daca",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6657,
+      "sha256": "6251d8438b4bd9e7cb0345ab7af5eb0bb0737ef1bf2a5a63e5bd4ff4424b9186",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/이나즈마 워프 포인트 (전체).zip",
-      "size": 3474,
-      "sha256": "769ee9d4a5010bc18ef8270e31b7e2b645c318fbe5a4b7ed1f36f35a29a84443",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3506,
+      "sha256": "bb7a5cec568ef8b62fe15baaf0b53df6f9b339b32f225be9313ec0cd38d8819f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 나타 분할 버전.zip",
-      "size": 69279,
-      "sha256": "e30b1844558edb8517e402c83a7f121156cce84e304764885a974f3b21de0549",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 70278,
+      "sha256": "72f5feeb8d6f2583dabdb8d67849dfa9ed8bbf924c45fe43e136c092aa14434e",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 나타 통합 버전.zip",
-      "size": 66713,
-      "sha256": "e22394245ca1cf3605586684c1bda2d183dffc5aef7a48ba352f94a87f9896cb",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 67070,
+      "sha256": "ce036f3b20ded397f10b1bf4c0f0ec8667824190f44d44fa64785ac79166edcb",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 노드크라이 통합 버전.zip",
-      "size": 15317,
-      "sha256": "a1d237d26523dbd37459ad69f31fc87fe68123a21b4b684060d21c74490d8bb0",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 15473,
+      "sha256": "4dbd4a8f0560f74461bc9a5367a53b382e73a89723b5f60198943908a48f3901",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 드래곤 스파인 분할 버전.zip",
-      "size": 20099,
-      "sha256": "ede0f1e354c101dc2b2671d359466780979b7a6c5b2a7a30c203e905f16872f1",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 20674,
+      "sha256": "226b6167ddc3d43ef125fbcf0623c01b036b35043524ffe8ec1f28d00a926132",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 드래곤 스파인 통합 버전.zip",
-      "size": 16972,
-      "sha256": "e8320e2250daa60da75da22e8ac28abaf25aaaea151a8339dc2ef954460bf1cb",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 17154,
+      "sha256": "a4e4e3b326cb6fe6cebb9998068cdc51ea87626f1cbbf2a39f7815d2452aad5b",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 리월 분할 버전.zip",
-      "size": 58425,
-      "sha256": "5bdac1337d2de4c9ec2b64dc1dbf901b3681197023adef09c0ec532674b18d67",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 59872,
+      "sha256": "3afa7890377a2497aad0cf25dd4024795babbe563e992712b86ebb5eb0cfa59b",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 리월 통합 버전.zip",
-      "size": 55272,
-      "sha256": "dbac36c71b26d52dd54de0193b6f78b468e7b1a5ed036d93eb4f5409ef3acffe",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 55855,
+      "sha256": "93852ea6a253fe4a75e3985764b84ce266764b69895c89788ee0a1e7de404f36",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 몬드 분할 버전.zip",
-      "size": 24344,
-      "sha256": "7842b7e76244011af0ce1f7b2a44a0389d40309a998b3c1fc4c662eedf079deb",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 25229,
+      "sha256": "e3f2a910028ca579d0591e70bf20f698582ad97aeda4919fa480c46eb8bdb8da",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 몬드 통합 버전.zip",
-      "size": 21643,
-      "sha256": "8663ed1394064ee54a26e41b3a35ee83cf4d3692d0e9a5974d0e44ffb1b96293",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 21833,
+      "sha256": "726dc4c49a96080c21d709a0582e7e74bc1beb9f91b992d334ad327413b75d39",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 수메르 분할 버전.zip",
-      "size": 171863,
-      "sha256": "2ce1f6299d3b4a5c4242f361df4c857dc18c8af96b65ff9158a585782f3939bc",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 174941,
+      "sha256": "e062259d75d1dfdf3918113dcab51a09ddac719fb434b9b7d60bf47c883f8a67",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 수메르 통합 버전.zip",
-      "size": 163704,
-      "sha256": "3b5c00567dded1649360faf417b730b6cb40e7fb16b126e295c2b190850482e1",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 165460,
+      "sha256": "e3f9f3f62fe7f7bd5b86b1cf268c02544a4049dc586acc926ad24bb1c55b810b",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 스네즈나야 분할 버전.zip",
-      "size": 55024,
-      "sha256": "8519d2e5c8012ec89084653e3e592af612a683a0b817f5092a790bae2021ebff",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 55792,
+      "sha256": "f4965d86022babb865d8d832d2486867b99751e3cc58edf19b8bdb6c3c097d2f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 스네즈나야 통합 버전.zip",
-      "size": 51959,
-      "sha256": "469dc4cd765f9d2159a0d896fa02a1c39c38ae6767416cb3b3b86e3797912445",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 52228,
+      "sha256": "50a726912d6b968fa37ae00d4a497fc8e1ea94c502a0a26b49751b2e50b88205",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 이나즈마 분할 버전.zip",
-      "size": 77311,
-      "sha256": "b6972dd635bb24f0a77daa62f90441e3a10cc02a9fc2a49942ee624c46fc11f4",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 78564,
+      "sha256": "6d3c472ce122393c058c979400161c7d51baf215aca05961bfc8bd9a635d5b81",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 이나즈마 통합 버전.zip",
-      "size": 73706,
-      "sha256": "2273372e97fa0158f977d97e76af1edd02932932c8b9bbacc16057cc0c523c55",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 74317,
+      "sha256": "1af322bf30215c435b0d12f5f20d05e4cc80ca7235312dc885d6c48c050c06e7",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 지난날의 바다 통합 버전.zip",
-      "size": 7072,
-      "sha256": "9a3cc46827c06feb1e323d852e05c6cc8e818c920991b3105fc649b2143f9a59",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7173,
+      "sha256": "37fb6af120a184a4f1d82c81ad8557aea4527e34480efadde274622c39934ac7",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 태고의 신성한 산 통합 버전.zip",
-      "size": 6241,
-      "sha256": "d35a55298890d12a35f08df4d6d8e62175eee5731a8058885a78db1b8e5b019f",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 6350,
+      "sha256": "6e3e5757ff360e3a1d635aa579878b15468fa2cbc3be9eeb6644bed38670e204",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 폰타인 분할 버전.zip",
-      "size": 82356,
-      "sha256": "7843dd373b13dea2a6ec55962bbeae5f208b76431dd2842b8d013e81db13e594",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 83683,
+      "sha256": "9966572b63d641ead3e75e69672e25703c9dfcf9a6926a8bc8808aa79b51db7e",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/전체 폰타인 통합 버전.zip",
-      "size": 78150,
-      "sha256": "39a8fbdcd7cca7889235d8fd290d48f4efdbf5b4aea01e5d1db57d5852dc322a",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 78886,
+      "sha256": "9cd15ad37e76a6e83e00604c0db21bac12b7ff2cb5d008a4b2dcbf10056a9d8c",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/지난날의 바다 물의 신의 눈동자 (전체).zip",
-      "size": 3169,
-      "sha256": "72e65668a03b8d5a034e5787c6be82d40ef670ba10ebb09e3fc1716d1898be82",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 3180,
+      "sha256": "9c598c8b7f21879cf4d3368d80e1556e06b08d5d7303ccb56e01c9fb7d92423f",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/층암거연 모라 상자 (전체).zip",
-      "size": 2805,
-      "sha256": "d78d6f262192864137c1b8f71de29f283c05fd4be0a462d05a0194b1f992600e",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2776,
+      "sha256": "a785c1cb298874969dd6362d4e30ff3b86a88eb69da722c7306bd3d02f0553ff",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/층암거연 워프 포인트 (전체).zip",
-      "size": 2099,
-      "sha256": "10b1c76abba33b451af4cbb38c5f49b86f12a765cd002cf381f11a5dfbafd81c",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2035,
+      "sha256": "2892088bae85054b51f5689e8156c517f3063e2962ec83a9618353fed61fe0af",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/태고의 신성한 산 불의 신의 눈동자 (전체).zip",
-      "size": 2667,
-      "sha256": "c871226611fc14b9e32f8903e8ab0ded367e999d2fd0e3668e60a9171180e928",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 2640,
+      "sha256": "5a201186f7520fb8abbc9f1e8ab1483eb1792cf0576cdec195afef46d054a5a1",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/폰타인 모라 상자 (전체).zip",
-      "size": 12089,
-      "sha256": "ac81d982da734c3b4742e50fe70f35c935c667de8f6e35444e5f2b8ac2364f86",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 12237,
+      "sha256": "60daa33de0ef77175ad580fb8fa776119a906be39a64e38a6829f5988297faf2",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/폰타인 물의 신의 눈동자 (전체).zip",
-      "size": 7546,
-      "sha256": "8fd1b5fdb4a074e106be0b145faaeb4ef1a4baa3b29576a30bfd5635a9a6929c",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 7667,
+      "sha256": "26a1f7074fe990a6f8dc4f25d256c4ece4c245bbdffa02ed81f0c86d1df07d2a",
+      "updated": "2026-12-05T12:26:27.147Z"
     },
     {
       "path": "Data/폰타인 워프 포인트 (전체).zip",
-      "size": 4315,
-      "sha256": "f22b2b54cd6380e24e167e1a71e3f2b0d8184bda028cea9dcb18ac717f423af9",
-      "updated": "2026-11-28T14:15:18.258Z"
+      "size": 4368,
+      "sha256": "15a7ead8d44d6a6a416d5b0977f1d7ae458588a6626ba8fa1dc8bbf47a09fbe7",
+      "updated": "2026-12-05T12:26:27.147Z"
     }
   ]
 }
