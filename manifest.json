@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-10T13:35:22.226Z",
+  "version": "2026-12-10T17:30:25.819Z",
   "files": [
     {
       "path": "Data/All Mora Chests For All Regions.zip",
@@ -282,6 +282,12 @@
       "size": 53631,
       "sha256": "68f4691f84da007a7cfc754e865d8ec4ebfc193cd1b31a47203d94e18e8d1c1f",
       "updated": "2026-12-05T19:29:04.545Z"
+    },
+    {
+      "path": "Data/Full Lunoculus Of Nod-Krai.zip",
+      "size": 6237,
+      "sha256": "1baeeff5b26e723b335c07c9553149135308b255ad56510ee614f22321c95128",
+      "updated": "2026-12-10T17:30:25.819Z"
     },
     {
       "path": "Data/Full Mondstadt Split Ver.zip",
@@ -608,6 +614,12 @@
       "updated": "2026-12-05T19:29:04.545Z"
     },
     {
+      "path": "Data/Lunoculus de Nod-Krai (Completo).zip",
+      "size": 6327,
+      "sha256": "e3d14b251afdf148929e12c1133719d5d524d558d953b79e34674292075f91df",
+      "updated": "2026-12-10T17:30:25.819Z"
+    },
+    {
       "path": "Data/Mar Antigo Completo - Versão Combinada.zip",
       "size": 7141,
       "sha256": "d8344b8f94be0b540190f2b5fabe4ed72697caa2718297cf7111afcd99c8bb97",
@@ -908,6 +920,12 @@
       "updated": "2026-12-06T18:04:25.359Z"
     },
     {
+      "path": "Data/Toàn Bộ Nguyệt Thần Đồng Nod-Krai.zip",
+      "size": 6458,
+      "sha256": "d5a39258ecbbcfaaaadb8975030028d66d249c041e0c302a115fcc771c44c9aa",
+      "updated": "2026-12-10T17:30:25.819Z"
+    },
+    {
       "path": "Data/Toàn Bộ Nham Thần Đồng Liyue.zip",
       "size": 5375,
       "sha256": "70897c9deac322c66dbedd6fcfc630f457c5a44ba7e6c418f459b653174dc8b1",
@@ -1191,6 +1209,12 @@
       "size": 60466,
       "sha256": "02d4c76949cc86ec6b46dd148b3000646ace915988b955fdce230dbc591836b7",
       "updated": "2026-12-05T19:29:04.545Z"
+    },
+    {
+      "path": "Data/Лунокул Нод-Края (полный).zip",
+      "size": 6611,
+      "sha256": "75505cc5b776398bf609b46c75af8270ee4aa8a6b5b59f1198749cc31372e37f",
+      "updated": "2026-12-10T17:30:25.819Z"
     },
     {
       "path": "Data/Мондштадт - полная объединённая версия.zip",
@@ -1541,6 +1565,12 @@
       "updated": "2026-12-05T12:26:27.147Z"
     },
     {
+      "path": "Data/ナド・クライ月神の瞳（全部）.zip",
+      "size": 6529,
+      "sha256": "61f59fc3f04b66c8264199be15d96bd8819e681bad007a10d2fd6db2d443c90f",
+      "updated": "2026-12-10T17:30:25.819Z"
+    },
+    {
       "path": "Data/フォンテーヌモラの宝箱（全部）.zip",
       "size": 12523,
       "sha256": "feb4bd0c8360a219ee38a7705639e77c924c05f737ddcd5c8d783384bf53a27b",
@@ -1857,6 +1887,12 @@
       "size": 6842,
       "sha256": "a95338456a5db3323c57226671aa414edd0132e69bf55e555564ec725f53e664",
       "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/挪德卡莱月神瞳（全）.zip",
+      "size": 6374,
+      "sha256": "96349395814d5459efec6b2c0b2a3b604aa7d116a4fc319102e8e0147c84933c",
+      "updated": "2026-12-10T17:30:25.819Z"
     },
     {
       "path": "Data/旧日之海水神瞳（全）.zip",
