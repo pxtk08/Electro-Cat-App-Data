@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-10T17:30:25.819Z",
+  "version": "2026-12-10T17:34:59.816Z",
   "files": [
     {
       "path": "Data/All Mora Chests For All Regions.zip",
@@ -12,9 +12,9 @@
     },
     {
       "path": "Data/All Oculus For All Regions.zip",
-      "size": 39828,
-      "sha256": "426105a04741ea3f8ad439fb547d77e63645ff0728d9a010e42ec0fdc21b95ba",
-      "updated": "2026-12-05T12:26:27.147Z"
+      "size": 43050,
+      "sha256": "240b1e54cb5dd35b5056b1bedb8cf38f4650818f7d03e125a1c2dc7d1e2108e3",
+      "updated": "2026-12-10T17:34:59.816Z"
     },
     {
       "path": "Data/All Teleport Waypoints For All Regions.zip",
