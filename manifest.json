@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13T10:38:50.948Z",
+  "version": "2026-12-13T10:40:28.004Z",
   "files": [
     {
       "path": "Data/All Mora Chests For All Regions.zip",
@@ -21,6 +21,12 @@
       "size": 19353,
       "sha256": "2198e2d7c18c4cca097b572be1720fa41a6896d128ff5206dbfd5d9d8c8b32d5",
       "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/Amakumo Fruit (en).zip",
+      "size": 3168,
+      "sha256": "85bcc950ab2cfdd83d16bd13605221aa2bcac2afd89a5156dbc24de62ac68679",
+      "updated": "2026-12-13T10:40:28.004Z"
     },
     {
       "path": "Data/Anemoculus de Mondstadt (Completo).zip",
@@ -110,6 +116,18 @@
       ]
     },
     {
+      "path": "Data/Beryl Conch (en).zip",
+      "size": 3372,
+      "sha256": "24b4a4a296c13400cfc845dd2891f27494a4088560dee86070377df3d24ef09a",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Brilliant Chrysanthemum (en).zip",
+      "size": 2824,
+      "sha256": "ae0310f511021aa74437d349ffeb5d595b9244662dd6171ff811af2571ed9ae9",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/Bách Hợp Lưu Ly (vi).zip",
       "size": 2172,
       "sha256": "f22ff95470407a8fee8c0f8d0da31399bb2d309ef4741a05426da731850bbfc6",
@@ -128,10 +146,40 @@
       "updated": "2026-12-13T10:38:50.948Z"
     },
     {
+      "path": "Data/Calla Lily (en).zip",
+      "size": 2099,
+      "sha256": "22e39c25983c2f9a3cf274204f41e62a63d875bceedc6698e4cebfda68114b01",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Cecilia (en).zip",
+      "size": 1572,
+      "sha256": "a4271dae5165b76ac08881a8297ac0b37843401bd38253aae97fed5d087a1923",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Clearwater Jade (en).zip",
+      "size": 2380,
+      "sha256": "0163f2612dd65ab006c87da26f1c855ed263707bf45b47e1957dd2d369daf2fe",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Cor Lapis (en).zip",
+      "size": 5015,
+      "sha256": "83fd6626cac75bcc3c5f66fb837b283b4cdd200fe9ea37abf75ed2f703d7ddc4",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/Cryoculus de Snezhnaya (Completo).zip",
       "size": 7509,
       "sha256": "9287e33f2ee19fc30737847f18ad87b27ee83280290625b5629c289e27526952",
       "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/Crystal Marrow (en).zip",
+      "size": 2578,
+      "sha256": "5c981b08b5d4ca60ac7fe2f2aac9cc41d1fd54b0076bdc302f66cbf43008ac44",
+      "updated": "2026-12-13T10:40:28.004Z"
     },
     {
       "path": "Data/Cúc Cánh Quạt (vi).zip",
@@ -164,10 +212,28 @@
       "updated": "2026-12-13T10:38:50.948Z"
     },
     {
+      "path": "Data/Dandelion Seed (en).zip",
+      "size": 2664,
+      "sha256": "782b1813e13eaaf2cb286511c704e668f63ecd005b83b90c4dca374de56eb0cf",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Dendrobium (en).zip",
+      "size": 2244,
+      "sha256": "6ea799c1169e13e59628fa5214390d69446e6b876a6bab20c86dcf7bd6bd6e57",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/Dendroculus de Sumeru (Completo).zip",
       "size": 9080,
       "sha256": "b835686ca34ba3e194270e17f0d203f1c7c99518d8f02a07d11fc294b79c795e",
       "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/Dracolite (en).zip",
+      "size": 1789,
+      "sha256": "ced35a29d7e58000b067e7c33c79b7991ebcab81da2b2adbd3a21b9cb8cf8b20",
+      "updated": "2026-12-13T10:40:28.004Z"
     },
     {
       "path": "Data/Dương Xỉ Vàng (vi).zip",
@@ -206,6 +272,30 @@
       ]
     },
     {
+      "path": "Data/Etherwing Moth (en).zip",
+      "size": 1690,
+      "sha256": "b49617d5b7fd841dad47225d71ac47b9bd1d74806d7a4d6ac7fb1de77b976f7e",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Fairy Wormwood (en).zip",
+      "size": 2546,
+      "sha256": "9a66f8825bb855ed16b3c38fadf586884497f0107fa46a51a9d006ff63312656",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Flockingweed (en).zip",
+      "size": 2145,
+      "sha256": "728edfa946be4a95860e4ca1f4da3a73215a5520bab5c84adb456c77da3ac3d0",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Fluorescent Fungus (en).zip",
+      "size": 2391,
+      "sha256": "ee558feeaaed6a150f753e0121bfe8dee0f2b6b6a88c0a768e7bf5efe96256e1",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/Fontaine Completo - Versão Combinada.zip",
       "size": 79741,
       "sha256": "f79af2b648b3bd3a6fac9161daff1a2bc49b7ddf01ed5f75145d91a728b3787d",
@@ -216,6 +306,18 @@
       "size": 84518,
       "sha256": "12585ae379db34750c07dfca22af68075037f6970e6704cd45c74ecc67ef21a2",
       "updated": "2026-12-05T19:55:41.321Z"
+    },
+    {
+      "path": "Data/Frostfairy Flower (en).zip",
+      "size": 2228,
+      "sha256": "28baf85ad6d0778f0a7534c10dde4dd38c0d4e48ed4d4165297842a8a72eace1",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Frostlamp Flower (en).zip",
+      "size": 2260,
+      "sha256": "4f7d85d9f652771fb7183d87d0a32809e03db8f900902e08dca7b1b42b589f01",
+      "updated": "2026-12-13T10:40:28.004Z"
     },
     {
       "path": "Data/Full Ancient Sacred Mountain Unsplit Ver.zip",
@@ -635,6 +737,24 @@
       "updated": "2026-12-13T10:38:50.948Z"
     },
     {
+      "path": "Data/Glaze Lily (en).zip",
+      "size": 2121,
+      "sha256": "95bfeb3f0da7a31fa5203b2db26f38a8ca2ad0881b74049685c2f643d669b371",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Glowing Hornshroom (en).zip",
+      "size": 2511,
+      "sha256": "7d735062e5c9370e9608da6f84dc10ac0282729a4ac34e88fc4cdbe1eb3273f0",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Golden Fern (en).zip",
+      "size": 2563,
+      "sha256": "9e480044fbcf1dd70d5a98a7252b08906977501c1330cb34cf4355ae2006fa63",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/Gotas de Asas Sombrias de Snezhnaya (Completas).zip",
       "size": 5837,
       "sha256": "12fd15d127c44f0615861318eae9223a594fdb8bbdeb924ae2e6838751906569",
@@ -642,6 +762,12 @@
       "replaces": [
         "Data/Gota de Asas Sombrias de Snezhnaya (Completo).zip"
       ]
+    },
+    {
+      "path": "Data/Henna Berry (en).zip",
+      "size": 3174,
+      "sha256": "b3216a72edc5573d61c180c37d0dc00dbd43e432f4afd2325c1848ee413468ec",
+      "updated": "2026-12-13T10:40:28.004Z"
     },
     {
       "path": "Data/Hoa Calla Lily (vi).zip",
@@ -734,10 +860,34 @@
       "updated": "2026-12-05T19:55:41.321Z"
     },
     {
+      "path": "Data/Jueyun Chili (en).zip",
+      "size": 2289,
+      "sha256": "59b81547c3a0d0938298a13639159b27907e2fabf14d47fff969e21325b222ca",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Kalpalata Lotus (en).zip",
+      "size": 2017,
+      "sha256": "39b5c168f30435c9db24c64670bdbd4d2547a0b51903b30ddfc62ef3be1cceea",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/Không Vũ Điệp (vi).zip",
       "size": 1707,
       "sha256": "b901da2ccc4925928fb809afa193133335f45a723252fd1d7242b65fbb1b1f72",
       "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Kristallfold (en).zip",
+      "size": 2635,
+      "sha256": "48825fbadc07b8b04e696927201f44f768496ef842d3a4fbe57fe04be99feffd",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Lakelight Lily (en).zip",
+      "size": 2392,
+      "sha256": "fd5057b67721af95a847c3fef95fc484a57f1164e7dbc57cd6d3c260badd0757",
+      "updated": "2026-12-13T10:40:28.004Z"
     },
     {
       "path": "Data/Lily Ánh Sáng Hồ Nước (vi).zip",
@@ -756,6 +906,18 @@
       "size": 57532,
       "sha256": "81a924c18cb76224d24620ee30ad7f8c5206f7398aedb39d5524e857b77b5997",
       "updated": "2026-12-05T19:29:04.545Z"
+    },
+    {
+      "path": "Data/Lumidouce Bell (en).zip",
+      "size": 1631,
+      "sha256": "17ad95837b6ce334d03a6e9684a52b09b4ad36cd453a68d286456c9b3f1c0693",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Lumitoile (en).zip",
+      "size": 2785,
+      "sha256": "6f5f3f2ce431ded50dc69dd4d4960f48776b9ccd1dca8ded2d7efe949811686c",
+      "updated": "2026-12-13T10:40:28.004Z"
     },
     {
       "path": "Data/Lumitoile (vi).zip",
@@ -827,6 +989,24 @@
       ]
     },
     {
+      "path": "Data/Moonfall Silver (en).zip",
+      "size": 2648,
+      "sha256": "0edf18f9bf005e1ed9ef72c5d0f94d0a67b4fb3900e697e5f56fbea4b8dd8257",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Mourning Flower (en).zip",
+      "size": 2930,
+      "sha256": "e6db0b1147fcef41324ca3d48695000d6fb6cf419ba87e4152358bc2fac2f18d",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Naku Weed (en).zip",
+      "size": 4058,
+      "sha256": "846e8e185dea33945a6967d4365d6d2b0b1d8e32e9e6def3077de53c4131ef44",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/Natlan Completo - Versão Combinada.zip",
       "size": 67880,
       "sha256": "ce514c334becdb9cf0197d46f15dd7961c13c1bd82b0b310d4de390ea5618095",
@@ -855,6 +1035,18 @@
       "size": 2554,
       "sha256": "d477963f94e5f40a11df19c3881d6bcc99cecd0352cd6452129e003f40c3943f",
       "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Nilotpala Lotus (en).zip",
+      "size": 2895,
+      "sha256": "4ed0d1371a7885c0c491d4a2979cf3c37c2e78867043c7d465f78076dae73871",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Noctilucous Jade (en).zip",
+      "size": 2107,
+      "sha256": "311130e390160e55d989d1e7db6383c269433e94a6c40e837ff365699edaeaf7",
+      "updated": "2026-12-13T10:40:28.004Z"
     },
     {
       "path": "Data/Nod-Krai Completo - Versão Combinada.zip",
@@ -899,16 +1091,40 @@
       "updated": "2026-12-13T10:38:50.948Z"
     },
     {
+      "path": "Data/Onikabuto (en).zip",
+      "size": 2811,
+      "sha256": "c05a514c54a14dfab6db43f72e8e562b0036d2f6d3837434ed9beee84f417798",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/Onikabuto (vi).zip",
       "size": 2812,
       "sha256": "b1c849bc279cc07b321cceba3aea8456c5bb3477ec1b74ff0e4b41aef624757b",
       "updated": "2026-12-13T10:38:50.948Z"
     },
     {
+      "path": "Data/Padisarah (en).zip",
+      "size": 2332,
+      "sha256": "12c377ba529f5c285cde7644a78305f3fcc409a81e3c1709b90b0a95fe08dd8f",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/Padisarah (vi).zip",
       "size": 2333,
       "sha256": "b414a262dabf3405647366fb07c05004609a1035a1c0e0b794ab4ced72211a8e",
       "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Philanemo Mushroom (en).zip",
+      "size": 2413,
+      "sha256": "b36b4d7d7c53e7f5a513acb4559f5229333bcd78bbdbc456cde1ee77013186f3",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Pine Amber (en).zip",
+      "size": 2078,
+      "sha256": "7297e0c857eaf40144e88ade0106459286da6b29e4bb6662472ea877094f35d6",
+      "updated": "2026-12-13T10:40:28.004Z"
     },
     {
       "path": "Data/Plumas da Luz Purificadora de Sumeru (Completas).zip",
@@ -1010,6 +1226,12 @@
       ]
     },
     {
+      "path": "Data/Portable Bearing (en).zip",
+      "size": 1952,
+      "sha256": "3ef8bcd6ffd9032030a420a21854bf8cd3a06d77a22ad7164aa97b594dc7d6df",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/Pyroculus da Montanha Sagrada Antiga (Completo).zip",
       "size": 2466,
       "sha256": "48b5301eac25f17901f82a1ecab5d5ad044ce961aa9b25ca8f34d37ea3631592",
@@ -1020,6 +1242,18 @@
       "size": 8360,
       "sha256": "98a619748a376c7547e11d66b96b75fee7b0de4c57511d009d9e4ed5863f0b6d",
       "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/Qingxin (en).zip",
+      "size": 5003,
+      "sha256": "6d99c93bf0a0e0173150bfb334a1588139a61a501668a9eee903ae83542e121f",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Quenepa Berry (en).zip",
+      "size": 2167,
+      "sha256": "86eae847f44f3e7c3d0549c9e9a3a95c85f6c7d686ef9424949a19bc9ed81fee",
+      "updated": "2026-12-13T10:40:28.004Z"
     },
     {
       "path": "Data/Quả Amakumo (vi).zip",
@@ -1052,6 +1286,60 @@
       "updated": "2026-12-13T10:38:50.948Z"
     },
     {
+      "path": "Data/Rainbow Rose (en).zip",
+      "size": 2815,
+      "sha256": "f9e409d012cc4bfc9d22c410f80e77d471f1781cd6672e3d367c289048242989",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Romaritime Flower (en).zip",
+      "size": 3797,
+      "sha256": "ed33825779e6e4a862032ae0e1119c536e64f6004e2b53d687d88e94a795235a",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Rukkhashava Mushrooms (en).zip",
+      "size": 3005,
+      "sha256": "318d23c8300f9e3877ea4982d2cc54b9b1a1d2318207a9f9d08726abafc49fde",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Sakura Bloom (en).zip",
+      "size": 2822,
+      "sha256": "675be918a09ccbb3e95abacbda7fbb965aa4e14b2a972da3abfbe8d28b5d31ad",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Sand Grease Pupa (en).zip",
+      "size": 2583,
+      "sha256": "ac821090e28183d46d41d45c1231072eb93fc05e7e3aaa1f771fb1fe26a424da",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Sango Pearl (en).zip",
+      "size": 2046,
+      "sha256": "b2283fcb4787b6e9a1afeeb0f3e10693f6e3f920a0281643d82037aff6ea30b1",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Saurian Claw Succulent (en).zip",
+      "size": 2859,
+      "sha256": "22b381cdcdd510dfca8bfcc642fc145c3f9ac5e5416e33d2fd3de4da600564ee",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Scarab (en).zip",
+      "size": 2881,
+      "sha256": "8b4f20d9ac22d65ec5997086f2f94516c7bda6154826c57766091f43cac95239",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Sea Ganoderma (en).zip",
+      "size": 4768,
+      "sha256": "9d557316056a48d7e7fd02ba956136d8af0a8f49e52b54f035b28df85bbb5741",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/Sen Kalpalata (vi).zip",
       "size": 2010,
       "sha256": "ba3ed02d61766ad874a425f0cb44538479036b960a049e3c2ef2ab0f60b02af7",
@@ -1070,6 +1358,24 @@
       "updated": "2026-12-13T10:38:50.948Z"
     },
     {
+      "path": "Data/Silk Flower (en).zip",
+      "size": 1382,
+      "sha256": "f9b10c99053ccb977233bfa0d6ab63e565ab2254a171d8d923d3ea51f17fd536",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Skysplit Gembloom (en).zip",
+      "size": 1959,
+      "sha256": "ab6ee6b72585c01db3ab68272c7f0cd55744e7ce3c99a4eb9d6c077f29130c15",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Small Lamp Grass (en).zip",
+      "size": 2539,
+      "sha256": "2e4dc2e3b3b46c1785369c0444f87788ef010fd2cd23f9cd3be7c32bc6c498c9",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/Snezhnaya Completo - Versão Combinada.zip",
       "size": 52678,
       "sha256": "52cdcffe7f4048ea895bedabac89235834abda31d934e753b26fdc69c0d75ab7",
@@ -1082,6 +1388,30 @@
       "updated": "2026-12-05T19:55:41.321Z"
     },
     {
+      "path": "Data/Sprayfeather Gill (en).zip",
+      "size": 2408,
+      "sha256": "e2675225a4b4d77cecef1182cd8ed9f01b457801264026689639b7f446711b45",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Spring of the First Dewdrop (en).zip",
+      "size": 2524,
+      "sha256": "66428a5c09f511c609358468e5669f93a4ed26c9774a2bac120e1a57c4b62ad1",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Starconch (en).zip",
+      "size": 3119,
+      "sha256": "9dcd40a24970c81ad8b2b792f5630b1fb413ef0ce1b76fd26dab61dac206a2b8",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Subdetection Unit (en).zip",
+      "size": 2602,
+      "sha256": "e9740273ad2fdb220f2d81055d7cad29127a4383bb61e7e781a1180a24dd525a",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/Sumeru Completo - Versão Combinada.zip",
       "size": 163522,
       "sha256": "eb7f21704ced6e3f727810bdd15bafb3dae22e16f5414f2c6475fbc906bbd12a",
@@ -1092,6 +1422,12 @@
       "size": 171635,
       "sha256": "edf7aba7881523cb9cfc01a6149dc09493c50f0bd7c7d69e2a1a6e1a2e0bfa32",
       "updated": "2026-12-05T19:55:41.321Z"
+    },
+    {
+      "path": "Data/Teardrop of the Moon (en).zip",
+      "size": 2306,
+      "sha256": "bf636c2e36d049d4d67ed24b4e95e0b3e156921fa3ea00353d2940fafef75f27",
+      "updated": "2026-12-13T10:40:28.004Z"
     },
     {
       "path": "Data/Thanh Tâm (vi).zip",
@@ -1430,6 +1766,12 @@
       "updated": "2026-12-05T12:26:27.147Z"
     },
     {
+      "path": "Data/Trishiraite (en).zip",
+      "size": 2507,
+      "sha256": "5ee231a13a688e735108af9d88f2b62495413959d7b27113ba1f95daa9c5b1ca",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/Trishiraite (vi).zip",
       "size": 2509,
       "sha256": "d6fe36f21d306cc4f980c5c5d36191a01634d67a782126820f7be1654b4374f4",
@@ -1466,10 +1808,46 @@
       "updated": "2026-12-13T10:38:50.948Z"
     },
     {
+      "path": "Data/Valberry (en).zip",
+      "size": 1585,
+      "sha256": "a0f3f1405d3affe7de26422f918188d9aeb5ac507d44a08ead4f71c197a43ec6",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Violetgrass (en).zip",
+      "size": 7059,
+      "sha256": "5853a62deaa0bd88b0d8e461edb64d6420ac2c8df723d0182ed3271b6de132df",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/Vòng Bi Di Động (vi).zip",
       "size": 1961,
       "sha256": "72c074c391f2acaa5faaabd0ed44ecede1b9090ae59847837a9e7a0ebe12d5ec",
       "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Windwheel Aster (en).zip",
+      "size": 2459,
+      "sha256": "3404fdf19814aaa9943b5a1905390a2e4697c370949d9c892bffd34f415c2fef",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Winter Icelea (en).zip",
+      "size": 1978,
+      "sha256": "4b2f55a4ea1a05067c6944b06e7ccb00ffa9cb33e7235862d949d8392a00ce76",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Withering Purpurbloom (en).zip",
+      "size": 2699,
+      "sha256": "aaf52ed30ecd1df9695a3a83dda57059d708fb9fa73a64de3f5d1b5b480859fb",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/Wolfhook (en).zip",
+      "size": 1697,
+      "sha256": "138efba184ec2aa23060e62df0ba4539abb0cc1d5bf261c5e01457b66482d482",
+      "updated": "2026-12-13T10:40:28.004Z"
     },
     {
       "path": "Data/Ágata Carmesim da Espinha do Dragão (Completa).zip",
@@ -1853,6 +2231,72 @@
       "updated": "2026-12-13T10:38:50.948Z"
     },
     {
+      "path": "Data/イグサ (ja).zip",
+      "size": 2502,
+      "sha256": "5eca14c57ff47d3a2c308e357a73088f6b1f3cead9028a0024a9fc7784d11a0b",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/ウミレイシ (ja).zip",
+      "size": 4803,
+      "sha256": "8b4de51eea669f3a407a4947bc13b25fe76c7015bd0d5160dbaf0b2b98b5e8d5",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/オニカブトムシ (ja).zip",
+      "size": 2877,
+      "sha256": "5be7ff0874855cdafe0fbed6a4dfcaf4932db9c2012d0f4f3b87cb912d593f40",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/カルパラタ蓮 (ja).zip",
+      "size": 2039,
+      "sha256": "d587a1c0cc6333e12d2149f53d00285ed7ecad98fc009e2430ce91b556326b5f",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/ググプラム (ja).zip",
+      "size": 1741,
+      "sha256": "ab7bea595f31a8076dc383fd7615e73ef80bca9f74db515b419b84ae3129b6a9",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/ケネパベリー (ja).zip",
+      "size": 2197,
+      "sha256": "efdd5073b30aa90e6a308d57a903baedee63afe49fae1fad8f5a4d07024d9ee0",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/サウマラタ蓮 (ja).zip",
+      "size": 2919,
+      "sha256": "f162cc74bb783b077fa770786cf35ab10e438eb6331a11f426e8980ceb7c4a4f",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/サウリアンサキュレント (ja).zip",
+      "size": 2958,
+      "sha256": "daf039bf879154aba8ae9a546df99684f6efef9ef9b38cf093fbbad165e8c438",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/サングイト (ja).zip",
+      "size": 2544,
+      "sha256": "884b00f5aedaf4de01236c952a62ce242d15e127c19f86e8caa79dfc8285dc65",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/ザラトイアリャーク (ja).zip",
+      "size": 2664,
+      "sha256": "93be03b7eebc4270de4857c687b78a43955d3bb8cb95ad4a5fdd2d05790c4930",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/シャクギク (ja).zip",
+      "size": 2792,
+      "sha256": "f6ebc50fa845adef86753e3f569558efe40c542bf8c5fffb8f596d995e800a50",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/スネージナヤモラの宝箱（全部）.zip",
       "size": 7172,
       "sha256": "4bd07cad697e900f2264f52fcf3334021f1d41e3174b7d4c86d219b7ea05303c",
@@ -1899,6 +2343,18 @@
       "size": 9237,
       "sha256": "32c765bf319f27d0e1284b9b3091967a7d6fe09edca22e8740a24bf9b66a1026",
       "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/セシリアの花 (ja).zip",
+      "size": 1646,
+      "sha256": "9f98e6972ed0c6f1c6e44878b94bbeaddca9c9e7b67f97d8ab97f394bc825cae",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/ドドリアン (ja).zip",
+      "size": 2130,
+      "sha256": "8269019cbbe0e5541fc42ab48daeec2c3902e64d98bc88f748dc85d2e63506e2",
+      "updated": "2026-12-13T10:40:28.004Z"
     },
     {
       "path": "Data/ドラゴンスパインワープポイント（全部）.zip",
@@ -1949,6 +2405,24 @@
       "updated": "2026-12-10T17:30:25.819Z"
     },
     {
+      "path": "Data/パティサラ (ja).zip",
+      "size": 2372,
+      "sha256": "127a2e12287d7027583029146235b151e7e1de1ed4c70988db02cde95bf17975",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/フェイヨモギ (ja).zip",
+      "size": 2574,
+      "sha256": "c2b2b8d9b266e871e2c3564fde7358b7a0e4b33829ccb1b20e436ab49414c9df",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/フェザーモス (ja).zip",
+      "size": 1717,
+      "sha256": "29433d395dc6c62c5d3cc21de420a66f03290a5cd2ca29738f9a51e7fcde2117",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/フォンテーヌモラの宝箱（全部）.zip",
       "size": 12523,
       "sha256": "feb4bd0c8360a219ee38a7705639e77c924c05f737ddcd5c8d783384bf53a27b",
@@ -1967,6 +2441,24 @@
       "updated": "2026-12-05T12:26:27.147Z"
     },
     {
+      "path": "Data/フロストフラワー (ja).zip",
+      "size": 2263,
+      "sha256": "d708ce2207a07e31bfa1df29fa90e9f17d698a5e9f20c40a5ca36bf025f9f994",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/フロストランプ (ja).zip",
+      "size": 2292,
+      "sha256": "20d907174ec36bcec922e545a04cf644ca4c82eaf49b6fd0e3750b07ed508983",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/フロック草 (ja).zip",
+      "size": 2166,
+      "sha256": "11c729e5dfb5d8332ba63e564fa4f9dd74105ac51511ebfe92f9c151324dc622",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/モンドワープポイント（全部）.zip",
       "size": 2786,
       "sha256": "b5cece88686ef1f943cf5e46db0d8dd933ba44f94c47d189241d9e9c79682a53",
@@ -1977,6 +2469,54 @@
       "size": 3259,
       "sha256": "2daa9f44548d499e08a1966f7f4336fa76ce87f234a63e23cd645dc38b651129",
       "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/ユウトウタケ (ja).zip",
+      "size": 2396,
+      "sha256": "9af553619efcfb9275925a7e0d0e27336e157d1d3e9703b35afe4a65300d459f",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/ルエトワール (ja).zip",
+      "size": 2847,
+      "sha256": "ffeb438696bc3ed5d9f17f1ebdc1a9d18577483a8699b61353749d1d33ba4a27",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/ルッカデヴァータダケ (ja).zip",
+      "size": 3080,
+      "sha256": "3f4bb82b3930c6eb5e1fe0b9ddd450b78c6edb2c3c51b9d8b1f22c22afedd6ba",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/ルミドゥースベル (ja).zip",
+      "size": 1688,
+      "sha256": "aaa685d767a9189ca93c3bae6e5c9eef2c8b695d107234fadb315e3fb14d614b",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/レインボーローズ (ja).zip",
+      "size": 2876,
+      "sha256": "25557d0588443bf8dac9aa231c3fb396b9b995d711722fb3b90e9c900f520225",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/ロマリタイムフラワー (ja).zip",
+      "size": 3893,
+      "sha256": "178ae79adda0ad349730061562bd7e60707364202f8aec5c33a8360ddbe0df2c",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/ヴァルベリー (ja).zip",
+      "size": 1646,
+      "sha256": "3e71ab3cd06747cd0b83cbff261d1d2e11fb3cb8449e328798cc639c9c44c5f3",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/ヴィンテル草 (ja).zip",
+      "size": 2007,
+      "sha256": "d90ccf6f56c97ce42899a18a15c0b8c7cf20b4fb1865d060629b5a247ee96844",
+      "updated": "2026-12-13T10:40:28.004Z"
     },
     {
       "path": "Data/全スネージナヤ分割版.zip",
@@ -2219,10 +2759,28 @@
       "updated": "2026-12-05T19:29:04.545Z"
     },
     {
+      "path": "Data/初露の源 (ja).zip",
+      "size": 2450,
+      "sha256": "c7069c5ebbd71f22c70b0c44372038a5d736cba17b7c564cd159461e3ee2dd49",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/古の聖山炎神の瞳（全部）.zip",
       "size": 2517,
       "sha256": "76d0c70342f40cae6126bafc637efca574ca67d77192a5cfb2dbc0351ca24b2c",
       "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/夜泊石 (ja).zip",
+      "size": 2071,
+      "sha256": "134f9232285f952fff0db89fea7a3b8d730040ff899f874530f1a6ab9ea63156",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/天雲草の実 (ja).zip",
+      "size": 3204,
+      "sha256": "296eaced39fa39b1e61d64f9632555c7f012ac4cd283537db5a84601d3d5f239",
+      "updated": "2026-12-13T10:40:28.004Z"
     },
     {
       "path": "Data/层岩巨渊传送锚点（全）.zip",
@@ -2249,10 +2807,28 @@
       "updated": "2026-12-05T12:26:27.147Z"
     },
     {
+      "path": "Data/岩裂の花 (ja).zip",
+      "size": 1940,
+      "sha256": "98a03731270c7a00d14ca5a96dbdad775b2255589cb94fa4fcaa11d1441ce441",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/往日の海水神の瞳（全部）.zip",
       "size": 3071,
       "sha256": "cdaf13a91e50a8c6c427ddc93df5186062e6e222d0decf7ff610e4cfba852129",
       "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/悼霊花 (ja).zip",
+      "size": 2900,
+      "sha256": "ad1f2319aed569e768ac4e980a4614626ad96ad1a0397b6781b36d07077f51bd",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/慕風のマッシュルーム (ja).zip",
+      "size": 2511,
+      "sha256": "109cde1e56fbc01e9a1a6742d8c450288ce9e369491e45357d63b6134dddedbc",
+      "updated": "2026-12-13T10:40:28.004Z"
     },
     {
       "path": "Data/挪德卡莱传送锚点（全）.zip",
@@ -2273,10 +2849,34 @@
       "updated": "2026-12-10T17:30:25.819Z"
     },
     {
+      "path": "Data/探測ユニット·子機 (ja).zip",
+      "size": 2663,
+      "sha256": "fc7ee4b39ffaff94e985f4bb2ee6f8ed729fac378449c1d4116c6ef6ad4dee6d",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/携行型ベアリング (ja).zip",
+      "size": 2003,
+      "sha256": "15318b8283c955bd970005972b5008a561f838078361531e21edd60bd4b8b66d",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
       "path": "Data/旧日之海水神瞳（全）.zip",
       "size": 2966,
       "sha256": "d74e021182a2d3498ccc6585218b6fb1dbbd4885b21c42b744f0c4f4ad024716",
       "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/星螺 (ja).zip",
+      "size": 3093,
+      "sha256": "d6e1462e5e46432a0680f78e72db98551b5366a635ecd3afa7c458bf7da0a7bd",
+      "updated": "2026-12-13T10:40:28.004Z"
+    },
+    {
+      "path": "Data/晶化骨髄 (ja).zip",
+      "size": 2578,
+      "sha256": "76b26e78f1619ccecae018ec689a87b8985dce4ce3b5ec44a0c7985924d56867",
+      "updated": "2026-12-13T10:40:28.004Z"
     },
     {
       "path": "Data/枫丹传送锚点（全）.zip",
