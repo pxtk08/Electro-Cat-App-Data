@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-10T17:34:59.816Z",
+  "version": "2026-12-13T10:38:50.948Z",
   "files": [
     {
       "path": "Data/All Mora Chests For All Regions.zip",
@@ -110,16 +110,76 @@
       ]
     },
     {
+      "path": "Data/Bách Hợp Lưu Ly (vi).zip",
+      "size": 2172,
+      "sha256": "f22ff95470407a8fee8c0f8d0da31399bb2d309ef4741a05426da731850bbfc6",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Bạc Ánh Trăng (vi).zip",
+      "size": 2659,
+      "sha256": "4302dba634754e61881e344a7978d4d672e276236c7f37079aeefb59816a90b5",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Bọ Thánh Kim (vi).zip",
+      "size": 2944,
+      "sha256": "d3401060f2876c900849e372562aa713686166d7b12b73d63d7a1259cac7754f",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
       "path": "Data/Cryoculus de Snezhnaya (Completo).zip",
       "size": 7509,
       "sha256": "9287e33f2ee19fc30737847f18ad87b27ee83280290625b5629c289e27526952",
       "updated": "2026-12-05T12:26:27.147Z"
     },
     {
+      "path": "Data/Cúc Cánh Quạt (vi).zip",
+      "size": 2468,
+      "sha256": "f5c4f8b09cf2bdd4e0941714eab38aa66357df4df42780fdffb29d9d274c3109",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Cúc Rực Rỡ (vi).zip",
+      "size": 2773,
+      "sha256": "74855d63aaf028a70d0a1e5c2bca5c50ddaad81a19089509d303305e0b5e76e3",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Cỏ Naku (vi).zip",
+      "size": 4046,
+      "sha256": "ceb94cc3f213905801a601bacadff9040963eefc5a2755776b9a48c2a68eac5b",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Cỏ Nhung (vi).zip",
+      "size": 2128,
+      "sha256": "e862214408f656876f9a767f0b7002d012e994b6217ac4a36e8eda7ea4bd4412",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Cỏ Đông Lăng (vi).zip",
+      "size": 1994,
+      "sha256": "b12327087d5fc283d9d1a6666aafebaed7112f6d5ce4d3f0bc382173b1dc31c4",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
       "path": "Data/Dendroculus de Sumeru (Completo).zip",
       "size": 9080,
       "sha256": "b835686ca34ba3e194270e17f0d203f1c7c99518d8f02a07d11fc294b79c795e",
       "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/Dương Xỉ Vàng (vi).zip",
+      "size": 2600,
+      "sha256": "8762c0498479ad1215a582c483e005dff969f4160080d1013b7505bfff64e5b7",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Dạ Phách Thạch (vi).zip",
+      "size": 2115,
+      "sha256": "3e44919852023e665095afdb5db76a59f1ccab7ad783541694331d7508a228f1",
+      "updated": "2026-12-13T10:38:50.948Z"
     },
     {
       "path": "Data/Electroculus de Inazuma (Completo).zip",
@@ -569,6 +629,12 @@
       "updated": "2026-12-05T12:26:27.147Z"
     },
     {
+      "path": "Data/Giọt Sương Ban Sớm (vi).zip",
+      "size": 2490,
+      "sha256": "b6b10b9121606ca0143f806280219d8c0d1f2fe1943ae4c1acb2e6d09adab1a1",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
       "path": "Data/Gotas de Asas Sombrias de Snezhnaya (Completas).zip",
       "size": 5837,
       "sha256": "12fd15d127c44f0615861318eae9223a594fdb8bbdeb924ae2e6838751906569",
@@ -576,6 +642,60 @@
       "replaces": [
         "Data/Gota de Asas Sombrias de Snezhnaya (Completo).zip"
       ]
+    },
+    {
+      "path": "Data/Hoa Calla Lily (vi).zip",
+      "size": 2120,
+      "sha256": "ba14bfd3df510ef4c19d925230b78798cf655b73ba9eb7623eeb16819f5cbff4",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Hoa Cecilia (vi).zip",
+      "size": 1601,
+      "sha256": "13ff7d81efdd1c20dffe4ef20104877135b344ef1a05df881c19f1ab64457ac5",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Hoa Lan Máu (vi).zip",
+      "size": 2257,
+      "sha256": "4fabe87c161f24a1e84ad41988d468cafbc07cba9808541a038ed7e24e4facf1",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Hoa Lumidouce (vi).zip",
+      "size": 1631,
+      "sha256": "0de143d2b24ed0d02a3d168e1be228cda285c0933f1131269b8f9aecab54ab4d",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Hoa Nghê Thường (vi).zip",
+      "size": 1419,
+      "sha256": "228e21839634ecb0b9535063f29c076f3960861194c7e4b7a6ab0f3f1b0bea42",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Hoa Romaritime (vi).zip",
+      "size": 3770,
+      "sha256": "15d8bb88eb986c4858959981c8886e422e673905e457845172c76ed8b7312139",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Hoa Sương Tiên (vi).zip",
+      "size": 2219,
+      "sha256": "3832d6574115711d875f7052265f3b70eae5f25eb565732c653d7eb129c61a2d",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Hoa Tang Thương (vi).zip",
+      "size": 2939,
+      "sha256": "b1ec476bfc9c5d6f1022c76f9698f0dc639951bb94d0b650b4271e998322fcb8",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Hoa Đèn Lạnh (vi).zip",
+      "size": 2259,
+      "sha256": "98196c55876b66da90993043e66abf61411347912690b68d50368d5009ded912",
+      "updated": "2026-12-13T10:38:50.948Z"
     },
     {
       "path": "Data/Hydroculus de Fontaine (Completo).zip",
@@ -590,6 +710,18 @@
       "updated": "2026-12-05T12:26:27.147Z"
     },
     {
+      "path": "Data/Hạt Bồ Công Anh (vi).zip",
+      "size": 2697,
+      "sha256": "64aba649c78607664a4ba648e6897614be6ed0b26fea8099fc5d73da21efd7be",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Hải Linh Chi (vi).zip",
+      "size": 4780,
+      "sha256": "0297cbefcb80879f9ab3089b7991c942ed40f893e05c7e12cb0c0bf3c62ff1b2",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
       "path": "Data/Inazuma Completo - Versão Combinada.zip",
       "size": 73732,
       "sha256": "7f7c3855f876bc0bb28b3a8f21dbe798fa18f4663120f6aa521667975144f436",
@@ -600,6 +732,18 @@
       "size": 77377,
       "sha256": "e9641144a20752356a6e8c3fb455c94e46e1057f94cb93a7a16889cc45b88ba8",
       "updated": "2026-12-05T19:55:41.321Z"
+    },
+    {
+      "path": "Data/Không Vũ Điệp (vi).zip",
+      "size": 1707,
+      "sha256": "b901da2ccc4925928fb809afa193133335f45a723252fd1d7242b65fbb1b1f72",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Lily Ánh Sáng Hồ Nước (vi).zip",
+      "size": 2455,
+      "sha256": "30369551c3a6cc003deecd11e655923cd48572e7785c5c463686136e4d63b141",
+      "updated": "2026-12-13T10:38:50.948Z"
     },
     {
       "path": "Data/Liyue Completo - Versão Combinada.zip",
@@ -614,10 +758,46 @@
       "updated": "2026-12-05T19:29:04.545Z"
     },
     {
+      "path": "Data/Lumitoile (vi).zip",
+      "size": 2787,
+      "sha256": "25e2831d39b82affad77a481de049822afe8cc77dba2a59c5a0d9e8e13b328f9",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
       "path": "Data/Lunoculus de Nod-Krai (Completo).zip",
       "size": 6327,
       "sha256": "e3d14b251afdf148929e12c1133719d5d524d558d953b79e34674292075f91df",
       "updated": "2026-12-10T17:30:25.819Z"
+    },
+    {
+      "path": "Data/Lá Khô Tử Anh (vi).zip",
+      "size": 2685,
+      "sha256": "a418a4ea7589f830e9d4e08c5f4c4e5f7370706aa25b2dd509741a0c03839365",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Lá Rạn Vân Đá (vi).zip",
+      "size": 1956,
+      "sha256": "a69800050fa4cd2aed289e0c8abc83dbf58c8a05f7cdbef04e3577cfb66c4e0b",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Lưu Lân Thạch (vi).zip",
+      "size": 1833,
+      "sha256": "65546e714f6f6b3220ccdf836b5c5c0ba2f89081fc8823797908d965215ffc32",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Lệ Trăng Ngưng Đọng (vi).zip",
+      "size": 2333,
+      "sha256": "84fe930955fe50ac00e10fe3be864b0fc3c2f7bf3c9fb4a8db4d11b0e0313092",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Mang Bọt Biển (vi).zip",
+      "size": 2404,
+      "sha256": "e136342b9d65208be6c9a47374960555c2d5ab9dbe0cbd4807ab0990775e0f98",
+      "updated": "2026-12-13T10:38:50.948Z"
     },
     {
       "path": "Data/Mar Antigo Completo - Versão Combinada.zip",
@@ -659,6 +839,24 @@
       "updated": "2026-12-06T18:04:25.359Z"
     },
     {
+      "path": "Data/Ngải Tiên Xanh (vi).zip",
+      "size": 2558,
+      "sha256": "40e254aa0fc34e9a9abded5bb654a59efd348cb08010b0e3570988cc5015ffd1",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Ngọc Thanh Thủy (vi).zip",
+      "size": 2402,
+      "sha256": "1b5749712124aa1da746b414748aaf83643cb48ad0542a76bbddeccbc5f7cf19",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Nhộng Cát (vi).zip",
+      "size": 2554,
+      "sha256": "d477963f94e5f40a11df19c3881d6bcc99cecd0352cd6452129e003f40c3943f",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
       "path": "Data/Nod-Krai Completo - Versão Combinada.zip",
       "size": 43358,
       "sha256": "a010d1c3ad298c0898915e5dff5c81177aac93a0c5c7da458db52cd6510a09da",
@@ -669,6 +867,48 @@
       "size": 46009,
       "sha256": "b61367795ce83f71f9e8dd22dc8cbc83c54ac162ed24fcb3ff03d1bf9c67da93",
       "updated": "2026-12-05T19:55:41.321Z"
+    },
+    {
+      "path": "Data/Nấm Dù Pha Lê (vi).zip",
+      "size": 2656,
+      "sha256": "fa54dd91324f2e46a9841d2ea5af7ab78008d56442a16d833d0c75e6ba8396c7",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Nấm Rơm Gió (vi).zip",
+      "size": 2396,
+      "sha256": "effce7a18c05f42deaf4249feb4fc6408002036747e1138f19e4e11cd2373a7a",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Nấm Sừng Phát Sáng (vi).zip",
+      "size": 2538,
+      "sha256": "d06488c3c857f65fade5da9348355b6706a1cf7cab2587ad87b5059f5fbffbe8",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Nấm Thánh Rukkhashava (vi).zip",
+      "size": 3019,
+      "sha256": "e9ba9680c82f4af0e5436d8867ec916a4a88b205619d65d2b1b8c5fc525d57fa",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Nấm U Ám (vi).zip",
+      "size": 2351,
+      "sha256": "b3142071ee1acce3acb55a91c78f2850b206bf5c81b8e9347cd057b0d7737f1a",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Onikabuto (vi).zip",
+      "size": 2812,
+      "sha256": "b1c849bc279cc07b321cceba3aea8456c5bb3477ec1b74ff0e4b41aef624757b",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Padisarah (vi).zip",
+      "size": 2333,
+      "sha256": "b414a262dabf3405647366fb07c05004609a1035a1c0e0b794ab4ced72211a8e",
+      "updated": "2026-12-13T10:38:50.948Z"
     },
     {
       "path": "Data/Plumas da Luz Purificadora de Sumeru (Completas).zip",
@@ -782,6 +1022,54 @@
       "updated": "2026-12-05T12:26:27.147Z"
     },
     {
+      "path": "Data/Quả Amakumo (vi).zip",
+      "size": 3175,
+      "sha256": "55dd7b7a432ee61a6c2596fcfd9f8214e53e163bc6e9be10d79ae47330da4924",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Quả Dâu Đỏ (vi).zip",
+      "size": 1623,
+      "sha256": "3201de827553cfbbd9912eefff92a9fbda0bed94da4a9b7b6f2b26d142fe089e",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Quả Móc Câu (vi).zip",
+      "size": 1734,
+      "sha256": "7f415b975d51dbeadcfa6207d15e9741ad380c1f1d23443b61d6da3d793e0aa9",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Quả Quenepa (vi).zip",
+      "size": 2163,
+      "sha256": "80925351f6510aeb91a2cfe6b9e1fefa1384986980ab20a54878391821155a70",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Quả Xích Niệm (vi).zip",
+      "size": 3215,
+      "sha256": "5547eaa3f20e83f8184b24bdc272b33ff6d50c50ebad318d2df402620f8a8370",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Sen Kalpalata (vi).zip",
+      "size": 2010,
+      "sha256": "ba3ed02d61766ad874a425f0cb44538479036b960a049e3c2ef2ab0f60b02af7",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Sen Nilotpala (vi).zip",
+      "size": 2888,
+      "sha256": "b1fdf71acf19a9ab836819abff1928edc1d92c53ccb01b50947b4eaaa939e7df",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Sen Đá Saurian (vi).zip",
+      "size": 2835,
+      "sha256": "22d481516521dc0c1b42f5d906d91dc537d8f9d6fda07f17b4f88b53957d1f3f",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
       "path": "Data/Snezhnaya Completo - Versão Combinada.zip",
       "size": 52678,
       "sha256": "52cdcffe7f4048ea895bedabac89235834abda31d934e753b26fdc69c0d75ab7",
@@ -804,6 +1092,30 @@
       "size": 171635,
       "sha256": "edf7aba7881523cb9cfc01a6149dc09493c50f0bd7c7d69e2a1a6e1a2e0bfa32",
       "updated": "2026-12-05T19:55:41.321Z"
+    },
+    {
+      "path": "Data/Thanh Tâm (vi).zip",
+      "size": 5046,
+      "sha256": "6cc479dc650aa0c2037b33af1ea57875c69b7044ae187bb8b84c3fd919b70c97",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Thông Hổ Phách (vi).zip",
+      "size": 2120,
+      "sha256": "aed7f60f63d173bb89cef53799b560a064594a795b2236ee32e264f591f1fd67",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Thạch Phách (vi).zip",
+      "size": 5038,
+      "sha256": "44b3f5025a8cac3884ad753ce645e824c31cfae21cc37abe49dab20a9c0546b3",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Tiểu Đăng Thảo (vi).zip",
+      "size": 2549,
+      "sha256": "b2c2b993de853ac126f1451b2e8950db1ffab21f009ff04aa507181f9619f195",
+      "updated": "2026-12-13T10:38:50.948Z"
     },
     {
       "path": "Data/Toàn Bộ Biển Kỷ Nguyên Cũ Bản Gộp.zip",
@@ -1118,6 +1430,48 @@
       "updated": "2026-12-05T12:26:27.147Z"
     },
     {
+      "path": "Data/Trishiraite (vi).zip",
+      "size": 2509,
+      "sha256": "d6fe36f21d306cc4f980c5c5d36191a01634d67a782126820f7be1654b4374f4",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Trân Châu San Hô (vi).zip",
+      "size": 2075,
+      "sha256": "474af13f71821997d626c38e496766b18dcb76c66ca6f6704b86188c1e7216f5",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Tú Cầu Anh Đào (vi).zip",
+      "size": 2856,
+      "sha256": "c5e2dc4f45b4cb88a71bb233af8ab5859a0d3bc295d705aea72a5df946457d5c",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Túi Lưu Ly (vi).zip",
+      "size": 7057,
+      "sha256": "80674ca2c7f1562019283ad71ee9e48f7026b4e7dff1286806d287a796d86880",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Tường Vi Cầu Vồng (vi).zip",
+      "size": 2875,
+      "sha256": "2f421074839b3077eddbc6d11287470c01086634bdfade4e9cc7a5db21b32e09",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Tủy Pha Lê (vi).zip",
+      "size": 2570,
+      "sha256": "b4865c3374565b20bf1e6946ee4c3e9a266b4293b723a4cd042f0b274c937496",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Vòng Bi Di Động (vi).zip",
+      "size": 1961,
+      "sha256": "72c074c391f2acaa5faaabd0ed44ecede1b9090ae59847837a9e7a0ebe12d5ec",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
       "path": "Data/Ágata Carmesim da Espinha do Dragão (Completa).zip",
       "size": 3018,
       "sha256": "c0b1a53a249e487b43a5c2d8c6e89ff6949e8e4373a19f4af44d60c3e5b78930",
@@ -1125,6 +1479,12 @@
       "replaces": [
         "Data/Calcedônia Carmesim da Espinha do Dragão (Completo).zip"
       ]
+    },
+    {
+      "path": "Data/Đơn Vị Thăm Dò Phụ Trợ (vi).zip",
+      "size": 2656,
+      "sha256": "16f5bc5af18bc312dbb6b841326969d256af53f40fa5bf67d7b83ef4794b628b",
+      "updated": "2026-12-13T10:38:50.948Z"
     },
     {
       "path": "Data/Анемокул Мондштадта (полный).zip",
@@ -1473,6 +1833,24 @@
       "size": 6740,
       "sha256": "730e4da993bae514db28ad040e8c56c8b3b060c20561d24019f103b495b61f20",
       "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/Ốc Beryl (vi).zip",
+      "size": 3359,
+      "sha256": "fed7ed352481c39da716a1c38037238dae665bfa593c5afd76c87413c16858f3",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Ốc Sao (vi).zip",
+      "size": 3092,
+      "sha256": "247deb30c5fed8d89e58cdba1c77484db8297bff25824bae85cca7037099a27e",
+      "updated": "2026-12-13T10:38:50.948Z"
+    },
+    {
+      "path": "Data/Ớt Tuyệt Vân (vi).zip",
+      "size": 2314,
+      "sha256": "edaa4c91cb7d7bba8cafd7080298ebe59d9b8bb75de9fd35d558afadcf4f9475",
+      "updated": "2026-12-13T10:38:50.948Z"
     },
     {
       "path": "Data/スネージナヤモラの宝箱（全部）.zip",
