@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13T10:53:00.862Z",
+  "version": "2026-12-15T14:00:53.695Z",
   "files": [
     {
       "path": "Data/Absinto Feérico (pt).zip",
@@ -378,9 +378,9 @@
     },
     {
       "path": "Data/Espinha do Dragão Completa - Versão Separada.zip",
-      "size": 19903,
-      "sha256": "bf51959c5c8b514b84f70fab6f25d461f6d7b53ff7eca62b03ac8254608fc560",
-      "updated": "2026-12-05T19:29:04.545Z",
+      "size": 19829,
+      "sha256": "6b648e9de1b546be60cb835309747a78bc5c3dca7be85cd7108ed92bf8f0c421",
+      "updated": "2026-12-15T14:00:53.695Z",
       "replaces": [
         "Data/Espinha do Dragão Completo - Versão Separada.zip"
       ]
@@ -531,9 +531,9 @@
     },
     {
       "path": "Data/Full Dragonspine Split Ver.zip",
-      "size": 19869,
-      "sha256": "6dbe03f750fab517ae843790766f6e327affe14449f78c1aeed1a2078127190c",
-      "updated": "2026-12-05T19:29:04.545Z"
+      "size": 18975,
+      "sha256": "d84eb797f9dc150ca444f901ae71930b2098042760ed75a3031faee0bd4ef140",
+      "updated": "2026-12-15T14:00:53.695Z"
     },
     {
       "path": "Data/Full Dragonspine Unsplit Ver.zip",
@@ -1869,9 +1869,9 @@
     },
     {
       "path": "Data/Toàn Bộ Long Tích Tuyết Sơn Bản Chia.zip",
-      "size": 20428,
-      "sha256": "d968bae16f30294a49d30343f92c75070b2d0f60504333e366e1fcebad31c24b",
-      "updated": "2026-12-05T12:26:27.147Z"
+      "size": 19619,
+      "sha256": "9335b8ffd5ca9c214504d686875ffe5c620809e1aad4926abf835d3b893cb9a6",
+      "updated": "2026-12-15T14:00:53.695Z"
     },
     {
       "path": "Data/Toàn Bộ Long Tích Tuyết Sơn Bản Gộp.zip",
@@ -2334,9 +2334,9 @@
     },
     {
       "path": "Data/Драконий хребет - полная раздельная версия.zip",
-      "size": 21854,
-      "sha256": "7faf2c0edec32052584ba8a33a7ab176b59af397fcab95b6a928a540b0e9ebd8",
-      "updated": "2026-12-05T19:29:04.545Z"
+      "size": 21770,
+      "sha256": "0a2ab5a14e7e9c76fda0f902f13d5bad0ab17fd2b2be400a3223410dca8412dd",
+      "updated": "2026-12-15T14:00:53.695Z"
     },
     {
       "path": "Data/Древняя Священная гора - полная объединённая версия.zip",
@@ -2363,6 +2363,18 @@
       "updated": "2026-12-13T10:42:03.123Z"
     },
     {
+      "path": "Data/Звёздная ракушка (ru).zip",
+      "size": 3274,
+      "sha256": "188f2183afc667a4ad37d08bfdee2414a8ed92dfe4f090bd9c62e473ddd1cb25",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Золотой папоротник (ru).zip",
+      "size": 2726,
+      "sha256": "43ea71c52613c50896f390cc57ce4572b93964408080aff6e15e74221ad82502",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
       "path": "Data/Инадзума - полная объединённая версия.zip",
       "size": 78538,
       "sha256": "e801e3f5c3ba5442e707ef1b34bc4efb13d67a0642b7edaaeeb0d74c62b2bba0",
@@ -2375,10 +2387,64 @@
       "updated": "2026-12-05T19:55:41.321Z"
     },
     {
+      "path": "Data/Инеевый цветок (ru).zip",
+      "size": 2333,
+      "sha256": "faa2ff53a89a63b6aa671214ebe3c6b269bb63819609c6b0c8c04bed488e3870",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Источник первой росы (ru).zip",
+      "size": 2605,
+      "sha256": "d1faa0119fbf09dab08be5cea3c014e580860f089d3c872c3e3c5d1282999273",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Кор ляпис (ru).zip",
+      "size": 5091,
+      "sha256": "e7418f778f86f9696df87b1fbfc3697718d9994e3caaecc523dd2a3ee35c1536",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Красноплодник (ru).zip",
+      "size": 3273,
+      "sha256": "05f230f68d96abab79bb9de90ac8c01333f4d20164bb204f3dc53e07bce7b6b3",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
       "path": "Data/Криокул Снежной (полный).zip",
       "size": 7749,
       "sha256": "c2161f262e15258986dd40fbe762550c6142a56bd5119deb5fcda6d8a56df5a1",
       "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/Кристаллический гриб-зонтик (ru).zip",
+      "size": 2883,
+      "sha256": "8fbc5516906148b421ae32b5710a0667b33bd8d3fca7206cddc2fb5cc6d2a5dd",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Кристальный костный мозг (ru).zip",
+      "size": 2776,
+      "sha256": "b519bcda9245d19b2904523f254b8b61f6e122af113b904e4caa848744932ecf",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Кровоцвет (ru).zip",
+      "size": 2295,
+      "sha256": "ce4840b4d74291c32bfcbb4798bbede0b8f0a57a9b362c504b0ee75c0f6bdbe7",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Ламповый колокольчик (ru).zip",
+      "size": 1779,
+      "sha256": "d327b805fd69f1d7902083f88f57289e1b881c5ef6b2512fe8367b585878e9b2",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Лапа завриана (ru).zip",
+      "size": 2896,
+      "sha256": "b716e35f8458dc5415b838cb61b8b0325d07ac61807e9b4be4f7c89ea4fca602",
+      "updated": "2026-12-15T14:00:53.695Z"
     },
     {
       "path": "Data/Ли Юэ - полная объединённая версия.zip",
@@ -2393,10 +2459,52 @@
       "updated": "2026-12-05T19:29:04.545Z"
     },
     {
+      "path": "Data/Лилия калла (ru).zip",
+      "size": 2169,
+      "sha256": "096e5688e31899f180298cce62a6d8e9da8746a84e0caf2eb1c9cb493dabf819",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Лилия озёрного света (ru).zip",
+      "size": 2551,
+      "sha256": "70fef054b0d4e9c158fda78cf667fa15a31e06e619db5d658e2680c420a5d8d7",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Личинка песчаного жировика (ru).zip",
+      "size": 2788,
+      "sha256": "39e5b3991c2d4f1b666cd22dae5ca59b75e48d8f4fe873bce94105823ed0b1eb",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Лотос кальпалата (ru).zip",
+      "size": 2124,
+      "sha256": "6ddbc2b80848ebc4a515a2b90f6bdd1a7e03745ce89df2b63bb8fe4b09ed7ace",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Лотос нилотпала (ru).zip",
+      "size": 2997,
+      "sha256": "444fdb66d4d1c38aba91bb6aabf15b00532ba502c79052cd43ce5ffbdb3b6d45",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
       "path": "Data/Лунокул Нод-Края (полный).zip",
       "size": 6611,
       "sha256": "75505cc5b776398bf609b46c75af8270ee4aa8a6b5b59f1198749cc31372e37f",
       "updated": "2026-12-10T17:30:25.819Z"
+    },
+    {
+      "path": "Data/Мерцающий рогатый гриб (ru).zip",
+      "size": 2678,
+      "sha256": "71ac0502b3cdc86c9aef7642d9a1534a2860a092965ba1612fb27417327e429f",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Миниатюрный детектор (ru).zip",
+      "size": 2754,
+      "sha256": "215349a4959dbe5735219b3efc71accac716e146b5095c4f8849ac9612c8c37b",
+      "updated": "2026-12-15T14:00:53.695Z"
     },
     {
       "path": "Data/Мондштадт - полная объединённая версия.zip",
@@ -2417,6 +2525,24 @@
       "updated": "2026-12-05T19:55:41.321Z"
     },
     {
+      "path": "Data/Морозник (ru).zip",
+      "size": 2226,
+      "sha256": "3659b6368ced1f709642ab71409a7a6bb02b6234dc74b24e14ad65e0689973c5",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Морское перо (ru).zip",
+      "size": 2449,
+      "sha256": "c4b9c669a6e6af697babee3582eb8011e5987714e5e721501cea334a652fdb57",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Морской гриб (ru).zip",
+      "size": 4827,
+      "sha256": "9856b50453a02eb3089e5b45bc042e0effe8530b5b0faf4597f6607530508fb5",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
       "path": "Data/Натлан - полная объединённая версия.zip",
       "size": 70936,
       "sha256": "9b819206915aa1ce543fdd1b024134db2032344f6a6962f45969914290dad491",
@@ -2427,6 +2553,12 @@
       "size": 74423,
       "sha256": "cfe57223cf19f8d3d4ab8512d141264aaeb7697d6c6df4e35c5b6f8e66033350",
       "updated": "2026-12-06T18:04:25.359Z"
+    },
+    {
+      "path": "Data/Нефрит чистой воды (ru).zip",
+      "size": 2510,
+      "sha256": "8cc974da7b7db853277ce1a0fe7a029e23b96ad848990645bb91a467741b13f1",
+      "updated": "2026-12-15T14:00:53.695Z"
     },
     {
       "path": "Data/Нод-Край - полная объединённая версия.zip",
@@ -2441,6 +2573,12 @@
       "updated": "2026-12-05T19:55:41.321Z"
     },
     {
+      "path": "Data/Оникабуто (ru).zip",
+      "size": 2873,
+      "sha256": "c6a5df0c339aa95c35d88205571aefee404a514bb775dcec3e3e0d0c286f1742",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
       "path": "Data/Оперенье очищающего света Сумеру (полное).zip",
       "size": 2944,
       "sha256": "53ec5803f3e21fb6e8d883ea082c563deb791c335e77522c99b90db4ffbfacd4",
@@ -2448,6 +2586,18 @@
       "replaces": [
         "Data/Оперенье очищающего света Сумеру (полный).zip"
       ]
+    },
+    {
+      "path": "Data/Падисара (ru).zip",
+      "size": 2380,
+      "sha256": "d5c86d6e60f78fcffcc289d132994e4e6a152e1e2450b564e94a97c7cb814e9d",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Переносной подшипник (ru).zip",
+      "size": 2091,
+      "sha256": "63a87390146e7ebece485848775a00ab7ac5d49259092f4f1a056ff1876584e1",
+      "updated": "2026-12-15T14:00:53.695Z"
     },
     {
       "path": "Data/Пирокул Древней Священной горы (полный).zip",
@@ -2462,6 +2612,78 @@
       "updated": "2026-12-05T12:26:27.147Z"
     },
     {
+      "path": "Data/Плод облачной травы (ru).zip",
+      "size": 3335,
+      "sha256": "ee7ca5143b67120a49a4ab4a722d6aadd53001230b5ff919e498be9f65e9988e",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Полуночный нефрит (ru).zip",
+      "size": 2219,
+      "sha256": "0239b7b7900330e11fc62af6d59ce85c9794d74d3dcbf3d14d989b9cd4d9db8c",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Полынь альвов (ru).zip",
+      "size": 2615,
+      "sha256": "642fef473a7a723bf7fcdc46a7eab6227cb269e6808569cb64c92b0622d29d1c",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Радужная роза (ru).zip",
+      "size": 2894,
+      "sha256": "12561197cf24298a38094edb68cb17b55bda02eb85da3bae89b1ebbdfa37e392",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Ромарин (ru).zip",
+      "size": 3774,
+      "sha256": "14c6fbded063bfcac6dc5355568e765c43d01412d9666ed3697f9fc232c5b52f",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Сверкающая хризантема (ru).zip",
+      "size": 2966,
+      "sha256": "0dc1d05ec6c9964b778f4121504c8050469d5a7289f1032846e2a9d49ca9890d",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Светящийся гриб (ru).zip",
+      "size": 2476,
+      "sha256": "7947b6a3b171bf79b73f205ac3054b95735de1ce65136f52d4b5c23ac0d3b0c9",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Семена одуванчика (ru).zip",
+      "size": 2801,
+      "sha256": "b76fdcc61b387c185068289d8b473f7edca17e4cef8ae99d2bd2a705dd1d0c59",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Серебро захода луны (ru).zip",
+      "size": 2802,
+      "sha256": "9af02a12fdbf2ba115fb45470a8c8373f56aa28739bc0faee77219d87379e755",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Сесилия (ru).zip",
+      "size": 1624,
+      "sha256": "ecceacb32279b156b6b07172d3e8976451ac30ac1fb662d1a3a26db88e54a314",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Скарабей (ru).zip",
+      "size": 2955,
+      "sha256": "600413ee748d089360074da1aaa0ac56bde16908711d6f390b9d02e7f07523c8",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Слеза застывшей луны (ru).zip",
+      "size": 2424,
+      "sha256": "9bed1619f1e6b4194b9b98d278e1289bbffeaff2dd278b2c8e18358280b9e61f",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
       "path": "Data/Снежная - полная объединённая версия.zip",
       "size": 55691,
       "sha256": "57c9ae73a967d0ffdde4d1c628bcc4abe0d31e28a6e453b0aa614c2a974032df",
@@ -2472,6 +2694,18 @@
       "size": 59344,
       "sha256": "1ea14d18325ca49082b371e4aa70ea75b36ed121d2e41ab6a1013d069487c252",
       "updated": "2026-12-05T19:55:41.321Z"
+    },
+    {
+      "path": "Data/Сосновый янтарь (ru).zip",
+      "size": 2207,
+      "sha256": "c321d02b81eb83d4ba071b046ad326010ac8a6c5bcb5303c8d2bfc12b5df7717",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Стеклянные колокольчики (ru).zip",
+      "size": 7372,
+      "sha256": "87cec783106ab024a9807842afed960b8b00bf220692d0ae3ce5a19b7d497d63",
+      "updated": "2026-12-15T14:00:53.695Z"
     },
     {
       "path": "Data/Сумеру - полная объединённая версия.zip",
@@ -2538,6 +2772,18 @@
       "size": 12806,
       "sha256": "2dfbc0b18c3b32731f64f70c005a3bfd972d11a091029000a4727ebe1e31bc6c",
       "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/Сухой пурпурник (ru).zip",
+      "size": 2771,
+      "sha256": "24ed7486299775eb83a7e396b48b26e29ec913da5b3e04b89ccb1f976c105d39",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Темнозвёздник (ru).zip",
+      "size": 2890,
+      "sha256": "d435556f469914d434e6d6503e32fd4f6b0b1828fbd8151bd2faa5aec0634575",
+      "updated": "2026-12-15T14:00:53.695Z"
     },
     {
       "path": "Data/Тенекрылая капля Снежной (полная).zip",
@@ -2639,6 +2885,30 @@
       ]
     },
     {
+      "path": "Data/Трава наку (ru).zip",
+      "size": 4127,
+      "sha256": "79ffb2b8da4ba9270bb8a2439d8b117a12a6cd175fe8ab8243f2e412efe78e37",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Трава-светяшка (ru).zip",
+      "size": 2618,
+      "sha256": "147f8b501f48aae3e4d7e1d528788f4f56bbb7c43d8a0dd41bf4061a7857fd07",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Тришираит (ru).zip",
+      "size": 2563,
+      "sha256": "ee64bedfe864796caae554980eb52ff1b41568c56ef30174a4058c1a2c9d0caf",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Флоковая трава (ru).zip",
+      "size": 2235,
+      "sha256": "9d750e28d813ebe069c3bc7061e965ce7d93611593f2073609c7e46c0b2a0f08",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
       "path": "Data/Фонтейн - полная объединённая версия.zip",
       "size": 81676,
       "sha256": "1e907b5ece660f1911f5a80457e495fb48cde301d32eb2c199e57beb9281f1f9",
@@ -2651,10 +2921,52 @@
       "updated": "2026-12-05T19:55:41.321Z"
     },
     {
+      "path": "Data/Цвет сакуры (ru).zip",
+      "size": 2867,
+      "sha256": "1f8a897814dbf1ef0ca001bee8b7b7b948d30a869507f0ca5f2e26abc0392241",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Цветок цинсинь (ru).zip",
+      "size": 5181,
+      "sha256": "15c988d0eaa1bbf655106adbb9cb00550c623aa04a7bd6389e2048052cd54412",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Цветы скорби (ru).zip",
+      "size": 2967,
+      "sha256": "cd72ab9c008c2d1fd49019c1369c7d20716e90673dfaa470c6e1d005e393a953",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Шелковица (ru).zip",
+      "size": 1422,
+      "sha256": "64eb8ff6d30b47a594983db984f0a4790f782c68365cf70c8058c63127155c9b",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Шпороцветник (ru).zip",
+      "size": 2039,
+      "sha256": "f23537f6bcf7e56f676c53bb91e934f9461e179c425c6a7c18516d712dd253b7",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
       "path": "Data/Электрокул Инадзумы (полный).zip",
       "size": 6740,
       "sha256": "730e4da993bae514db28ad040e8c56c8b3b060c20561d24019f103b495b61f20",
       "updated": "2026-12-05T12:26:27.147Z"
+    },
+    {
+      "path": "Data/Эфирокрылый мотылёк (ru).zip",
+      "size": 1826,
+      "sha256": "983eb9cee295e3c969708f89a10dac36ceb51c1aaea3ce5c4a62587aaca5e837",
+      "updated": "2026-12-15T14:00:53.695Z"
+    },
+    {
+      "path": "Data/Ягода квенепа (ru).zip",
+      "size": 2237,
+      "sha256": "f01e3bdc59268f1e63c61cc397aaa2684ee43a9f687dc67519be790fc60828db",
+      "updated": "2026-12-15T14:00:53.695Z"
     },
     {
       "path": "Data/Ốc Beryl (vi).zip",
@@ -3006,9 +3318,9 @@
     },
     {
       "path": "Data/全ドラゴンスパイン分割版.zip",
-      "size": 20617,
-      "sha256": "c167aa69a9e4b9a13c6b878c7a3ac9e089fc56cc64c069d7a0b219aca1ca61b1",
-      "updated": "2026-12-05T19:29:04.545Z"
+      "size": 19755,
+      "sha256": "6a06db74102a626711fbf88aa25fd8484ad405308ac91588ef45e04abba42293",
+      "updated": "2026-12-15T14:00:53.695Z"
     },
     {
       "path": "Data/全ドラゴンスパイン統合版.zip",
@@ -3210,9 +3522,9 @@
     },
     {
       "path": "Data/全部龙脊雪山分割版.zip",
-      "size": 20158,
-      "sha256": "ffb042cb16d5b1f767a52b8a6a2c1f670512ff51975dea3a5d8060ff836cac80",
-      "updated": "2026-12-05T19:29:04.545Z"
+      "size": 19295,
+      "sha256": "f03fa6c40a6387c1e18e2ee82230edcd5192a4c291e4fc4fd3ce9cae855b6292",
+      "updated": "2026-12-15T14:00:53.695Z"
     },
     {
       "path": "Data/全部龙脊雪山合并版.zip",
