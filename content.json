@@ -147,6 +147,83 @@
   ],
   "guides": [
     {
+      "slug": "huong-dan-su-dung-app",
+      "title": "Hướng Dẫn Sử Dụng File Với Electro Cat App",
+      "alias": "",
+      "lang": "vi",
+      "summary": "Cách tải gói file ngay trong app, bấm Dùng 1 lần để nạp vào thư mục uni, nạp điểm trong Unicore và kéo thả file .zip ngoài.",
+      "date": "2026-12-18",
+      "order": 1,
+      "draft": false,
+      "grp": "huong-dan-su-dung-app",
+      "rev": 1797545000001
+    },
+    {
+      "slug": "huong-dan-su-dung-app-en",
+      "file": "Guide/huong-dan-su-dung-app.en.md",
+      "title": "Using Waypoint Files with Electro Cat App",
+      "alias": "",
+      "lang": "en",
+      "summary": "How to download packs inside the app, apply waypoints.json to C:\\uni in one click, load them in Unicore, and import external .zip files.",
+      "date": "2026-12-18",
+      "order": 1,
+      "draft": false,
+      "grp": "huong-dan-su-dung-app",
+      "rev": 1797545000002
+    },
+    {
+      "slug": "huong-dan-su-dung-app-ru",
+      "file": "Guide/huong-dan-su-dung-app.ru.md",
+      "title": "Использование файлов через Electro Cat App",
+      "alias": "",
+      "lang": "ru",
+      "summary": "Как скачать наборы прямо в приложении, применить waypoints.json в папку uni одним кликом, загрузить точки в Unicore и добавить внешние .zip.",
+      "date": "2026-12-18",
+      "order": 1,
+      "draft": false,
+      "grp": "huong-dan-su-dung-app",
+      "rev": 1797545000003
+    },
+    {
+      "slug": "huong-dan-su-dung-app-pt",
+      "file": "Guide/huong-dan-su-dung-app.pt.md",
+      "title": "Como Usar Arquivos com o Electro Cat App",
+      "alias": "",
+      "lang": "pt",
+      "summary": "Como baixar pacotes direto no app, aplicar o waypoints.json em C:\\uni com 1 clique, carregar no Unicore e importar arquivos .zip externos.",
+      "date": "2026-12-18",
+      "order": 1,
+      "draft": false,
+      "grp": "huong-dan-su-dung-app",
+      "rev": 1797545000004
+    },
+    {
+      "slug": "huong-dan-su-dung-app-zh",
+      "file": "Guide/huong-dan-su-dung-app.zh.md",
+      "title": "使用 Electro Cat App 导入与切换文件指南",
+      "alias": "",
+      "lang": "zh",
+      "summary": "在应用内直接下载文件包、一键写入 C:\\uni、在 Unicore 中加载点位，以及拖放外部 .zip 文件。",
+      "date": "2026-12-18",
+      "order": 1,
+      "draft": false,
+      "grp": "huong-dan-su-dung-app",
+      "rev": 1797545000005
+    },
+    {
+      "slug": "huong-dan-su-dung-app-ja",
+      "file": "Guide/huong-dan-su-dung-app.ja.md",
+      "title": "Electro Cat App でのファイル使い方ガイド",
+      "alias": "",
+      "lang": "ja",
+      "summary": "アプリ内からのパック取得、ワンクリックでの C:\\uni 反映、Unicore 読み込み、外部 .zip の取り込みまでをまとめて解説します。",
+      "date": "2026-12-18",
+      "order": 1,
+      "draft": false,
+      "grp": "huong-dan-su-dung-app",
+      "rev": 1797545000006
+    },
+    {
       "slug": "huong-dan-su-dung-file-teleport-en",
       "file": "Guide/huong-dan-su-dung-file-teleport.en.md",
       "title": "Teleport File Usage Guide",
@@ -154,7 +231,7 @@
       "lang": "en",
       "summary": "Step-by-step guide to extracting waypoint files, placing one waypoints.json in C:\\uni, and loading it in Unicore if you are not using the app.",
       "date": "2026-12-18",
-      "order": 0,
+      "order": 2,
       "draft": false,
       "grp": "huong-dan-su-dung-file-teleport",
       "rev": 1797536000001
@@ -167,7 +244,7 @@
       "lang": "ru",
       "summary": "Пошаговая инструкция: распаковка архива, копирование одного waypoints.json в папку uni и загрузка точек в Unicore без приложения.",
       "date": "2026-12-18",
-      "order": 0,
+      "order": 2,
       "draft": false,
       "grp": "huong-dan-su-dung-file-teleport",
       "rev": 1797536000002
@@ -180,7 +257,7 @@
       "lang": "pt",
       "summary": "Passo a passo para extrair o pacote, colocar apenas um waypoints.json na pasta uni e carregar os pontos no Unicore sem o aplicativo.",
       "date": "2026-12-18",
-      "order": 0,
+      "order": 2,
       "draft": false,
       "grp": "huong-dan-su-dung-file-teleport",
       "rev": 1797536000003
@@ -193,7 +270,7 @@
       "lang": "zh",
       "summary": "不使用应用时的手动教程：解压文件包、在 uni 文件夹中仅保留一个 waypoints.json，并在 Unicore 中加载与绑定快捷键。",
       "date": "2026-12-18",
-      "order": 0,
+      "order": 2,
       "draft": false,
       "grp": "huong-dan-su-dung-file-teleport",
       "rev": 1797536000004
@@ -206,7 +283,7 @@
       "lang": "ja",
       "summary": "アプリを使わない場合の手動導入ガイド：ZIP 解凍、uni フォルダへの waypoints.json 配置（1 ファイルのみ）、Unicore での読み込みとキー設定。",
       "date": "2026-12-18",
-      "order": 0,
+      "order": 2,
       "draft": false,
       "grp": "huong-dan-su-dung-file-teleport",
       "rev": 1797536000005
@@ -218,7 +295,7 @@
       "lang": "vi",
       "summary": "Cách giải nén, chép một file waypoints.json vào thư mục uni và nạp file trong Unicore nếu bạn không dùng app (áp dụng được cho cả file từ nguồn ngoài).",
       "date": "2026-12-18",
-      "order": 0,
+      "order": 2,
       "draft": false,
       "grp": "huong-dan-su-dung-file-teleport",
       "rev": 1797536000006
