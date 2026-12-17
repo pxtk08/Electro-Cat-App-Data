@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13T11:21:20.298Z",
+  "version": "2026-12-17T22:07:30.264Z",
   "files": [
     {
       "path": "Data/Absinto Feérico (pt).zip",
@@ -780,15 +780,15 @@
     },
     {
       "path": "Data/Full Snezhnaya Split Ver.zip",
-      "size": 54405,
-      "sha256": "8470d9698e46184bf53fd6b7d36fc8f9d037e3ca5db1ee4d2db46afdeaaedd14",
-      "updated": "2026-12-05T19:55:41.321Z"
+      "size": 55397,
+      "sha256": "3c00994cb743d6233c0905931c96f4cd29cfc530d59817ebe2344c6793c370ed",
+      "updated": "2026-12-17T22:07:30.264Z"
     },
     {
       "path": "Data/Full Snezhnaya Unsplit Ver.zip",
-      "size": 51673,
-      "sha256": "996ce150cfa46911a5ef1b9953aee2fe44472444ec339ce161c205d98097e183",
-      "updated": "2026-12-05T19:55:41.321Z"
+      "size": 51841,
+      "sha256": "2671ca56c02c944003e01f062a89968403cb6d557b9ff6f4a889fb180d64636f",
+      "updated": "2026-12-17T22:07:30.264Z"
     },
     {
       "path": "Data/Full Sumeru Split Ver.zip",
@@ -1719,15 +1719,15 @@
     },
     {
       "path": "Data/Snezhnaya Completo - Versão Combinada.zip",
-      "size": 52678,
-      "sha256": "52cdcffe7f4048ea895bedabac89235834abda31d934e753b26fdc69c0d75ab7",
-      "updated": "2026-12-05T19:55:41.321Z"
+      "size": 52927,
+      "sha256": "790da2cb89abd6c065614092febb8e9309f5fc19974c6257308722afe740d20e",
+      "updated": "2026-12-17T22:07:30.264Z"
     },
     {
       "path": "Data/Snezhnaya Completo - Versão Separada.zip",
-      "size": 55767,
-      "sha256": "ba841efa22a39a50d1c50f98810fd3ae0a0af81e98845cda32318ebcacf43998",
-      "updated": "2026-12-05T19:55:41.321Z"
+      "size": 56759,
+      "sha256": "2349f2295fd4eeff692c320eb8a0133a2eee55446271be749f2191b3363b137b",
+      "updated": "2026-12-17T22:07:30.264Z"
     },
     {
       "path": "Data/Sprayfeather Gill (en).zip",
@@ -2007,15 +2007,15 @@
     },
     {
       "path": "Data/Toàn Bộ Snezhnaya Bản Chia.zip",
-      "size": 55491,
-      "sha256": "50a5df63f2166601be6145d38fb915866d33823556204e89fad5d59f57a89885",
-      "updated": "2026-12-05T19:55:41.321Z"
+      "size": 55317,
+      "sha256": "3281ed7cc05255c432aecbca68913d1e4abed3ac1c0eda0ca72e4373dee2944e",
+      "updated": "2026-12-17T22:07:30.264Z"
     },
     {
       "path": "Data/Toàn Bộ Snezhnaya Bản Gộp.zip",
-      "size": 51799,
-      "sha256": "2f3562348bd21282dcec4dfb9938434ab15cbc6bd83803b3ec01d184e25ab43a",
-      "updated": "2026-12-05T19:55:41.321Z"
+      "size": 51510,
+      "sha256": "6cbcb01926882a51e0dff70fe464e1484c15e65c6d2325c7e8e02928eb23483f",
+      "updated": "2026-12-17T22:07:30.264Z"
     },
     {
       "path": "Data/Toàn Bộ Sumeru Bản Chia.zip",
@@ -2685,15 +2685,15 @@
     },
     {
       "path": "Data/Снежная - полная объединённая версия.zip",
-      "size": 55691,
-      "sha256": "57c9ae73a967d0ffdde4d1c628bcc4abe0d31e28a6e453b0aa614c2a974032df",
-      "updated": "2026-12-05T19:55:41.321Z"
+      "size": 55989,
+      "sha256": "55dd27a21f7848934932057c56062a8abefb55e6eed143f77fe608e25d684a1f",
+      "updated": "2026-12-17T22:07:30.264Z"
     },
     {
       "path": "Data/Снежная - полная раздельная версия.zip",
-      "size": 59344,
-      "sha256": "1ea14d18325ca49082b371e4aa70ea75b36ed121d2e41ab6a1013d069487c252",
-      "updated": "2026-12-05T19:55:41.321Z"
+      "size": 60446,
+      "sha256": "1483c6d760caf242dda959719a33f5a89fd1f220800d7591e44fced9aa2f1d6b",
+      "updated": "2026-12-17T22:07:30.264Z"
     },
     {
       "path": "Data/Сосновый янтарь (ru).zip",
@@ -3294,15 +3294,15 @@
     },
     {
       "path": "Data/全スネージナヤ分割版.zip",
-      "size": 55977,
-      "sha256": "89d5b59094c5084bdba021fa5c5e57638e42a823006ff590b37e3ff70b9cfa46",
-      "updated": "2026-12-05T19:55:41.321Z"
+      "size": 56905,
+      "sha256": "a4bb8c7251872012770372c4a30d5b74defd2691586c20eba76ca730dac7b52e",
+      "updated": "2026-12-17T22:07:30.264Z"
     },
     {
       "path": "Data/全スネージナヤ統合版.zip",
-      "size": 52888,
-      "sha256": "506d3c7b8374a280adfe9b698317946a33cd13f97555b2f41014cd88f01a4e34",
-      "updated": "2026-12-05T19:55:41.321Z"
+      "size": 53096,
+      "sha256": "4e8b095009a6ba9909ce6103091af75c0a37b9e43e17a20f6dfe196dfaeef685",
+      "updated": "2026-12-17T22:07:30.264Z"
     },
     {
       "path": "Data/全スメール分割版.zip",
@@ -3480,15 +3480,15 @@
     },
     {
       "path": "Data/全部至冬分割版.zip",
-      "size": 54910,
-      "sha256": "42f88e7b37ed5d9df22d057ff2728289167255aba4a7ed632606143dac50ffd5",
-      "updated": "2026-12-05T19:55:41.321Z"
+      "size": 55827,
+      "sha256": "738ed94c50ac82becaf2a5af898bca5e0b0bb49c617c5149b713e72b6569f690",
+      "updated": "2026-12-17T22:07:30.264Z"
     },
     {
       "path": "Data/全部至冬合并版.zip",
-      "size": 52189,
-      "sha256": "11666a12ff42503d912eeada04874f1c00d7cc2714ec2ef5020f85aea16616bc",
-      "updated": "2026-12-05T19:55:41.321Z"
+      "size": 52226,
+      "sha256": "04d6785b0166b53b694da52b70c5aac7f19a9929b84c3f1b8712f3821d752bbb",
+      "updated": "2026-12-17T22:07:30.264Z"
     },
     {
       "path": "Data/全部蒙德分割版.zip",
