@@ -1,33 +1,57 @@
-Passo 1: Você precisa baixar o arquivo necessário. Você pode encontrá-lo em ⁠[📦 · Arquivos](#/files) ou baixá-lo de outras fontes. Fica a seu critério.
-![descrição da imagem](img/huong-dan-1-mwbrm053.png)
-Passo 2: Você precisa extrair o arquivo, pois os arquivos enviados geralmente estão no formato ZIP. Clique com o botão direito no arquivo e clique em 'Extrair tudo'; uma janela aparecerá.
-![descrição da imagem](img/image-mwbrwzm5.png)
-Passo 3: Após extrair, uma pasta aparecerá. Clique nessa pasta.
-![descrição da imagem](img/image-mwbrxxqr.png)
-Passo 4: Dentro da pasta, você verá um arquivo como este. Dê um duplo clique nele para continuar.
-![descrição da imagem](img/image-mwbry6s1.png)
-Passo 5: Por fim, haverá 2 arquivos dentro dela. Dê um duplo clique em 'Readme' para abri-lo e leia todas as notas antes de passar para o próximo passo.
-![descrição da imagem](img/image-mwbryni9.png)
-Passo 6: Em seguida, clique com o botão direito no arquivo de waypoints e copie-o.
-![descrição da imagem](img/image-mwbrzwgc.png)
-Passo 7: Depois de terminar, selecione o Disco C: e pesquise por 'Uni' na barra de pesquisa no canto superior direito.
-![descrição da imagem](img/image-mwbs0c0l.png)
-Passo 8: Abra a pasta e você verá uma interface como esta. Cole o arquivo que você acabou de copiar aqui. Apenas um arquivo pode ser colocado aqui por vez.
-![descrição da imagem](img/image-mwbs1c5y.png)
-Passo 9: Em seguida, abra o inicializador e entre no jogo. Ao abrir pela primeira vez, a interface será assim. Mude para a aba Teleport.
-![descrição da imagem](img/image-mwbs1pzj.png)
-Passo 10: Mude para a aba Warning primeiro e ative esta opção; depois disso, você poderá usar a função de teleporte.
-![descrição da imagem](img/image-mwbs26hw.png)
-Passo 11: Após ativar, mude para a aba Custom e ela ficará assim.
-![descrição da imagem](img/image-mwbs2ls1.png)
-Passo 12: Uma observação importante é que você precisa ativar a opção General, certifique-se de ativá-la.
-![descrição da imagem](img/image-mwbs2z05.png)
-Passo 13: Após ativar, clique em 'Load Item' e você terá concluído o carregamento do arquivo.
-![descrição da imagem](img/image-mwbs3beq.png)
-Passo 14: Recomendo configurar atalhos de teclado para estes 3 botões clicando com o botão direito neles.
-![descrição da imagem](img/image-mwbs3okk.png)
-Passo 15: Atribua as teclas da maneira mais conveniente para você, ou defina-as conforme descrito no arquivo Readme que você acabou de ler (ou aquele que você pulou e só agora está abrindo para ler ==).
-![descrição da imagem](img/image-mwbs44gm.png)
-Passo 16: Você pode salvar sua configuração na pasta Config usando o botão 'Create New'. Da próxima vez que abrir, basta carregar a configuração e todas as suas opções salvas anteriormente serão restauradas, sem a necessidade de fazer tudo de novo.
-![descrição da imagem](img/image-mwbs4i5z.png)
-Isso é tudo! Para tornar a execução de arquivos mais conveniente, você pode ajustar as configurações de recursos e ativar outras funções no Uni. Dedique um tempo para verificar cada aba e sub-aba para ver os recursos que o Uni oferece.
+> **Jeito mais rápido:** Usando o [📱 · App](#/app), ele baixa, extrai e copia o `waypoints.json` direto para a pasta `uni` com um único clique em **Use** - pulando os Passos 1 a 8 abaixo. Se preferir fazer manualmente ou usar arquivos de outras fontes, siga o guia abaixo.
+
+## Parte 1: Extrair e copiar o arquivo para a pasta `uni`
+
+Passo 1: Baixe o pacote que precisa na [📦 · Biblioteca de Arquivos](#/files) (ou de outra fonte). O arquivo `.zip` será salvo na pasta `Downloads`.
+![Arquivo ZIP baixado na pasta Downloads](img/step-01.webp)
+
+Passo 2: Clique com o botão direito no arquivo `.zip` e escolha **Extract All** (Extrair tudo). Na janela que abrir, clique em **Extract**.
+![Janela de extração com o botão Extract destacado](img/step-02.webp)
+
+Passo 3: Após extrair, uma nova pasta com o mesmo nome aparecerá ao lado. Dê um duplo clique para abri-la.
+![Pasta extraída em Downloads](img/step-03.webp)
+
+Passo 4: Abra a pasta interna (em pacotes Split, você verá subpastas numeradas como `1. Chest`, `2. Combat Chest` - abra a que deseja usar).
+![Abra a pasta interna](img/step-04.webp)
+
+Passo 5: Dentro dela estarão `README.txt` e `waypoints.json`. Abra o `README.txt` primeiro e leia todas as observações antes de começar.
+![Abra o README.txt primeiro](img/step-05.webp)
+
+Passo 6: Clique com o botão direito em `waypoints.json` e selecione **Copy** (ou pressione `Ctrl + C`).
+![Copie o arquivo waypoints.json](img/step-06.webp)
+
+Passo 7: Selecione **Local Disk (C:)** na barra lateral esquerda, pesquise `uni` no campo de busca no canto superior direito e abra a pasta `uni`.
+![Pesquise e abra a pasta uni no Disco C](img/step-07.webp)
+
+Passo 8: Cole (`Ctrl + V`) o arquivo `waypoints.json` aqui. **Importante:** deixe **APENAS UM arquivo `waypoints.json`** dentro da pasta `uni` por vez (substitua o antigo ao trocar de rota).
+![Cole o waypoints.json na pasta C:\uni](img/step-08.webp)
+
+## Parte 2: Carregar o arquivo e configurar atalhos no Unicore
+
+Passo 9: Inicie o Unicore e entre no jogo. Ao abrir o menu, vá para a aba **Teleports** na barra lateral esquerda.
+![Vá para a aba Teleports no Unicore](img/step-09.webp)
+
+Passo 10: Abra primeiro a subaba **Warning** e ative a chave de confirmação para liberar a função de teleporte.
+![Ative a opção na aba Warning](img/step-10.webp)
+
+Passo 11: Depois de ativar, mude para a subaba **Custom** no topo.
+![Mude para a aba Custom](img/step-11.webp)
+
+Passo 12: Em **Settings**, certifique-se de ativar a chave **General** (sem isso, os pontos carregados não funcionarão).
+![Ative a chave General em Settings](img/step-12.webp)
+
+Passo 13: Em **Config**, clique em **Load Items** para carregar todos os pontos do `waypoints.json` na lista à direita.
+![Clique em Load Items para carregar os pontos](img/step-13.webp)
+
+Passo 14: Recomendamos definir atalhos de teclado para estes 3 botões (**Teleport**, **Previous Point** e **Next Point**) clicando com o botão direito em cada um deles.
+![Botões recomendados para atalho: Teleport, Previous Point e Next Point](img/step-14.webp)
+
+Passo 15: Clique no campo **Key** e escolha as teclas mais confortáveis para você, ou siga a sugestão no `README.txt` que acabou de ler (ou aquele que você pulou e só está abrindo agora ==).
+![Defina a tecla no campo Hotkey Key](img/step-15.webp)
+
+Passo 16: Abra **Configs** na barra lateral esquerda e clique em **+ Create New** para salvar suas configurações. Na próxima vez que abrir o jogo, basta clicar em **Load** para restaurar tudo.
+![Salve sua configuração em Configs usando Create New](img/step-16.webp)
+
+---
+
+Pronto! Explore as outras abas do Unicore quando quiser para ajustar recursos extras ao seu estilo. Se tiver dúvidas sobre ordem de arquivos, enigmas ou missões, confira o [❓ · FAQ](#/faq).
