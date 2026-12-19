@@ -2,7 +2,7 @@ name: Update manifest
 on:
   push:
     branches: [main]
-    paths: ['Data/**']
+    paths: ['Data/**', 'Data - Antiaddict/**']
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,10 +15,11 @@ jobs:
         with:
           node-version: 20
       - run: node make-manifest.js
+      - run: node make-manifest.js "Data - Antiaddict" "Data - Antiaddict/manifest.json"
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add manifest.json
+          git add manifest.json "Data - Antiaddict/manifest.json"
           if ! git diff --cached --quiet; then
             git commit -m "Update manifest"
             git push

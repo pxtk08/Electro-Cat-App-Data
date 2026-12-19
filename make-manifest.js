@@ -16,7 +16,9 @@ const want = process.argv[2] || 'data';
 const real = fs.existsSync(ROOT) ? fs.readdirSync(ROOT).find((n) => n.toLowerCase() === want.toLowerCase()) : null;
 const DIR = path.join(ROOT, real || want);
 const OK = /\.zip$/i;
-const OUT = path.join(ROOT, 'manifest.json');
+const customOut = process.argv[3] || '';
+const OUT = customOut ? path.resolve(ROOT, customOut) : path.join(ROOT, 'manifest.json');
+const REL_BASE = path.dirname(OUT);
 const RENAMES = path.join(ROOT, 'renames.json');
 
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true })
@@ -32,7 +34,7 @@ const now = new Date().toISOString();
 
 // renames.json: cũ -> mới  ==>  mới -> [cũ, ...]
 const replacesOf = new Map();
-if (fs.existsSync(RENAMES)) {
+if (!customOut && fs.existsSync(RENAMES)) {
   let r;
   try { r = JSON.parse(fs.readFileSync(RENAMES, 'utf8')); }
   catch (e) { console.error('renames.json bị lỗi: ' + e.message); process.exit(1); }
@@ -46,7 +48,7 @@ if (fs.existsSync(RENAMES)) {
 const files = walk(DIR).filter((f) => OK.test(f)).sort().map((f) => {
   const buf = fs.readFileSync(f);
   if (buf.length > 95 * 1024 * 1024) console.warn('! File gần/quá 100MB (GitHub từ chối): ' + path.basename(f));
-  const rel = path.relative(ROOT, f).split(path.sep).join('/');
+  const rel = path.relative(REL_BASE, f).split(path.sep).join('/');
   if (rel !== rel.normalize('NFC')) console.warn('! Tên không ở dạng NFC (có thể 404 khi tải): ' + rel);
   const sha256 = crypto.createHash('sha256').update(buf).digest('hex');
   const prev = oldMap.get(rel);
@@ -84,8 +86,8 @@ if (orphan.length) {
 }
 
 if (old && JSON.stringify(old.files) === JSON.stringify(files)) {
-  console.log('Không có thay đổi, giữ nguyên manifest.json (' + files.length + ' file).');
+  console.log('Không có thay đổi, giữ nguyên ' + path.relative(ROOT, OUT) + ' (' + files.length + ' file).');
 } else {
   fs.writeFileSync(OUT, JSON.stringify({ version: now, files }, null, 2));
-  console.log('Đã ghi manifest.json với ' + files.length + ' file.');
+  console.log('Đã ghi ' + path.relative(ROOT, OUT) + ' với ' + files.length + ' file.');
 }
