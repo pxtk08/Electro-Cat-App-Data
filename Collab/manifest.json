@@ -1,107 +1,107 @@
 {
-  "version": "2026-12-10T19:32:40.993Z",
+  "version": "2026-12-19T21:28:52.936Z",
   "files": [
     {
       "path": "AncientSacredMountain.zip",
-      "size": 12975,
-      "sha256": "bb534c370522ddb6193d3b6593af512e12ab835651c0f6c7e72a7cfb5ec87ff1",
-      "updated": "2026-12-10T19:26:47.915Z"
+      "size": 14293,
+      "sha256": "96a981fd706192874510e00b589e897cba6d644edf3125a1b8d30f389afda160",
+      "updated": "2026-12-19T21:28:52.936Z"
     },
     {
       "path": "Chasm.zip",
-      "size": 9807,
-      "sha256": "d7a62c7c2dfedd476b96a327f8b44bf199d76cc202952689ef991f89f8b673e6",
-      "updated": "2026-12-10T19:26:47.915Z"
+      "size": 10765,
+      "sha256": "9ccd5a67744bcce6588e9534d0216b7cf3bdb611cc38c281f79685f4dac7ac91",
+      "updated": "2026-12-19T21:28:52.936Z"
     },
     {
       "path": "ChenyuVale.zip",
-      "size": 13727,
-      "sha256": "c8feb8beea6299356038ae209d6de4bdf05268c0211d775abea3b682d010e9c1",
-      "updated": "2026-12-10T19:26:47.915Z"
+      "size": 14946,
+      "sha256": "5f6114fde97e0a1990518b1ddcc98a722e2e0717dc98f743e85c3714fa483af0",
+      "updated": "2026-12-19T21:28:52.936Z"
     },
     {
       "path": "Dragonspine.zip",
-      "size": 16604,
-      "sha256": "6366b55aefdeda981c886b923ff430f225db11a2f4a48a8b16b406870ec73220",
-      "updated": "2026-12-10T19:26:47.915Z"
+      "size": 18390,
+      "sha256": "b032a0391d0c95837b9f7fb6d526b3e7540fc3e9edbb4bd4d538ced5386564ab",
+      "updated": "2026-12-19T21:28:52.936Z"
     },
     {
       "path": "Enkanomiya.zip",
-      "size": 14535,
-      "sha256": "b142a6cefe0fb39c9b8562e7425a9937557d94efaff11cbe4d4d998d5bbc5367",
-      "updated": "2026-12-10T19:26:47.915Z"
+      "size": 15856,
+      "sha256": "6c531f30c467d06810795d158399d507ef0c8b89e7b989ac0fdda2009e486d0d",
+      "updated": "2026-12-19T21:28:52.936Z"
     },
     {
       "path": "Fontaine.zip",
-      "size": 42910,
-      "sha256": "097da96dd83ef052ff62e378a3a15800803c40f2817f2dd134c5b80f783696b3",
-      "updated": "2026-12-10T19:26:47.915Z"
+      "size": 45320,
+      "sha256": "2a98b12a819134ee7f6226939828dc9153d310c24395292f92dfd2eb25a3601b",
+      "updated": "2026-12-19T21:28:52.936Z"
     },
     {
       "path": "FrostMoon.zip",
-      "size": 13489,
-      "sha256": "02222fcecf25f1517ce8bc06770d23c6d1249da6e194c10d9e6848e84a52c681",
-      "updated": "2026-12-10T19:26:47.915Z"
+      "size": 14824,
+      "sha256": "a8862e60aac45dfb0e6cd02672457b0f889d4314ed4aa1c8f7da4d98dbdde813",
+      "updated": "2026-12-19T21:28:52.936Z"
     },
     {
       "path": "Inazuma.zip",
-      "size": 66509,
-      "sha256": "680b2c40f91321891402b8b9591cc6a18eca8591a4bc937689da60c2d2123435",
-      "updated": "2026-12-10T19:26:47.915Z"
+      "size": 70899,
+      "sha256": "2940b3bdf27efd96faf991cbae4ea7ac7ddba786b73a4af1afb3655a15448889",
+      "updated": "2026-12-19T21:28:52.936Z"
     },
     {
       "path": "Liyue.zip",
-      "size": 49061,
-      "sha256": "7dfddf756040a0d38037824e99d58b83f59dd8eaddfc22560b6f29abcfbdf66c",
-      "updated": "2026-12-10T19:26:47.915Z"
+      "size": 51476,
+      "sha256": "3c80b9e002de53ca7967e96e61c003ddfa3409cb803440ee5a4fcd35d07fc59c",
+      "updated": "2026-12-19T21:28:52.936Z"
     },
     {
       "path": "Mondstadt.zip",
-      "size": 18048,
-      "sha256": "e3770458fe89995920a2ca77c9ad35d1a124263518d7fe1446eb353c14f21f31",
-      "updated": "2026-12-10T19:26:47.915Z"
+      "size": 19142,
+      "sha256": "303c86f269b52266b4447cc7b798203f63f6d57a49fdd143623adc4b5123bd12",
+      "updated": "2026-12-19T21:28:52.936Z"
     },
     {
       "path": "Natlan.zip",
-      "size": 60406,
-      "sha256": "ae9fedc407daf846aa359ebd2d80581d28c3b53a485d503086fe001505bf17ad",
-      "updated": "2026-12-10T19:26:47.915Z"
+      "size": 65085,
+      "sha256": "7459cf61a2d3218f575661c9fd4b01c6c8c74a4d0678ef1d582233ae4ef1c0e8",
+      "updated": "2026-12-19T21:28:52.936Z"
     },
     {
       "path": "NodKrai.zip",
-      "size": 64069,
-      "sha256": "7721ed4586fc471a4f7314a30484d9c727fabd19cc23743f729465d66567ebc0",
-      "updated": "2026-12-10T19:26:47.915Z"
+      "size": 69619,
+      "sha256": "c44215e4874bef4e35b57fa8b9aaca14c50ee8586164aec5d85047bd4a09c2ca",
+      "updated": "2026-12-19T21:28:52.936Z"
     },
     {
       "path": "SeaOfBygoneEras.zip",
-      "size": 8003,
-      "sha256": "0dcb1f5e1b3b79dc8417efd1d04fdea115242a1311c713187c71bb030cffcf2b",
-      "updated": "2026-12-10T19:26:47.915Z"
+      "size": 8935,
+      "sha256": "2282eb38df072d489abf937e0b6f0d90f881dae2866dbb62c2abc45f4e7483a3",
+      "updated": "2026-12-19T21:28:52.936Z"
     },
     {
       "path": "Snezhnaya.zip",
-      "size": 63317,
-      "sha256": "fb3f115362cf936034821c98a3de8c9ecb8856fcbdeaab58a4a1f1ae8b90bb85",
-      "updated": "2026-12-10T19:26:47.915Z"
+      "size": 68497,
+      "sha256": "326f5dc6f5e534725d1ef9928684fd2afa087d065059faaf72503243d6d7a06f",
+      "updated": "2026-12-19T21:28:52.936Z"
     },
     {
       "path": "Sumeru.zip",
-      "size": 96392,
-      "sha256": "acc1f8cf45a31406fbb69f60fee49a29b0ddadde712b0d62c8687c21a9fa9a5d",
-      "updated": "2026-12-10T19:26:47.915Z"
+      "size": 100278,
+      "sha256": "4503db395af5ed5b3527a16a8ce073db7b18830f5b83d629f9023108dbae2a30",
+      "updated": "2026-12-19T21:28:52.936Z"
     },
     {
       "path": "TempleOfSpace.zip",
-      "size": 14782,
-      "sha256": "af280c38065967baef6489afe2a616c8a7f05e6021a01ac47a77822b86d6ff02",
-      "updated": "2026-12-10T19:26:47.915Z"
+      "size": 16431,
+      "sha256": "27f49b98b675ac91022b091d892c036e9799f31819fe8bb4a8db1b115c9d2885",
+      "updated": "2026-12-19T21:28:52.936Z"
     },
     {
       "path": "WindrestPeak.zip",
-      "size": 4470,
-      "sha256": "2ace0fbb6d7d05bb1cc023d378901cf362a4cc1d591d1b539a9f178a90f97ef3",
-      "updated": "2026-12-10T19:26:47.915Z"
+      "size": 5383,
+      "sha256": "268eb777ca1937a3ec93a50857aee87607601f65035a25f060dadbcf82d33eb2",
+      "updated": "2026-12-19T21:28:52.936Z"
     }
   ]
 }
